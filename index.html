@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.pexels.com">
-  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Pinyon+Script&amp;display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440">
   <style>
     :root {
@@ -564,25 +564,34 @@
     }
 
     
-    /* Signature typography: handwritten accents, genuine italic editorial serif. */
-    .hero h1 em,.intro-copy h2 em,.section-heading h2 em,.bridal-carousel-copy h2 em,.beauty-break-copy h2 em,.artist-copy h2 em,.contact-copy h2 em,.reviews-heading h2 em,.studio-map-copy h2 em{font-style:italic;font-weight:400}
+    /* Couture editorial typography — high-contrast display serif and formal calligraphy. */
+    :root{--serif:"Bodoni Moda", "Times New Roman",serif;--script:"Pinyon Script","Snell Roundhand","Segoe Script",cursive}
+    .hero h1,.intro-copy h2,.section-heading h2,.bridal-carousel-copy h2,.beauty-break-copy h2,.artist-copy h2,.contact-copy h2,.reviews-heading h2,.studio-map-copy h2{font-weight:500;letter-spacing:-.045em;line-height:1.04}
+    .hero h1 em,.intro-copy h2 em,.section-heading h2 em,.beauty-break-copy h2 em,.artist-copy h2 em,.contact-copy h2 em,.reviews-heading h2 em,.studio-map-copy h2 em{font-style:italic;font-weight:400}
     .artistry-script{font-family:var(--script);font-weight:400;font-style:normal;letter-spacing:0;text-transform:none}
-    .hero-copy .hero-tagline{font-family:var(--script);font-size:clamp(29px,3vw,40px);line-height:1.12;color:#e2cfaa;margin:24px 0 0;max-width:100%}
+    .hero-copy .hero-tagline{font-family:var(--script);font-size:clamp(34px,4vw,55px);line-height:1.22;color:#e2cfaa;margin:24px 0 0;max-width:100%;overflow-wrap:break-word}
     .hero-copy .hero-note{margin-top:22px}
-    .bridal-carousel-copy .bridal-tagline{font-family:var(--script);font-size:clamp(27px,2.6vw,36px);font-style:normal;line-height:1.05;margin:10px 0 18px;color:#6b1024!important}
-    .makeup-philosophy{margin:0 0 18px;padding:4px 0 4px 18px;border-left:1px solid #c5a46b;max-width:100%;color:#e2cfaa}
-    .makeup-philosophy .artistry-script{display:block;font-size:clamp(32px,3.7vw,50px);line-height:1.08}
+    .bridal-carousel-copy h2{font-size:clamp(27px,2.8vw,42px);letter-spacing:-.04em;line-height:1.04}
+    .bridal-carousel-copy h2 em{display:block;font-family:var(--script);font-size:clamp(36px,3.5vw,49px);line-height:1.18;font-style:normal;font-weight:400;letter-spacing:0;margin-top:8px}
+    .bridal-carousel-copy .bridal-tagline{font-family:var(--serif);font-size:16px;font-style:italic;line-height:1.5;margin:12px 0 18px;color:#65434a!important}
+    .makeup-philosophy{margin:0 0 20px;padding:12px 0 12px 20px;border-left:1px solid #c5a46b;max-width:100%;color:#e2cfaa}
+    .makeup-philosophy .artistry-script{display:block;font-size:clamp(38px,4.1vw,58px);line-height:1.18}
+    .makeup-philosophy .quote-accent{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.2vw,32px);line-height:1.28;color:#fff;letter-spacing:-.02em;margin-top:6px}
     .beauty-break-copy p{font-size:14px;line-height:1.85}
-    .artist-copy .artist-tagline{font-family:var(--script);font-size:clamp(30px,3.2vw,43px);line-height:1.12;color:#e2cfaa!important;margin:0 0 18px}
+    .artist-copy .artist-tagline{font-family:var(--script);font-size:clamp(35px,3.7vw,50px);line-height:1.22;color:#e2cfaa!important;margin:0 0 20px}
     @media(max-width:720px){
-      .hero-copy .hero-tagline{font-size:32px;margin-top:20px}
-      .bridal-carousel-copy .bridal-tagline{font-size:33px;margin:10px 0 16px}
+      .hero h1{font-size:clamp(44px,11.5vw,66px);line-height:1.04}
+      .hero-copy .hero-tagline{font-size:clamp(32px,9vw,42px);margin-top:20px}
+      .intro-copy h2,.section-heading h2,.reviews-heading h2,.artist-copy h2,.beauty-break-copy h2,.contact-copy h2{font-size:clamp(35px,9.4vw,48px);line-height:1.08}
+      .bridal-carousel-copy h2{font-size:clamp(29px,8vw,40px)}
+      .bridal-carousel-copy h2 em{font-size:clamp(40px,11vw,51px)}
+      .bridal-carousel-copy .bridal-tagline{font-size:16px;margin:10px 0 16px}
       .makeup-philosophy{padding-left:14px;margin-bottom:16px}
-      .makeup-philosophy .artistry-script{font-size:clamp(30px,8.5vw,40px)}
+      .makeup-philosophy .artistry-script{font-size:clamp(35px,9vw,46px)}
+      .makeup-philosophy .quote-accent{font-size:23px}
       .beauty-break-copy p{font-size:13px;line-height:1.85}
-      .artist-copy .artist-tagline{font-size:32px}
+      .artist-copy .artist-tagline{font-size:clamp(32px,8.5vw,42px)}
     }
-
     </style>
   <script type="application/ld+json">
   {
@@ -700,7 +709,7 @@
       </div>
       <div class="beauty-break-copy" data-reveal>
         <div class="eyebrow">The beauty ritual</div>
-        <h2>Every brushstroke<br>has a <em>purpose.</em></h2><blockquote class="makeup-philosophy"><span class="artistry-script">Makeup is art.<br>Confidence is the masterpiece.</span></blockquote>
+        <h2>Every brushstroke<br>has a <em>purpose.</em></h2><blockquote class="makeup-philosophy"><span class="artistry-script">Beauty is an art.</span><span class="quote-accent">Confidence is the masterpiece.</span></blockquote>
         <p>Good makeup is not about changing who you are. It is about bringing the details into harmony — complexion, eyes, lips, hair and the feeling you want to carry into the room.</p>
         <a class="button button-gold" href="#contact">Plan your look <span aria-hidden="true">↗</span></a>
       </div>
