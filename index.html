@@ -515,6 +515,54 @@
       .studio-map-section{padding:38px 0}
     }
 
+    
+    /* Genuine client review section and alternating white / burgundy rhythm. */
+    .client-reviews{background:#500914!important;color:#fff!important}
+    .reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:34px}
+    .reviews-heading .eyebrow{color:#e2cfaa;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+    .reviews-heading h2{font:500 clamp(36px,4.5vw,58px)/.98 var(--serif);letter-spacing:-.035em;color:#fff;margin:14px 0 0}
+    .reviews-heading h2 em{color:#e2cfaa;font-weight:400}
+    .reviews-rating{display:flex;flex-direction:column;align-items:flex-end;gap:5px;white-space:nowrap}
+    .reviews-stars,.review-stars{color:#c9a45f;letter-spacing:.14em;font-size:15px}
+    .reviews-rating strong{font:500 24px/1 var(--serif);color:#fff}
+    .reviews-rating>span:not(.reviews-stars){font-size:10px;color:#eadbdd}
+    .reviews-rating a{color:#e2cfaa;font-size:10px;text-decoration:underline;text-underline-offset:4px;margin-top:5px}
+    .reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .review-card{background:#fbf8f5;color:#21191b;border:1px solid rgba(226,207,170,.7);padding:25px 23px 22px;min-height:225px;display:flex;flex-direction:column}
+    .review-card blockquote{font:italic 17px/1.65 var(--serif);color:#44383b;margin:18px 0 24px;flex:1}
+    .review-author{border-top:1px solid #e8ddd5;padding-top:14px;display:flex;flex-direction:column;gap:4px}
+    .review-author strong{font-size:11px;letter-spacing:.04em;color:#241b1e}
+    .review-author span{font-size:9px;color:#85777a}
+    .reviews-disclaimer{font-size:9px;line-height:1.6;color:#eadbdd;margin:16px 0 0}
+    .contact{background:#fff!important;color:#171416!important}
+    .contact-copy .eyebrow{color:#6b1024!important}
+    .contact-copy h2{color:#171416!important}
+    .contact-copy h2 em{color:#6b1024!important}
+    .contact-copy p{color:#665e5d!important}
+    .contact-meta span{color:#947343!important}
+    .contact-meta a,.contact-meta address{color:#292327!important}
+    .studio-map-section{background:#500914!important;color:#fff!important}
+    .studio-map-copy .eyebrow{color:#e2cfaa!important}
+    .studio-map-copy h2{color:#fff!important}
+    .studio-map-copy h2 em{color:#e2cfaa!important}
+    .studio-map-copy address{color:#eadbdd!important}
+    .studio-map-copy .button{background:#e2cfaa!important;border-color:#e2cfaa!important;color:#211418!important}
+    .studio-map-copy .button:hover{background:#fff!important;border-color:#fff!important;color:#211418!important}
+    .studio-map-frame{border-color:rgba(226,197,142,.7)!important}
+    .studio-map-note{color:#eadbdd!important}
+    @media(max-width:900px){.reviews-grid{grid-template-columns:1fr 1fr}.review-card:last-child{grid-column:1/-1;min-height:190px}}
+    @media(max-width:720px){
+      .client-reviews{padding-block:64px}
+      .reviews-heading{align-items:flex-start;flex-direction:column;gap:20px;margin-bottom:24px}
+      .reviews-heading h2{font-size:clamp(38px,11vw,48px)}
+      .reviews-rating{align-items:flex-start}
+      .reviews-grid{grid-template-columns:1fr;gap:12px}
+      .review-card,.review-card:last-child{grid-column:auto;min-height:0;padding:22px 19px}
+      .review-card blockquote{font-size:17px;margin:14px 0 20px}
+      .contact{padding-block:64px}
+      .studio-map-section{padding:38px 0}
+    }
+
     </style>
   <script type="application/ld+json">
   {
@@ -707,6 +755,41 @@
       </div>
     </section>
 
+
+    <section class="client-reviews section" id="client-reviews" aria-labelledby="client-reviews-title">
+      <div class="wrap">
+        <div class="reviews-heading">
+          <div>
+            <div class="eyebrow">Kind words from clients</div>
+            <h2 id="client-reviews-title">Brides who felt<br><em>beautifully themselves.</em></h2>
+          </div>
+          <div class="reviews-rating">
+            <span class="reviews-stars" aria-label="5 star review">★★★★★</span>
+            <strong>4.9 / 5</strong>
+            <span>Listed on WedMeGood</span>
+            <a href="https://www.wedmegood.com/profile/Anubha-Thakur-Makeover-1285728/reviews" target="_blank" rel="noopener noreferrer">Read all reviews ↗</a>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Amazing makeup and excellent service! The artist is very professional, talented, and understands exactly what look you want.”</blockquote>
+            <div class="review-author"><strong>Divya Mcm</strong><span>Client review · WedMeGood</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“I felt incredibly beautiful, and it was exactly what I wanted for my special day.”</blockquote>
+            <div class="review-author"><strong>Komal Kishore</strong><span>Client review · WedMeGood</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“She made me look prettiest with the right makeup which suits to my skin tone.”</blockquote>
+            <div class="review-author"><strong>Promi Baruah</strong><span>Client review · WedMeGood</span></div>
+          </article>
+        </div>
+        <p class="reviews-disclaimer">Selected excerpts from publicly listed WedMeGood reviews. Read the original reviews on WedMeGood.</p>
+      </div>
+    </section>
     <section class="contact section" id="contact">
       <div class="wrap contact-grid">
         <div class="contact-copy" data-reveal>
