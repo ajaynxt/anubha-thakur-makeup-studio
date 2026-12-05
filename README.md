@@ -3,7 +3,7 @@
 A mobile-first, single-page luxury bridal and makeup artist website concept.
 
 ## Design direction
-- Original black signature-style wordmark: **Anubha Thakur / Makeup Artist**
+- Black transparent SVG traced from the approved Anubha Thakur signature artwork (`assets/anubha-signature.svg`); white contrast version on dark backgrounds
 - White, black, deep burgundy and restrained gold palette
 - Editorial bridal photography, clean typography and generous whitespace
 - No 3D hero; lightweight image-led hero and subtle scroll reveals
@@ -21,20 +21,24 @@ A mobile-first, single-page luxury bridal and makeup artist website concept.
 ## Image usage
 The current gallery uses free-to-use Pexels editorial reference images to demonstrate the visual direction. These are **not Anubha's client photographs or portfolio work**. Replace them with Anubha's approved original photographs before presenting the site as her finished portfolio.
 
-Pexels image references:
-- https://www.pexels.com/photo/indian-bride-makeup-10954271/
-- https://www.pexels.com/photo/elegant-indian-bridal-makeup-portrait-30484059/
-- https://www.pexels.com/photo/bride-getting-ready-with-professional-makeup-artist-34037599/
-- https://www.pexels.com/photo/close-up-of-bride-s-makeup-application-34025152/
-- https://www.pexels.com/photo/professional-makeup-artist-applying-bridal-makeup-34025154/
-- https://www.pexels.com/photo/flat-lay-of-makeup-products-on-white-background-37356602/
-- https://www.pexels.com/photo/cosmetic-products-and-makeup-brushes-8558427/
+Pexels image references (stock inspiration only):
+- https://www.pexels.com/photo/elegant-bridal-portrait-of-indian-bride-in-red-attire-35963257/ — Deepak Sharma
+- https://www.pexels.com/photo/bridal-wedding-portrait-15789321/ — Ajay Gill
+- https://www.pexels.com/photo/indian-bride-in-traditional-red-lehenga-portrait-31601245/ — Deepak Giri
+- https://www.pexels.com/photo/bride-getting-ready-with-professional-makeup-artist-34037599/ — Fahad Puthawala
+- https://www.pexels.com/photo/close-up-of-bride-s-makeup-application-34025152/ — Fahad Puthawala
+- https://www.pexels.com/photo/professional-makeup-artist-applying-bridal-makeup-34025154/ — Fahad Puthawala
+- https://www.pexels.com/photo/make-up-tools-on-a-brown-paper-8558533/ — Nataliya Vaitkevich
+- https://www.pexels.com/photo/a-flatlay-of-cosmetics-12955707/ — Atlantic Ambience
+- https://www.pexels.com/photo/person-holding-white-and-brown-makeup-brush-set-4620872/ — cottonbro studio
+
+The demo uses responsive remote Pexels image URLs. Verify image loading and cropping in a browser before deployment. No stock person is presented as Anubha herself.
 
 ## Details to confirm before launch
 - WhatsApp number currently carried over from the previous project draft: +91 95827 75974
 - Address currently set to: Sunil Colony, Gali No. 01, near Lance Ford School, Burari, Delhi 110084, India (as requested, matching the Wedding Shedding studio address)
 - Final service names, inclusions, prices, artist biography, qualifications and availability
-- Anubha's own approved portfolio photos, logo artwork and any client testimonials
+- Anubha's own approved portfolio photos and any client testimonials; confirm the traced monochrome logo at final display sizes
 
 ## Publish with GitHub Pages
 1. Open **Settings → Pages** in this repository.
