@@ -10,12 +10,12 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Anubha Thakur — Makeup Artist">
   <meta property="og:description" content="A considered beauty experience for your most meaningful occasions.">
-  <meta property="og:image" content="https://images.pexels.com/photos/10954271/pexels-photo-10954271.jpeg?auto=compress&dpr=1&h=750&w=1260">
+  <meta property="og:image" content="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.pexels.com">
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="https://images.pexels.com/photos/10954271/pexels-photo-10954271.jpeg?auto=compress&dpr=1&h=750&w=1260">
+  <link rel="preload" as="image" href="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440">
   <style>
     :root {
       --ink:#171416;
@@ -275,7 +275,22 @@
       *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
       .js-ready [data-reveal]{opacity:1;transform:none}
     }
-  </style>
+  
+    .brand-logo{display:block;width:228px;height:auto;max-width:100%}
+    .footer .brand-logo{filter:invert(1);width:215px}
+    .signature-logo{width:230px;height:auto}
+    .artist-copy .signature-logo{filter:invert(1)}
+    .hero .button-outline{color:#fff;border-color:rgba(255,255,255,.55)}
+    .hero .button-outline:hover{background:#fff;color:var(--ink);border-color:#fff}
+    .hero-visual img{object-position:center 35%;filter:none}
+    .gallery-item img{filter:none}
+    .gallery-grid{grid-auto-flow:dense}
+    .gallery-item:nth-child(5):not([hidden]){display:block}
+    .gallery-grid.is-filtered .gallery-item{grid-column:auto;grid-row:auto}
+    .gallery-grid.is-filtered{grid-auto-rows:320px}
+    @media(max-width:1000px){.brand-logo{width:200px}}
+    @media(max-width:720px){.brand-logo{width:190px}.signature-logo{width:200px}.gallery-grid.is-filtered{grid-auto-rows:220px}}
+    </style>
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -300,8 +315,7 @@
   <header class="header">
     <div class="wrap nav">
       <a class="brand" href="#home" aria-label="Anubha Thakur home">
-        <span class="brand-name">Anubha Thakur</span>
-        <span class="brand-sub">Makeup Artist</span>
+        <img class="brand-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist">
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#services">Services</a>
@@ -333,10 +347,10 @@
         <div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
       </div>
       <figure class="hero-visual">
-        <img src="https://images.pexels.com/photos/10954271/pexels-photo-10954271.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Editorial portrait of an Indian bride wearing traditional jewellery and bridal makeup" fetchpriority="high" decoding="async">
+        <img src="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440" alt="Indian bride in red traditional attire with intricate jewellery, smiling with eyes closed" srcset="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=640 640w, https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=960 960w, https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440 1440w" sizes="(max-width: 720px) 100vw, 56vw" fetchpriority="high" decoding="async">
         <figcaption class="hero-caption">
           <div><small>The bridal edit</small><strong>Beauty, with intention.</strong></div>
-          <span class="hero-index">01 / 05</span>
+          <span class="hero-index">BRIDAL / 01</span>
         </figcaption>
       </figure>
     </section>
@@ -347,7 +361,7 @@
 
     <section class="wrap intro" data-reveal>
       <div class="intro-visual">
-        <img src="https://images.pexels.com/photos/37356602/pexels-photo-37356602/free-photo-of-flat-lay-of-makeup-products-on-white-background.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Makeup products and professional beauty brushes arranged for an editorial beauty shoot" loading="lazy" decoding="async">
+        <img src="https://images.pexels.com/photos/8558533/pexels-photo-8558533.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Makeup brushes, cosmetics and false eyelashes arranged on brown paper" loading="lazy" decoding="async">
         <span class="vertical-note">The details make the difference</span>
       </div>
       <div class="intro-copy">
@@ -355,7 +369,7 @@
         <h2>Beauty is in the<br><em>small details.</em></h2>
         <p>From the first conversation to the final touch, your look should feel like you. The right finish, the right balance and the details that bring your whole occasion together.</p>
         <p>Whether you are planning a wedding celebration, an engagement or a special event, begin with a conversation about the look you have in mind.</p>
-        <div class="signature">Anubha Thakur<small>Makeup Artist</small></div>
+        <div class="signature"><img class="signature-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></div>
       </div>
     </section>
 
@@ -388,7 +402,7 @@
 
     <section class="beauty-break">
       <div class="beauty-break-image">
-        <img src="https://images.pexels.com/photos/8558427/pexels-photo-8558427.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Professional makeup products and brushes styled on a dark surface" loading="lazy" decoding="async">
+        <img src="https://images.pexels.com/photos/12955707/pexels-photo-12955707.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Cosmetics, brushes and creams arranged on a dark background" loading="lazy" decoding="async">
       </div>
       <div class="beauty-break-copy" data-reveal>
         <div class="eyebrow">The beauty ritual</div>
@@ -402,7 +416,7 @@
       <div class="wrap">
         <div class="section-heading" data-reveal>
           <div><div class="eyebrow">The visual story</div><h2>The bridal <em>beauty edit.</em></h2></div>
-          <p>A curated visual direction for bridal portraits, beauty details and the getting-ready moments. This concept gallery will be replaced with Anubha’s approved client portfolio before launch.</p>
+          <p>A curated collection of bridal inspiration, beauty details and getting-ready moments.</p>
         </div>
         <div class="filter-row" role="group" aria-label="Filter visual references" data-reveal>
           <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All visuals</button>
@@ -411,42 +425,43 @@
           <button class="filter-btn" type="button" data-filter="process" aria-pressed="false">Getting ready</button>
         </div>
         <div class="gallery-grid" data-reveal>
-          <button class="gallery-item" type="button" data-category="bridal" data-full="https://images.pexels.com/photos/30484059/pexels-photo-30484059/free-photo-of-elegant-indian-bridal-makeup-portrait.jpeg?auto=compress&dpr=1&h=750&w=1260" data-caption="Bridal portrait — editorial reference">
-            <img src="https://images.pexels.com/photos/30484059/pexels-photo-30484059/free-photo-of-elegant-indian-bridal-makeup-portrait.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Indian bride in traditional bridal makeup and jewellery" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" data-category="bridal" data-full="https://images.pexels.com/photos/15789321/pexels-photo-15789321.jpeg?auto=compress&cs=tinysrgb&w=1000" data-caption="Bridal portrait — editorial reference">
+            <img src="https://images.pexels.com/photos/15789321/pexels-photo-15789321.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Indian bride in traditional bridal makeup and jewellery" loading="lazy" decoding="async">
             <span class="gallery-label"><small>01 / Bridal</small><strong>The bridal portrait</strong></span>
           </button>
-          <button class="gallery-item" type="button" data-category="process" data-full="https://images.pexels.com/photos/34037599/pexels-photo-34037599/free-photo-of-bride-getting-ready-with-professional-makeup-artist.jpeg?auto=compress&dpr=1&h=750&w=1260" data-caption="Getting ready — editorial reference">
-            <img src="https://images.pexels.com/photos/34037599/pexels-photo-34037599/free-photo-of-bride-getting-ready-with-professional-makeup-artist.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Bride receiving makeup during her getting-ready process" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" data-category="process" data-full="https://images.pexels.com/photos/34037599/pexels-photo-34037599.jpeg?auto=compress&cs=tinysrgb&w=1000" data-caption="Getting ready — editorial reference">
+            <img src="https://images.pexels.com/photos/34037599/pexels-photo-34037599.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bride receiving makeup during her getting-ready process" loading="lazy" decoding="async">
             <span class="gallery-label"><small>02 / Getting ready</small><strong>The final touches</strong></span>
           </button>
-          <button class="gallery-item" type="button" data-category="details" data-full="https://images.pexels.com/photos/34025152/pexels-photo-34025152/free-photo-of-close-up-of-bride-s-makeup-application.jpeg?auto=compress&dpr=1&h=750&w=1260" data-caption="Makeup application — editorial reference">
-            <img src="https://images.pexels.com/photos/34025152/pexels-photo-34025152/free-photo-of-close-up-of-bride-s-makeup-application.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Close-up of bridal makeup being applied" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" data-category="details" data-full="https://images.pexels.com/photos/34025152/pexels-photo-34025152.jpeg?auto=compress&cs=tinysrgb&w=1000" data-caption="Makeup application — editorial reference">
+            <img src="https://images.pexels.com/photos/34025152/pexels-photo-34025152.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Close-up of bridal makeup being applied" loading="lazy" decoding="async">
             <span class="gallery-label"><small>03 / Beauty details</small><strong>Precision in every detail</strong></span>
           </button>
-          <button class="gallery-item" type="button" data-category="process" data-full="https://images.pexels.com/photos/34025154/pexels-photo-34025154/free-photo-of-professional-makeup-artist-applying-bridal-makeup.jpeg?auto=compress&dpr=1&h=750&w=1260" data-caption="Makeup artistry — editorial reference">
-            <img src="https://images.pexels.com/photos/34025154/pexels-photo-34025154/free-photo-of-professional-makeup-artist-applying-bridal-makeup.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Makeup artist applying bridal makeup to a client" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" data-category="process" data-full="https://images.pexels.com/photos/34025154/pexels-photo-34025154.jpeg?auto=compress&cs=tinysrgb&w=1000" data-caption="Makeup artistry — editorial reference">
+            <img src="https://images.pexels.com/photos/34025154/pexels-photo-34025154.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Makeup artist applying bridal makeup to a client" loading="lazy" decoding="async">
             <span class="gallery-label"><small>04 / Artistry</small><strong>Behind the brush</strong></span>
           </button>
-          <button class="gallery-item" type="button" data-category="details" data-full="https://images.pexels.com/photos/8558427/pexels-photo-8558427.jpeg?auto=compress&dpr=1&h=750&w=1260" data-caption="Cosmetics flat lay — editorial reference">
-            <img src="https://images.pexels.com/photos/8558427/pexels-photo-8558427.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Makeup brushes and cosmetic products on a dark background" loading="lazy" decoding="async">
+          <button class="gallery-item" type="button" data-category="details" data-full="https://images.pexels.com/photos/12955707/pexels-photo-12955707.jpeg?auto=compress&cs=tinysrgb&w=1000" data-caption="Cosmetics flat lay — editorial reference">
+            <img src="https://images.pexels.com/photos/12955707/pexels-photo-12955707.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Makeup brushes and cosmetic products on a dark background" loading="lazy" decoding="async">
             <span class="gallery-label"><small>05 / Beauty details</small><strong>The artist’s tools</strong></span>
           </button>
+          <button class="gallery-item" type="button" data-category="bridal" data-full="https://images.pexels.com/photos/31601245/pexels-photo-31601245.jpeg?auto=compress&cs=tinysrgb&w=1440" data-caption="Traditional red bridal look — stock inspiration"><img src="https://images.pexels.com/photos/31601245/pexels-photo-31601245.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian bride in a red lehenga and intricate jewellery against a floral artwork backdrop" loading="lazy" decoding="async"><span class="gallery-label"><small>06 / Bridal</small><strong>Classic red bridal</strong></span></button>
         </div>
-        <p class="gallery-note"><strong>Concept preview:</strong> The images above are free-to-use Pexels editorial references, not Anubha’s client work. They are here to demonstrate the layout and visual direction.</p>
+        <p class="gallery-note"><strong>Concept preview:</strong> Stock photography for bridal inspiration; these images do not represent Anubha’s own client work.</p>
       </div>
     </section>
 
     <section class="artist section" id="artist">
       <div class="wrap artist-grid">
         <div class="artist-photo" data-reveal>
-          <img src="https://images.pexels.com/photos/34025154/pexels-photo-34025154/free-photo-of-professional-makeup-artist-applying-bridal-makeup.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Makeup artist carefully applying makeup during a bridal preparation" loading="lazy" decoding="async">
+          <img src="https://images.pexels.com/photos/4620872/pexels-photo-4620872.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Hands arranging professional makeup brushes and cosmetics — stock detail photograph" loading="lazy" decoding="async">
         </div>
         <div class="artist-copy" data-reveal>
           <div class="eyebrow">Meet the artist</div>
           <h2>A look that feels<br><em>like you.</em></h2>
           <p>Every face, outfit and occasion is different. The starting point is understanding your preferences and the feeling you want from your final look — then shaping the details around you.</p>
-          <p>Anubha Thakur is a makeup artist based in Burari, Delhi. Her website will feature her own introduction, training, signature techniques and selected client transformations once the final content and photographs are approved.</p>
-          <div class="signature">Anubha Thakur<small>Makeup Artist</small></div>
+          <p>Anubha Thakur is a makeup artist based in Burari, Delhi. For your event, get in touch to discuss the makeup finish, styling preferences and booking details.</p>
+          <div class="signature"><img class="signature-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></div>
         </div>
       </div>
     </section>
@@ -500,7 +515,7 @@
   <footer class="footer">
     <div class="wrap">
       <div class="footer-top">
-        <a class="brand" href="#home"><span class="brand-name">Anubha Thakur</span><span class="brand-sub">Makeup Artist</span></a>
+        <a class="brand" href="#home"><img class="brand-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></a>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="#services">Services</a><a href="#gallery">Beauty Edit</a><a href="#artist">The Artist</a><a href="#contact">Enquire</a>
         </nav>
@@ -549,6 +564,7 @@
     filterButtons.forEach(function (button) {
       button.addEventListener("click", function () {
         const filter = button.dataset.filter;
+        document.querySelector(".gallery-grid").classList.toggle("is-filtered", filter !== "all");
         filterButtons.forEach(function (item) {
           item.setAttribute("aria-pressed", String(item === button));
         });
