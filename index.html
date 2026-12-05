@@ -604,6 +604,31 @@
       .hero-copy .hero-tagline{font-size:30px}
     }
 
+    
+    /* Reference-inspired editorial hierarchy, with original Anubha copy. */
+    .hero #hero-title{font-family:var(--serif);font-size:clamp(40px,4.7vw,76px);font-weight:400;letter-spacing:-.055em;line-height:1.06;margin:24px 0 23px}
+    .hero #hero-title>span,.hero #hero-title>em{display:block}
+    .hero #hero-title>em{font-family:var(--serif);font-style:italic;font-size:inherit;line-height:inherit;font-weight:400;color:#e2cfaa}
+    .hero-copy .eyebrow{font-size:9px;letter-spacing:.19em}
+    .hero-copy p{font-size:14px;line-height:1.8;max-width:410px}
+    .hero-actions{gap:10px;flex-wrap:wrap}
+    .hero-work-stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%;max-width:440px;margin-top:32px;padding-top:22px;border-top:1px solid rgba(226,207,170,.34)}
+    .hero-work-stats>div+div{border-left:1px solid rgba(226,207,170,.25);padding-left:20px}
+    .hero-work-stats strong{display:block;color:#e2cfaa;font-family:var(--serif);font-weight:400;line-height:1.05;font-size:clamp(36px,3.8vw,54px);letter-spacing:-.04em}
+    .hero-work-stats strong span{font-size:.65em}
+    .hero-work-stats strong.stat-word{font-style:italic;font-size:clamp(27px,2.9vw,42px)}
+    .hero-work-stats small{display:block;color:#eee5e4;font:500 9px/1.6 var(--sans);letter-spacing:.09em;text-transform:uppercase;margin-top:8px}
+    .hero-copy .hero-note{margin-top:20px}
+    @media(max-width:720px){
+      .hero #hero-title{font-size:clamp(38px,10.3vw,58px);line-height:1.08;margin:20px 0}
+      .hero-copy p{font-size:13px}
+      .hero-work-stats{margin-top:25px;padding-top:18px;gap:12px}
+      .hero-work-stats>div+div{padding-left:14px}
+      .hero-work-stats strong{font-size:43px}
+      .hero-work-stats strong.stat-word{font-size:31px}
+      .hero-work-stats small{font-size:9px}
+    }
+
     </style>
   <script type="application/ld+json">
   {
@@ -652,13 +677,13 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="eyebrow">Bridal &amp; Occasion Makeup · Delhi</div>
-        <h1 id="hero-title"><span class="hero-title-main">Bridal Beauty.</span><em class="hero-title-script">Unmistakably you.</em></h1>
-        <p>Thoughtful makeup for the moments that matter. Discover a considered approach to bridal and occasion beauty, shaped around your features, your style and your celebration.</p>
+        <h1 id="hero-title"><span>Your moment.</span><em>Your beauty.</em><span>Beyond the day.</span></h1>
+        <p>Bridal, engagement and occasion makeup, thoughtfully crafted around your features and your personal style.</p>
         <div class="hero-actions">
           <a class="button button-gold" href="#contact">Enquire for your date <span aria-hidden="true">↗</span></a>
           <a class="button button-outline" href="#gallery">Explore the beauty edit</a>
         </div>
-        <p class="artistry-script hero-tagline">Grace in every detail.</p><div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
+        <div class="hero-work-stats" aria-label="Makeup artistry experience"><div><strong>500<span>+</span></strong><small>Makeup looks completed</small></div><div><strong class="stat-word">Bridal</strong><small>&amp; Occasion Artistry</small></div></div><div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
       </div>
       <figure class="hero-visual">
         <img src="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440" alt="Indian bride in red traditional attire with intricate jewellery, smiling with eyes closed" srcset="https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=640 640w, https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=960 960w, https://images.pexels.com/photos/35963257/pexels-photo-35963257.jpeg?auto=compress&cs=tinysrgb&w=1440 1440w" sizes="(max-width: 720px) 100vw, 56vw" fetchpriority="high" decoding="async">
