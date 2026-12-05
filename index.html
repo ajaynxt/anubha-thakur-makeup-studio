@@ -313,6 +313,128 @@
     
 .bridal-carousel{background:#500914;color:#fff;padding:30px 0;overflow:hidden}.bridal-carousel-layout{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,3fr) auto;gap:clamp(16px,2.3vw,36px);align-items:center}.bridal-carousel-copy{position:relative;isolation:isolate;padding:6px 0 22px}.bridal-carousel .eyebrow{color:#f2dfd1;font-size:9px;letter-spacing:.22em}.bridal-carousel-copy h2{font:500 clamp(28px,3vw,44px)/.98 var(--serif);letter-spacing:-.025em;margin:15px 0 9px}.bridal-carousel-copy h2 em{font-weight:400;color:#f9f1e7}.bridal-carousel-copy p{font:italic 17px/1.35 var(--serif);color:#ecd8c5;margin:0 0 16px}.bridal-explore{display:inline-flex;gap:20px;align-items:center;border:1px solid #c5a46b;padding:10px 14px;color:white;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.bridal-explore:hover{background:#c5a46b;color:#241418}.brush-decoration{position:absolute;width:110px;right:-10px;bottom:-14px;opacity:.78;z-index:-1;pointer-events:none}.brush-decoration svg{width:100%;display:block}.bridal-carousel-media{min-width:0}.bridal-track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}.bridal-track::-webkit-scrollbar{display:none}.bridal-slide{flex:0 0 calc((100% - 30px)/4);aspect-ratio:4/4.4;min-width:0;border:1px solid rgba(238,218,184,.72);padding:3px;overflow:hidden;background:#f4e9df;scroll-snap-align:start;cursor:zoom-in}.bridal-slide img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transition:transform .4s}.bridal-slide:hover img{transform:scale(1.05)}.bridal-slide--monochrome img{filter:grayscale(1) contrast(1.08)}.bridal-slide--monochrome{background:#111;border-color:#b99a69}.bridal-slide--monochrome:hover img{filter:grayscale(1) contrast(1.16)}.bridal-photo-note{font-size:9px;color:#e4c8c9;margin:8px 0 0;line-height:1.5}.bridal-controls{display:flex;gap:4px}.bridal-controls button{background:transparent;border:0;color:#e4ca94;font-size:24px;padding:6px;min-width:36px;min-height:44px}.bridal-controls button:disabled{opacity:.35;cursor:default}.bridal-controls button:focus-visible,.bridal-explore:focus-visible,.bridal-slide:focus-visible{outline:2px solid #fff;outline-offset:2px}.studio-map-section{padding:42px 0;background:#f7f4f1;color:#171416}.studio-map-layout{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.6fr);align-items:center;gap:clamp(24px,5vw,70px)}.studio-map-copy h2{font:500 clamp(32px,4vw,52px)/1 var(--serif);letter-spacing:-.035em;margin:16px 0}.studio-map-copy h2 em{color:var(--burgundy);font-weight:400}.studio-map-copy address{font:normal 13px/1.8 var(--sans);color:var(--muted);max-width:330px;margin-bottom:22px}.studio-map-frame{border:1px solid #ded5cd;background:#e7e0dd;overflow:hidden}.studio-map-frame iframe{display:block;width:100%;height:310px;border:0}.studio-map-note{margin:8px 0 0;font-size:10px;line-height:1.6;color:var(--muted)}@media(max-width:950px){.bridal-carousel-layout{grid-template-columns:1fr 2fr;gap:20px}.bridal-controls{grid-column:2;justify-content:flex-end;margin-top:-12px}.bridal-slide{flex-basis:calc((100% - 20px)/3)}}@media(max-width:720px){.bridal-carousel{padding:28px 0}.bridal-carousel-layout{grid-template-columns:1fr;gap:16px}.bridal-carousel-copy h2{font-size:40px}.bridal-carousel-copy{padding-bottom:0}.brush-decoration{width:136px;bottom:0;right:0;opacity:.95}.bridal-slide{flex-basis:calc((100% - 10px)/2.15)}.bridal-controls{grid-column:1;margin-top:-10px}.studio-map-section{padding:38px 0}.studio-map-layout{grid-template-columns:1fr;gap:24px}.studio-map-frame iframe{height:270px}}@media(prefers-reduced-motion:reduce){.bridal-track{scroll-behavior:auto}.bridal-slide img{transition:none}}
  .lightbox-image--monochrome{filter:grayscale(1) contrast(1.08)}
+    
+    /* Alternating luxury colour rhythm: white / burgundy / white. */
+    .intro{background:#fff}
+    .services{background:#500914;color:#fff}
+    .bridal-carousel{background:#500914;color:#fff}
+    .beauty-break{background:#fff;color:#171416}
+    .gallery{background:#500914;color:#fff}
+    .gallery .section-heading .eyebrow{color:#e2c58e}
+    .gallery .section-heading h2{color:#fff}
+    .gallery .section-heading h2 em{color:#e2c58e}
+    .gallery .section-heading p{color:#eadbdd}
+    .gallery .filter-btn{background:transparent;border-color:rgba(226,197,142,.65);color:#fff;min-height:42px}
+    .gallery .filter-btn:hover,.gallery .filter-btn[aria-pressed="true"]{background:#e2c58e;border-color:#e2c58e;color:#211418}
+    .gallery .gallery-note{color:#eadbdd}
+    .gallery .gallery-note strong{color:#e2c58e}
+    .artist{background:#fff;color:#171416}
+    .artist-copy .eyebrow{color:#8e642f}
+    .artist-copy h2{color:#171416}
+    .artist-copy h2 em{color:#6b1024}
+    .artist-copy p{color:#665e5d}
+    .artist-copy .signature{color:#6b1024}
+    .artist-copy .signature small{color:#766d70}
+    .artist-copy .signature-logo{filter:none}
+    .process{background:#500914;color:#fff}
+    .process .section-heading .eyebrow{color:#e2c58e}
+    .process .section-heading h2{color:#fff}
+    .process .section-heading h2 em{color:#e2c58e}
+    .process .section-heading p{color:#eadbdd}
+    .process-grid{border-color:rgba(226,197,142,.42)}
+    .process-step:not(:last-child):after{background:rgba(226,197,142,.34)}
+    .process-step span{color:#e2c58e}
+    .process-step h3{color:#fff}
+    .process-step p{color:#eadbdd}
+    .contact{background:#fff;color:#171416}
+    .contact:after{color:rgba(107,16,36,.035)}
+    .contact-copy .eyebrow{color:#8e642f}
+    .contact-copy h2{color:#171416}
+    .contact-copy h2 em{color:#6b1024}
+    .contact-copy p{color:#665e5d}
+    .contact-meta span{color:#947343}
+    .contact-meta a,.contact-meta address{color:#292327}
+    .booking-form{border:1px solid #e7e0dd;box-shadow:0 18px 55px rgba(35,17,22,.07)}
+    .studio-map-section{background:#500914;color:#fff}
+    .studio-map-copy .eyebrow{color:#e2c58e}
+    .studio-map-copy h2{color:#fff}
+    .studio-map-copy h2 em{color:#e2c58e}
+    .studio-map-copy address{color:#eadbdd}
+    .studio-map-copy .button{background:#e2c58e;border-color:#e2c58e;color:#211418}
+    .studio-map-copy .button:hover{background:#fff;border-color:#fff;color:#211418}
+    .studio-map-frame{border:1px solid rgba(226,197,142,.7);box-shadow:0 12px 36px rgba(0,0,0,.16)}
+    .studio-map-note{color:#eadbdd}
+    @media(max-width:720px){
+      :root{--wrap:calc(100% - 36px)}
+      html,body{overflow-x:clip}
+      .section{padding:64px 0}
+      .intro{padding:64px 0;gap:32px}
+      .intro-visual img{height:min(112vw,420px)}
+      .intro-copy h2,.section-heading h2{font-size:clamp(39px,11vw,48px)}
+      .section-heading{margin-bottom:26px}
+      .service-grid{grid-template-columns:1fr 1fr;border-color:rgba(226,197,142,.38)}
+      .service-card,.service-card:first-child,.service-card:nth-child(3){border-color:rgba(226,197,142,.3)}
+      .service-card:nth-child(n+3){border-top:1px solid rgba(226,197,142,.3)}
+      .service-card{min-height:218px;padding:20px 14px}
+      .service-card h3{font-size:clamp(20px,5.5vw,24px);line-height:1.08}
+      .service-card p{font-size:11px;line-height:1.65}
+      .service-card a{min-height:44px;align-items:center;margin-top:12px}
+      .bridal-carousel{padding:28px 0}
+      .bridal-carousel-layout{grid-template-columns:1fr;gap:16px}
+      .bridal-carousel-copy h2{font-size:clamp(36px,10vw,42px)}
+      .bridal-slide{flex-basis:calc((100% - 10px)/2.1);aspect-ratio:4/4.8}
+      .bridal-controls button{min-width:44px;min-height:44px}
+      .beauty-break{grid-template-columns:1fr;min-height:0}
+      .beauty-break-image{min-height:clamp(280px,78vw,430px)}
+      .beauty-break-copy{padding:48px 22px 54px}
+      .beauty-break-copy h2{font-size:clamp(42px,12vw,54px)}
+      .beauty-break-copy p{font-size:13px;line-height:1.85}
+      .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:clamp(155px,48vw,210px);gap:9px}
+      .gallery-item:nth-child(1){grid-row:span 2}
+      .gallery-item:nth-child(4){grid-column:auto}
+      .gallery-item:nth-child(5):not([hidden]){display:block}
+      .gallery-label{left:10px;bottom:10px}
+      .gallery-label strong{font-size:clamp(16px,4.8vw,20px)}
+      .gallery .filter-btn{padding:9px 11px;font-size:8px;min-height:42px}
+      .artist-grid{grid-template-columns:1fr;gap:34px}
+      .artist-photo{padding:0 0 22px 22px}
+      .artist-photo img{height:min(105vw,400px)}
+      .artist-copy h2{font-size:clamp(42px,12vw,54px)}
+      .artist-copy p{font-size:13px;line-height:1.85}
+      .artist-copy .signature-logo{width:min(200px,65vw)}
+      .process-grid{grid-template-columns:1fr 1fr;row-gap:22px}
+      .process-step{padding:20px 14px 8px 0}
+      .process-step:not(:last-child):after{right:8px}
+      .process-step:nth-child(2):after{display:none}
+      .process-step h3{font-size:22px;margin:14px 0 8px}
+      .process-step p{font-size:11px;line-height:1.75}
+      .contact-grid{grid-template-columns:1fr;gap:30px}
+      .contact-copy h2{font-size:clamp(44px,13vw,58px)}
+      .contact-copy p{font-size:13px;line-height:1.85}
+      .contact-meta{gap:16px;margin-top:28px}
+      .booking-form{padding:24px 18px}
+      .booking-form h3{font-size:30px}
+      .field input,.field select,.field textarea{min-height:44px;font-size:16px}
+      .form-submit{min-height:50px}
+      .studio-map-section{padding:38px 0}
+      .studio-map-layout{grid-template-columns:1fr;gap:22px}
+      .studio-map-frame iframe{height:260px}
+      .studio-map-copy address{max-width:100%}
+      .footer-top{align-items:flex-start;flex-direction:column}
+      .footer-links{gap:14px}
+      .footer-bottom{padding-bottom:74px}
+      .mobile-book{left:14px;right:14px;bottom:12px;min-height:52px;border:1px solid rgba(255,255,255,.25);border-radius:2px}
+    }
+    @media(max-width:480px){
+      .service-grid{grid-template-columns:1fr}
+      .service-card{min-height:190px;padding:20px 18px}
+      .service-card h3{font-size:24px}
+      .service-card p{max-width:300px;font-size:12px}
+      .gallery-grid{grid-auto-rows:clamp(150px,47vw,190px)}
+      .process-grid{grid-template-columns:1fr 1fr}
+      .process-step h3{font-size:20px}
+    }
+
     </style>
   <script type="application/ld+json">
   {
