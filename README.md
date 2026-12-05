@@ -22,17 +22,14 @@ A mobile-first, single-page luxury bridal and makeup artist website concept.
 The current gallery uses free-to-use Pexels editorial reference images to demonstrate the visual direction. These are **not Anubha's client photographs or portfolio work**. Replace them with Anubha's approved original photographs before presenting the site as her finished portfolio.
 
 Pexels image references (stock inspiration only):
-- https://www.pexels.com/photo/elegant-bridal-portrait-of-indian-bride-in-red-attire-35963257/ — Deepak Sharma
-- https://www.pexels.com/photo/bridal-wedding-portrait-15789321/ — Ajay Gill
-- https://www.pexels.com/photo/indian-bride-in-traditional-red-lehenga-portrait-31601245/ — Deepak Giri
-- https://www.pexels.com/photo/bride-getting-ready-with-professional-makeup-artist-34037599/ — Fahad Puthawala
-- https://www.pexels.com/photo/close-up-of-bride-s-makeup-application-34025152/ — Fahad Puthawala
-- https://www.pexels.com/photo/professional-makeup-artist-applying-bridal-makeup-34025154/ — Fahad Puthawala
-- https://www.pexels.com/photo/make-up-tools-on-a-brown-paper-8558533/ — Nataliya Vaitkevich
-- https://www.pexels.com/photo/a-flatlay-of-cosmetics-12955707/ — Atlantic Ambience
-- https://www.pexels.com/photo/person-holding-white-and-brown-makeup-brush-set-4620872/ — cottonbro studio
+- Pastel pink bridal carousel images from ShadiEvents: https://www.pexels.com/photo/indian-bride-in-pink-lehenga-33343599/ (image series IDs 33343599, 33343595, 33343603, 33343609, 33343593, 33343586)
+- https://www.pexels.com/photo/elegant-indian-bride-in-pink-lehenga-33343591/
+- https://www.pexels.com/photo/indian-bride-makeup-10954271/
+- https://www.pexels.com/photo/bridal-wedding-portrait-15789321/
+- https://www.pexels.com/photo/close-up-of-bride-s-makeup-application-34025152/
+- https://www.pexels.com/photo/professional-makeup-artist-applying-bridal-makeup-34025154/
 
-The demo uses responsive remote Pexels image URLs. Verify image loading and cropping in a browser before deployment. No stock person is presented as Anubha herself.
+The burgundy carousel now uses pastel pink/blush stock photos to maintain contrast. Stock images are visual placeholders only, not Anubha's own client work. Confirm each remote image and crop in a browser before deployment.
 
 ## Details to confirm before launch
 - WhatsApp number currently carried over from the previous project draft: +91 95827 75974
