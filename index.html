@@ -793,6 +793,72 @@
 @media(min-width:721px) and (max-height:800px){.hero-copy{padding-block:20px}.hero #hero-title{margin:12px 0}.hero-copy p{font-size:12px;line-height:1.6}.hero-actions{margin-top:15px}.hero-work-stats{margin-top:15px;padding-top:11px}.hero-copy .hero-note{margin-top:10px}}
 @media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero-copy{padding:24px 20px 22px}.hero #hero-title{font-size:clamp(32px,8.8vw,47px);margin:12px 0;line-height:1.05}.hero #hero-title>em.hero-impression{font-size:1.18em}.hero-copy p{font-size:12px;line-height:1.6}.hero-actions{margin-top:14px;gap:8px}.hero-actions .button{flex:1 1 135px;padding:0 8px;text-align:center;font-size:8px;min-height:44px}.hero-work-stats{margin-top:15px;padding-top:10px;gap:10px}.hero-work-stats strong{font-size:34px}.hero-work-stats strong.stat-word{font-size:28px}.hero-work-stats small{font-size:8px}.hero-copy .hero-note{margin-top:12px;font-size:7px}.hero-visual{height:clamp(200px,31svh,320px);min-height:0;max-height:none}.hero-visual img{object-position:center 13%}.hero-caption{bottom:15px;left:18px;right:18px}.hero-caption strong{font-size:20px}.hero-index{font-size:9px}.marquee-track{padding-block:10px;font-size:14px}}
 </style>
+<style id="compact-page-spacing">
+/* Compact, consistent spacing across the site; preserve readable content and touch targets. */
+:root{--section-space:clamp(38px,4.6vw,68px)}
+main>.section,main>.intro{padding-block:var(--section-space)}
+main>.intro{gap:clamp(24px,6vw,76px)}
+.intro-visual img{height:clamp(340px,39vw,490px)}
+.section-heading{margin-bottom:28px;gap:20px}
+.section-heading h2{margin-top:12px}
+.intro-copy h2,.artist-copy h2,.contact-copy h2,.beauty-break-copy h2{margin-block:16px}
+.intro-copy p,.artist-copy p{margin-block:10px}
+.services .service-card{min-height:188px;padding:20px}
+.lux-price-grid{gap:12px}
+.lux-price-card{padding:20px;gap:9px}
+.lux-price-note{margin-top:12px}
+.bridal-carousel{padding-block:24px}
+.bridal-carousel-copy{padding-block:0}
+.bridal-carousel-copy p{margin-bottom:12px}
+.editorial-interlude{padding-block:clamp(20px,2.7vw,34px)}
+.beauty-break{min-height:0}
+.beauty-break-image{min-height:clamp(340px,37vw,480px)}
+.beauty-break-copy{padding:clamp(28px,4.5vw,60px)}
+.beauty-break-copy .button{margin-top:16px}
+.filter-row{margin-bottom:18px}
+.gallery-note{margin-top:12px}
+.artist-grid,.contact-grid{gap:clamp(24px,5vw,64px)}
+.artist-photo img{height:clamp(340px,39vw,490px)}
+.process-step{padding-top:20px}
+.process-step h3{margin-top:14px}
+.reviews-heading{margin-bottom:24px}
+.review-feedback{margin-top:16px}
+.review-feedback .review-action{padding:20px}
+.contact-meta{gap:14px;margin-top:24px}
+.booking-form{padding:clamp(22px,3.2vw,36px)}
+.seo-faq-grid{gap:clamp(20px,4vw,48px)}
+.seo-faq-grid details{padding-block:13px}
+.coverage-grid{margin-bottom:18px}
+.coverage-grid article{padding:20px}
+.studio-map-section{padding-block:30px}
+.studio-map-layout{gap:clamp(20px,3.5vw,44px)}
+.footer{padding-top:26px}
+.footer-top{padding-bottom:18px}
+.footer-bottom{padding-top:16px}
+@media(max-width:720px){
+ :root{--section-space:36px}
+ main>.intro{gap:24px}
+ .section-heading{margin-bottom:20px}
+ .section-heading p{margin-top:10px}
+ .intro-visual img,.artist-photo img{height:clamp(240px,79vw,350px)}
+ .services .service-card{min-height:0;padding:18px 16px}
+ .lux-price-card{padding:18px;gap:8px}
+ .bridal-carousel{padding-block:24px}
+ .editorial-interlude{padding-block:22px}
+ .beauty-break-image{min-height:clamp(240px,68vw,340px)}
+ .beauty-break-copy{padding:32px 20px}
+ .artist-grid,.contact-grid{gap:24px}
+ .process-grid{row-gap:16px}
+ .process-step{padding-top:16px}
+ .reviews-heading{gap:12px;margin-bottom:20px}
+ .contact-meta{gap:12px;margin-top:20px}
+ .booking-form{padding:20px 16px}
+ .coverage-grid article{padding:14px 12px}
+ .studio-map-section{padding-block:28px}
+ .studio-map-layout{gap:16px}
+ .footer-bottom{padding-bottom:78px}
+}
+</style>
 </head>
 <body>
   <div class="topbar">Bridal · Engagement · Reception · Occasion Makeup &nbsp;—&nbsp; Delhi</div>
