@@ -704,6 +704,37 @@
 .hero-visual #hero-photo {object-fit:contain!important;object-position:center center!important;filter:none!important;transform:none!important;width:100%;height:100%;}
 .hero-visual:after {background:none!important;}
 @media(max-width:720px){.hero-visual {height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:1229/1536;} .hero-visual #hero-photo {position:absolute;inset:0;}}
+
+/* Original photography: editorial albums */
+#gallery {background:#fff!important;color:#171416!important;}
+#gallery .section-heading h2 {color:#171416!important;}
+#gallery .section-heading h2 em,#gallery .eyebrow{color:#6b1024!important;}
+#gallery .section-heading p{color:#665b5f!important;}
+.look-albums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px;align-items:start;}
+.look-album{min-width:0;border:1px solid #e8dce0;background:#fff;}
+.album-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;aspect-ratio:4/5;background:#210e15;}
+.album-track::-webkit-scrollbar{display:none;}
+#gallery .album-slide{flex:0 0 100%;width:100%;height:100%;min-width:0;aspect-ratio:auto!important;position:relative;scroll-snap-align:start;scroll-snap-stop:always;display:block;overflow:hidden;border:0;padding:0;border-radius:0;background:#210e15;}
+#gallery .album-slide img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center 32%;image-orientation:from-image;filter:none!important;transform:none!important;transition:none;}
+#gallery .album-slide:after{display:none!important;}
+#gallery .album-slide.royal-01 img,#gallery .album-slide.royal-02 img{object-position:center 60%;}
+#gallery .album-slide.royal-06 img{object-position:center 42%;}
+#gallery .album-slide.traditional-01 img{object-position:center top;}
+#gallery .album-slide.traditional-02 img{object-position:center;}
+#gallery .album-slide.classic-03 img,#gallery .album-slide.rose-02 img{object-position:center 22%;}
+.album-expand{position:absolute;right:12px;bottom:12px;width:34px;height:34px;display:grid;place-items:center;border:1px solid #ffffff99;background:#170a1099;color:#fff;font-size:18px;z-index:2;}
+.album-meta{padding:14px 15px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.album-meta small{font:500 8px/1.5 var(--sans);letter-spacing:.11em;color:#855462;}
+.album-meta h3{font:400 clamp(22px,2vw,32px)/1.15 var(--serif);color:#4d0b1c;margin:5px 0;}
+.album-meta p{font:400 11px/1.45 var(--sans);color:#6c6265;margin:0;}
+.album-navigation{flex:none;display:grid;justify-items:end;gap:6px;}
+.album-navigation span{color:#76616a;font-size:11px;font-variant-numeric:tabular-nums;}
+.album-navigation div{display:flex;gap:5px;}
+.album-navigation button{width:30px;height:30px;background:#fff;color:#6b1024;border:1px solid #cdb9bf;font-size:23px;line-height:1;cursor:pointer;}
+.album-navigation button:focus-visible,.album-track:focus-visible{outline:2px solid #6b1024;outline-offset:2px;}
+#lightbox-image{filter:none!important;image-orientation:from-image;object-fit:contain;}
+@media(max-width:900px){.look-albums{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}}
+@media(max-width:540px){.look-albums{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;}.album-meta{padding:10px 8px;align-items:flex-start;flex-direction:column;}.album-meta h3{font-size:22px;}.album-meta p{font-size:10px;}.album-navigation{width:100%;display:flex;justify-content:space-between;align-items:center;}.album-navigation button{width:32px;height:32px;}.album-expand{width:28px;height:28px;right:6px;bottom:6px;}}
 </style>
   <script type="application/ld+json">
 {
@@ -900,28 +931,27 @@
       </div>
     </section>
 
-    <section class="gallery section" id="gallery">
-      <div class="wrap">
-        <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">Selected bridal photographs</div><h2>The bridal <em>beauty edit.</em></h2></div>
-          <p>A focused collection of bridal looks, with the original photographs kept intact.</p>
-        </div>
-        <div class="gallery-grid" data-reveal>
-          <button class="gallery-item" type="button" data-full="assets/anubha-gallery-02.svg" data-caption="Red bridal portrait">
-            <img src="assets/anubha-gallery-02.svg" alt="Bridal portrait in red traditional attire with gold jewellery" loading="lazy" decoding="async">
-            <span class="gallery-label"><small>01 / Bridal</small><strong>The bridal portrait</strong></span>
-          </button>
-          <button class="gallery-item" type="button" data-full="assets/anubha-gallery-03.svg" data-caption="Full-length red bridal look">
-            <img src="assets/anubha-gallery-03.svg" alt="Full-length bridal portrait in a detailed red lehenga" loading="lazy" decoding="async">
-            <span class="gallery-label"><small>02 / Bridal</small><strong>The complete look</strong></span>
-          </button>
-          <button class="gallery-item" type="button" data-full="assets/anubha-gallery-04.svg" data-caption="Bridal beauty close-up">
-            <img src="assets/anubha-gallery-04.svg" alt="Close-up bridal portrait with traditional gold jewellery" loading="lazy" decoding="async">
-            <span class="gallery-label"><small>03 / Details</small><strong>Beauty in detail</strong></span>
-          </button>
-        </div>
-      </div>
-    </section>
+    <section class="gallery section" id="gallery"><div class="wrap"><div class="section-heading" data-reveal><div><div class="eyebrow">The signature collections</div><h2>The bridal <em>beauty edit.</em></h2></div><p>Explore every look, from soft elegance to timeless bridal artistry.</p></div><div class="look-albums"><article class="look-album"><div class="album-track" tabindex="0" aria-label="Royal Maroon photo album"><button class="gallery-item album-slide royal-03" type="button" data-full="assets/portfolio/royal-03.webp" data-caption="Royal Maroon · 1 / 6" aria-label="Expand Royal Maroon photo 1"><img src="assets/portfolio/royal-03.webp" alt="Royal Maroon makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide royal-01" type="button" data-full="assets/portfolio/royal-01.webp" data-caption="Royal Maroon · 2 / 6" aria-label="Expand Royal Maroon photo 2"><img src="assets/portfolio/royal-01.webp" alt="Royal Maroon makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide royal-02" type="button" data-full="assets/portfolio/royal-02.webp" data-caption="Royal Maroon · 3 / 6" aria-label="Expand Royal Maroon photo 3"><img src="assets/portfolio/royal-02.webp" alt="Royal Maroon makeup portrait 3" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide royal-04" type="button" data-full="assets/portfolio/royal-04.webp" data-caption="Royal Maroon · 4 / 6" aria-label="Expand Royal Maroon photo 4"><img src="assets/portfolio/royal-04.webp" alt="Royal Maroon makeup portrait 4" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide royal-05" type="button" data-full="assets/portfolio/royal-05.webp" data-caption="Royal Maroon · 5 / 6" aria-label="Expand Royal Maroon photo 5"><img src="assets/portfolio/royal-05.webp" alt="Royal Maroon makeup portrait 5" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide royal-06" type="button" data-full="assets/portfolio/royal-06.webp" data-caption="Royal Maroon · 6 / 6" aria-label="Expand Royal Maroon photo 6"><img src="assets/portfolio/royal-06.webp" alt="Royal Maroon makeup portrait 6" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>01 / THE BEAUTY EDIT</small><h3>Royal Maroon</h3><p>Rich tones · statement eyes</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 6</span><div><button type="button" data-album-step="-1" aria-label="Previous Royal Maroon photo">‹</button><button type="button" data-album-step="1" aria-label="Next Royal Maroon photo">›</button></div></div></div></article>
+<article class="look-album"><div class="album-track" tabindex="0" aria-label="Classic Red photo album"><button class="gallery-item album-slide classic-02" type="button" data-full="assets/portfolio/classic-02.webp" data-caption="Classic Red · 1 / 4" aria-label="Expand Classic Red photo 1"><img src="assets/portfolio/classic-02.webp" alt="Classic Red makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide classic-01" type="button" data-full="assets/portfolio/classic-01.webp" data-caption="Classic Red · 2 / 4" aria-label="Expand Classic Red photo 2"><img src="assets/portfolio/classic-01.webp" alt="Classic Red makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide classic-03" type="button" data-full="assets/portfolio/classic-03.webp" data-caption="Classic Red · 3 / 4" aria-label="Expand Classic Red photo 3"><img src="assets/portfolio/classic-03.webp" alt="Classic Red makeup portrait 3" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide classic-04" type="button" data-full="assets/portfolio/classic-04.webp" data-caption="Classic Red · 4 / 4" aria-label="Expand Classic Red photo 4"><img src="assets/portfolio/classic-04.webp" alt="Classic Red makeup portrait 4" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>02 / THE BEAUTY EDIT</small><h3>Classic Red</h3><p>Traditional bridal · golden details</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 4</span><div><button type="button" data-album-step="-1" aria-label="Previous Classic Red photo">‹</button><button type="button" data-album-step="1" aria-label="Next Classic Red photo">›</button></div></div></div></article>
+<article class="look-album"><div class="album-track" tabindex="0" aria-label="Pastel Elegance photo album"><button class="gallery-item album-slide pastel-01" type="button" data-full="assets/portfolio/pastel-01.webp" data-caption="Pastel Elegance · 1 / 2" aria-label="Expand Pastel Elegance photo 1"><img src="assets/portfolio/pastel-01.webp" alt="Pastel Elegance makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide pastel-02" type="button" data-full="assets/portfolio/pastel-02.webp" data-caption="Pastel Elegance · 2 / 2" aria-label="Expand Pastel Elegance photo 2"><img src="assets/portfolio/pastel-02.webp" alt="Pastel Elegance makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>03 / THE BEAUTY EDIT</small><h3>Pastel Elegance</h3><p>Soft glam · delicate styling</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 2</span><div><button type="button" data-album-step="-1" aria-label="Previous Pastel Elegance photo">‹</button><button type="button" data-album-step="1" aria-label="Next Pastel Elegance photo">›</button></div></div></div></article>
+<article class="look-album"><div class="album-track" tabindex="0" aria-label="Bridal Details photo album"><button class="gallery-item album-slide traditional-01" type="button" data-full="assets/portfolio/traditional-01.webp" data-caption="Bridal Details · 1 / 2" aria-label="Expand Bridal Details photo 1"><img src="assets/portfolio/traditional-01.webp" alt="Bridal Details makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide traditional-02" type="button" data-full="assets/portfolio/traditional-02.webp" data-caption="Bridal Details · 2 / 2" aria-label="Expand Bridal Details photo 2"><img src="assets/portfolio/traditional-02.webp" alt="Bridal Details makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>04 / THE BEAUTY EDIT</small><h3>Bridal Details</h3><p>Red lips · emerald jewellery</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 2</span><div><button type="button" data-album-step="-1" aria-label="Previous Bridal Details photo">‹</button><button type="button" data-album-step="1" aria-label="Next Bridal Details photo">›</button></div></div></div></article>
+<article class="look-album"><div class="album-track" tabindex="0" aria-label="Rose & Gold photo album"><button class="gallery-item album-slide rose-01" type="button" data-full="assets/portfolio/rose-01.webp" data-caption="Rose & Gold · 1 / 2" aria-label="Expand Rose & Gold photo 1"><img src="assets/portfolio/rose-01.webp" alt="Rose & Gold makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide rose-02" type="button" data-full="assets/portfolio/rose-02.webp" data-caption="Rose & Gold · 2 / 2" aria-label="Expand Rose & Gold photo 2"><img src="assets/portfolio/rose-02.webp" alt="Rose & Gold makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>05 / THE BEAUTY EDIT</small><h3>Rose & Gold</h3><p>Soft pink · luminous finish</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 2</span><div><button type="button" data-album-step="-1" aria-label="Previous Rose & Gold photo">‹</button><button type="button" data-album-step="1" aria-label="Next Rose & Gold photo">›</button></div></div></div></article>
+<article class="look-album"><div class="album-track" tabindex="0" aria-label="After Dark photo album"><button class="gallery-item album-slide noir-01" type="button" data-full="assets/portfolio/noir-01.webp" data-caption="After Dark · 1 / 3" aria-label="Expand After Dark photo 1"><img src="assets/portfolio/noir-01.webp" alt="After Dark makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide noir-02" type="button" data-full="assets/portfolio/noir-02.webp" data-caption="After Dark · 2 / 3" aria-label="Expand After Dark photo 2"><img src="assets/portfolio/noir-02.webp" alt="After Dark makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide noir-03" type="button" data-full="assets/portfolio/noir-03.webp" data-caption="After Dark · 3 / 3" aria-label="Expand After Dark photo 3"><img src="assets/portfolio/noir-03.webp" alt="After Dark makeup portrait 3" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>06 / THE BEAUTY EDIT</small><h3>After Dark</h3><p>Deep burgundy · studio portraits</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 3</span><div><button type="button" data-album-step="-1" aria-label="Previous After Dark photo">‹</button><button type="button" data-album-step="1" aria-label="Next After Dark photo">›</button></div></div></div></article>
+<article class="look-album"><div class="album-track" tabindex="0" aria-label="Occasion Beauty photo album"><button class="gallery-item album-slide occasion-01" type="button" data-full="assets/portfolio/occasion-01.webp" data-caption="Occasion Beauty · 1 / 2" aria-label="Expand Occasion Beauty photo 1"><img src="assets/portfolio/occasion-01.webp" alt="Occasion Beauty makeup portrait 1" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button>
+<button class="gallery-item album-slide occasion-02" type="button" data-full="assets/portfolio/occasion-02.webp" data-caption="Occasion Beauty · 2 / 2" aria-label="Expand Occasion Beauty photo 2"><img src="assets/portfolio/occasion-02.webp" alt="Occasion Beauty makeup portrait 2" loading="lazy" decoding="async"><span class="album-expand" aria-hidden="true">↗</span></button></div><div class="album-meta"><div><small>07 / THE BEAUTY EDIT</small><h3>Occasion Beauty</h3><p>Vibrant silk · festive makeup</p></div><div class="album-navigation"><span class="album-count" aria-live="polite">1 / 2</span><div><button type="button" data-album-step="-1" aria-label="Previous Occasion Beauty photo">‹</button><button type="button" data-album-step="1" aria-label="Next Occasion Beauty photo">›</button></div></div></div></article></div></div></section>
 
     <section class="artist section" id="artist">
       <div class="wrap artist-grid">
@@ -1078,6 +1108,15 @@
       lightboxImage.classList.remove("lightbox-image--monochrome");
       if (lastFocusedElement) lastFocusedElement.focus();
     }
+
+    document.querySelectorAll(".look-album").forEach(function(album) {
+      const track=album.querySelector(".album-track"), slides=Array.from(track.children), count=album.querySelector(".album-count");
+      const current=()=>Math.min(slides.length-1,Math.max(0,Math.round(track.scrollLeft/Math.max(1,track.clientWidth))));
+      function go(step){const next=(current()+step+slides.length)%slides.length;track.scrollTo({left:next*track.clientWidth,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});}
+      track.addEventListener("scroll",()=>{count.textContent=(current()+1)+" / "+slides.length;},{passive:true});
+      album.querySelectorAll("[data-album-step]").forEach(btn=>btn.addEventListener("click",()=>go(Number(btn.dataset.albumStep))));
+      track.addEventListener("keydown",event=>{if(event.key==="ArrowLeft"||event.key==="ArrowRight"){event.preventDefault();go(event.key==="ArrowLeft"?-1:1);}});
+    });
     document.querySelectorAll('.gallery-item').forEach(function (item) {
       item.addEventListener("click", function () {
         lastFocusedElement = item;
