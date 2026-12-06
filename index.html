@@ -668,61 +668,6 @@
     }
 
   
-    /* Anubha Thakur wordmark — inspired by the spaced MAKEOVER lettering in the original logo. */
-    .hero{background:#fff;color:#171416}
-    .hero-copy{background:#fff}
-    .hero-copy:after{color:rgba(23,20,22,.035)}
-    .hero .eyebrow{color:#6b1024}
-    .hero #hero-title.hero-wordmark{
-      display:flex;flex-direction:column;align-items:flex-start;gap:3px;
-      width:100%;max-width:100%;margin:28px 0 26px;
-      color:#111;font-family:"Bodoni Moda",Georgia,serif;
-      font-size:clamp(43px,5.1vw,76px);font-weight:500;
-      line-height:1.02;letter-spacing:.105em;
-      text-transform:uppercase;overflow:visible;
-    }
-    .hero-wordmark .wordmark-line{display:block;white-space:nowrap}
-    .hero-wordmark .wordmark-line-second{
-      font-size:.78em;letter-spacing:.19em;margin-left:3px;
-    }
-    .hero-wordmark .wordmark-letter{
-      display:inline-block;opacity:0;transform:translateY(10px);
-      filter:blur(3px);will-change:opacity,transform,filter;
-    }
-    .hero-wordmark.is-typing .wordmark-letter{
-      animation:wordmarkLetterIn .58s cubic-bezier(.2,.7,.2,1) both;
-      animation-delay:calc(var(--char-index)*72ms + 120ms);
-    }
-    @keyframes wordmarkLetterIn{
-      0%{opacity:0;transform:translateY(10px);filter:blur(3px)}
-      100%{opacity:1;transform:translateY(0);filter:blur(0)}
-    }
-    .hero-wordmark:after{
-      content:"";display:block;width:62px;height:1px;
-      background:#8c1d32;margin-top:17px;opacity:.85;
-    }
-    .hero-copy p{color:#655d5f}
-    .hero .hero-note{color:#766d70}
-    .hero .hero-note:before{background:#c5a46b}
-    .hero .hero-work-stats{border-top-color:rgba(107,16,36,.2)}
-    .hero .hero-work-stats>div+div{border-left-color:rgba(107,16,36,.16)}
-    .hero .hero-work-stats strong{color:#6b1024}
-    .hero .hero-work-stats small{color:#766d70}
-    .hero .button-outline{color:#171416;border-color:rgba(23,20,22,.32)}
-    .hero .button-outline:hover{background:#171416;color:#fff;border-color:#171416}
-    @media(max-width:720px){
-      .hero #hero-title.hero-wordmark{
-        font-size:clamp(39px,10.5vw,61px);letter-spacing:.085em;
-        gap:4px;margin:22px 0 22px;
-      }
-      .hero-wordmark .wordmark-line-second{letter-spacing:.16em}
-      .hero-wordmark:after{margin-top:13px;width:48px}
-    }
-    @media(prefers-reduced-motion:reduce){
-      .hero-wordmark .wordmark-letter{opacity:1;transform:none;filter:none}
-      .hero-wordmark.is-typing .wordmark-letter{animation:none}
-    }
-
   </style>
   <script type="application/ld+json">
 {
@@ -847,7 +792,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="eyebrow">Professional Makeup Artist · Across Delhi</div>
-        <h1 id="hero-title" class="hero-wordmark" aria-label="Anubha Thakur"><span class="wordmark-line" aria-hidden="true">ANUBHA</span><span class="wordmark-line wordmark-line-second" aria-hidden="true">THAKUR</span></h1>
+        <h1 id="hero-title"><span>Makeup artistry.</span><em>Your beauty.</em><span>Beyond the day.</span></h1>
         <p>Anubha Thakur is a professional makeup artist serving Delhi, based in Burari. From bridal and pre-wedding looks to engagement, reception and party makeup, discover artistry shaped around your features and style.</p>
         <div class="hero-actions">
           <a class="button button-gold" href="#contact">Enquire for your date <span aria-hidden="true">↗</span></a>
@@ -1093,33 +1038,6 @@
   <script>
     document.body.classList.add("js-ready");
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    // Reveal the brand name letter by letter, using the original logo's MAKEOVER-style typography.
-    const heroWordmark = document.querySelector(".hero-wordmark");
-    if (heroWordmark) {
-      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      heroWordmark.querySelectorAll(".wordmark-line").forEach(function (line, lineIndex) {
-        const label = line.textContent.trim();
-        line.textContent = "";
-        Array.from(label).forEach(function (character, index) {
-          const letter = document.createElement("span");
-          letter.className = "wordmark-letter";
-          letter.textContent = character;
-          letter.style.setProperty("--char-index", String(index + (lineIndex * 7)));
-          line.appendChild(letter);
-        });
-      });
-      if (reducedMotion) {
-        heroWordmark.querySelectorAll(".wordmark-letter").forEach(function (letter) {
-          letter.style.opacity = "1";
-          letter.style.transform = "none";
-          letter.style.filter = "none";
-        });
-      } else {
-        requestAnimationFrame(function () { heroWordmark.classList.add("is-typing"); });
-      }
-    }
-
 
     const menuToggle = document.querySelector(".menu-toggle");
     const mobileMenu = document.getElementById("mobile-menu");
