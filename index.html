@@ -1971,5 +1971,8 @@ setInterval(()=>{if(!busy&&allowed()&&!timer)schedule(650);},900);
 })();
 </script>
 
+<script id="at-hd-gallery">
+(()=>{const prefix="https://image.wedmegood.com/resized/450X/";const upgrades=new Map();function test(url){return new Promise(resolve=>{const p=new Image();p.onload=()=>resolve(p.naturalWidth>450?url:null);p.onerror=()=>resolve(null);p.src=url})}function source(src){if(!upgrades.has(src)){upgrades.set(src,(async()=>await test(src.replace("/resized/450X/","/"))||await test(src.replace("/resized/450X/","/resized/1280X/"))||src)())}return upgrades.get(src)}function upgrade(img){const initial=img.getAttribute("src");if(!initial?.startsWith(prefix))return;source(initial).then(url=>{if(img.getAttribute("src")===initial&&url!==initial)img.src=url})}const images=[...document.querySelectorAll('img[src^="'+prefix+'"]')].filter(img=>!img.closest("dialog,.lightbox"));if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){observer.unobserve(e.target);upgrade(e.target)}})},{rootMargin:"150px"});images.forEach(img=>observer.observe(img))}else{images.forEach(upgrade)}})();
+</script>
 </body>
 </html>
