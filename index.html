@@ -866,6 +866,68 @@
       .coverage-grid p{font-size:12px}
       .studio-map-frame iframe{height:230px}
     }
+  
+    /* Framed original hero portrait: intentional gold trim, no image alteration. */
+    .hero .hero-visual{background:radial-gradient(ellipse at 50% 38%,#500914 0%,#310b12 62%,#210709 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:clamp(18px,2.4vw,34px) clamp(18px,3.5vw,48px);min-width:0;min-height:0;isolation:isolate}
+    .hero .hero-portrait-frame{position:relative;width:min(100%,430px,calc(100svh * .55));padding:8px;border:1px solid #c5a46b;background:#310b12;box-shadow:0 12px 32px #16060955;flex-shrink:0}
+    .hero .hero-portrait-frame:before,.hero .hero-portrait-frame:after{content:"";position:absolute;width:24px;height:24px;border-color:#e2cfaa;border-style:solid;pointer-events:none;z-index:2}
+    .hero .hero-portrait-frame:before{left:-4px;top:-4px;border-width:2px 0 0 2px}
+    .hero .hero-portrait-frame:after{right:-4px;bottom:-4px;border-width:0 2px 2px 0}
+    .hero .hero-portrait-frame #hero-photo{position:static;display:block;width:100%;height:auto;max-height:none;aspect-ratio:1229/1536;object-fit:contain;object-position:center;filter:none;transform:none;border:1px solid #c5a46b55}
+    .hero .hero-caption{position:static;width:min(100%,430px);align-items:end;gap:12px;margin-top:0}
+    .hero .hero-caption small{margin-bottom:3px}
+    .hero .hero-caption strong{font-size:clamp(21px,2.1vw,29px)}
+    .hero .hero-visual:after{display:none}
+    @media(max-width:720px){.hero .hero-visual{padding:18px 24px 20px;gap:12px;aspect-ratio:auto;height:auto;max-height:none}.hero .hero-portrait-frame{width:min(100%,340px);padding:6px}.hero .hero-caption{width:min(100%,340px)}}
+    /* Alternate the major sections, retaining the original hero palette. */
+    main>.intro,main>.lux-pricing,main>.beauty-break,main>.artist,main>.client-reviews,main>.seo-faq,main>.studio-map-section{background:#fff!important;color:#171416!important}
+    main>.services,main>.bridal-carousel,main>.gallery,main>.process,main>.contact,main>.delhi-coverage{background:#500914!important;color:#fff!important}
+    main>.bridal-carousel .eyebrow,main>.bridal-carousel h2 em{color:#e2cfaa!important}
+    main>.bridal-carousel h2,main>.bridal-carousel .bridal-explore,main>.bridal-carousel .bridal-controls button{color:#fff!important}
+    main>.bridal-carousel p{color:#eadbdd!important}
+    main>.beauty-break .eyebrow,main>.beauty-break h2 em{color:#6b1024!important}
+    main>.beauty-break h2{color:#171416!important}
+    main>.beauty-break p{color:#665e5d!important}
+    main>.beauty-break .button-gold{background:#6b1024!important;color:#fff!important;border-color:#6b1024!important}
+    main>.beauty-break .beauty-break-image{background:#fff;padding:20px}
+    main>.beauty-break .beauty-break-image img{width:auto;max-width:100%;max-height:420px;height:auto;object-fit:contain}
+    main>.gallery .section-heading .eyebrow,main>.gallery .section-heading h2 em,main>.gallery .gallery-note strong{color:#e2cfaa!important}
+    main>.gallery .section-heading h2{color:#fff!important}
+    main>.gallery .section-heading p,main>.gallery .gallery-note{color:#eadbdd!important}
+    main>.gallery .filter-btn{background:transparent!important;border-color:#c5a46b!important;color:#fff!important}
+    main>.gallery .filter-btn:hover,main>.gallery .filter-btn[aria-pressed="true"]{background:#e2cfaa!important;color:#211418!important;border-color:#e2cfaa!important}
+    main>.gallery .ig-profile-link{color:#fff!important;border-color:#c5a46b!important}
+    main>.artist .artist-copy .eyebrow,main>.artist .artist-copy h2 em{color:#6b1024!important}
+    main>.artist .artist-copy h2{color:#171416!important}
+    main>.artist .artist-copy p{color:#665e5d!important}
+    main>.artist .artist-copy .signature-logo{filter:none!important}
+    main>.process .section-heading .eyebrow,main>.process .section-heading h2 em,main>.process .process-step span{color:#e2cfaa!important}
+    main>.process .section-heading h2,main>.process .process-step h3{color:#fff!important}
+    main>.process .section-heading p,main>.process .process-step p{color:#eadbdd!important}
+    main>.process .process-grid{border-color:#c5a46b88!important}
+    main>.process .process-step:not(:last-child):after{background:#c5a46b55!important}
+    main>.client-reviews .reviews-heading h2,main>.client-reviews .reviews-rating strong{color:#171416!important}
+    main>.client-reviews .reviews-heading .eyebrow,main>.client-reviews .reviews-heading h2 em,main>.client-reviews .reviews-rating a{color:#6b1024!important}
+    main>.client-reviews .reviews-rating span:not(.reviews-stars),main>.client-reviews .reviews-note{color:#665e5d!important}
+    main>.contact .contact-copy .eyebrow,main>.contact .contact-copy h2 em,main>.contact .contact-meta span{color:#e2cfaa!important}
+    main>.contact .contact-copy h2,main>.contact .contact-meta a,main>.contact .contact-meta address{color:#fff!important}
+    main>.contact .contact-copy p{color:#eadbdd!important}
+    main>.seo-faq .eyebrow,main>.seo-faq h2 em{color:#6b1024!important}
+    main>.seo-faq .section-heading h2{color:#171416!important}
+    main>.seo-faq .section-heading p,main>.seo-faq .seo-faq-grid p{color:#665e5d!important}
+    main>.seo-faq .seo-faq-grid .button{background:#6b1024;color:#fff;border-color:#6b1024}
+    main>.delhi-coverage .eyebrow,main>.delhi-coverage h2 em{color:#e2cfaa!important}
+    main>.delhi-coverage .section-heading h2{color:#fff!important}
+    main>.delhi-coverage .section-heading p{color:#eadbdd!important}
+    main>.delhi-coverage .coverage-grid article{background:#500914}
+    main>.delhi-coverage .coverage-grid h3{color:#e2cfaa}
+    main>.delhi-coverage .coverage-grid p{color:#fff}
+    main>.delhi-coverage .button{background:#e2cfaa;color:#211418;border-color:#e2cfaa}
+    main>.studio-map-section .studio-map-copy .eyebrow,main>.studio-map-section .studio-map-copy h2 em{color:#6b1024!important}
+    main>.studio-map-section .studio-map-copy h2{color:#171416!important}
+    main>.studio-map-section .studio-map-copy address,main>.studio-map-section .studio-map-note{color:#665e5d!important}
+    main>.studio-map-section .studio-map-copy .button{background:#6b1024!important;color:#fff!important;border-color:#6b1024!important}
+    @media(max-width:720px){main>.beauty-break .beauty-break-image img{max-height:340px}}
   </style>
   <script type="application/ld+json">
 {
@@ -999,7 +1061,7 @@
         <div class="hero-work-stats" aria-label="Makeup artistry experience"><div><strong>500<span>+</span></strong><small>Makeup looks completed</small></div><div><strong class="stat-word">Artistry</strong><small>Bridal · Pre-wedding · Events</small></div></div><div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
       </div>
       <figure class="hero-visual">
-        <img id="hero-photo" src="assets/hero-approved.png" alt="Bridal portrait in red traditional attire with gold jewellery" width="1229" height="1536" fetchpriority="high" decoding="async">
+        <div class="hero-portrait-frame"><img id="hero-photo" src="assets/hero-approved.png" alt="Bridal portrait in red traditional attire with gold jewellery" width="1229" height="1536" fetchpriority="high" decoding="async"></div>
         <figcaption class="hero-caption">
           <div><small>Bridal Makeup</small><strong>Anubha Thakur</strong></div>
           <span class="hero-index">BRIDAL / 01</span>
@@ -1059,11 +1121,11 @@
 
     <section class="beauty-break">
       <div class="beauty-break-image">
-        <img src="assets/portfolio/royal-04-upright.svg" alt="Bridal Makeup — detail portrait" loading="lazy" decoding="async">
+        <img src="assets/portfolio/classic-01-upright.svg" alt="Smiling bride with classic red bridal makeup and gold jewellery" loading="lazy" decoding="async">
       </div>
       <div class="beauty-break-copy" data-reveal>
         <div class="eyebrow">Bridal Artistry</div>
-        <h2>Wedding day <em>makeup.</em></h2>
+        <h2>Wedding Day <em>Makeup.</em></h2>
         <p>Makeup and styling tailored to your wedding outfit, features and preferred finish.</p>
         <a class="button button-gold" href="#contact">Plan your look <span aria-hidden="true">↗</span></a>
       </div>
