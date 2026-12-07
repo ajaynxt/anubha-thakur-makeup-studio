@@ -1249,6 +1249,29 @@ main#home #artist .artist-photo .editorial-photo-mount{width:100%;max-width:590p
   main#home #instagram-portfolio #reel-track .reel-cover-card{flex:0 0 calc((100% - 2 * var(--reel-gap))/3);width:calc((100% - 2 * var(--reel-gap))/3);max-width:none;min-width:0;box-sizing:border-box;scroll-snap-align:start}
   main#home #instagram-portfolio #reel-track .reel-cover{width:100%;aspect-ratio:9/16}
 }
+
+/* Responsive audit: faster mobile first paint, compact hero, tablet navigation. */
+@media(max-width:720px){
+  main#home>.hero .hero-copy{padding:24px 20px 20px}
+  main#home>.hero .hero-copy>.eyebrow,main#home>.hero .hero-copy>h1,main#home>.hero .hero-copy>p,main#home>.hero .hero-actions,main#home>.hero .hero-work-stats,main#home>.hero .hero-note{animation:none!important;opacity:1!important;transform:none!important}
+  main#home>.hero .hero-copy h1{margin:13px 0 12px}
+  main#home>.hero .hero-actions{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:8px;margin-top:20px}
+  main#home>.hero .hero-actions .button{width:100%;min-width:0;min-height:46px;padding:10px 6px;justify-content:center;font-size:9px;letter-spacing:.08em;text-align:center;white-space:normal}
+  main#home>.hero .hero-work-stats{margin-top:16px;padding-top:12px;gap:12px}
+  main#home>.hero .hero-work-stats strong{font-size:36px}
+  main#home>.hero .hero-work-stats strong.stat-word{font-size:27px}
+  main#home>.hero .hero-copy .hero-note{margin-top:12px}
+  main#home>.hero .hero-visual{padding-top:10px}
+  main#home #contact .function-option{min-height:36px;font-size:11px}
+  main#home #contact .booking-form{scroll-margin-top:84px}
+}
+@media(min-width:721px) and (max-width:1100px){
+  .header .nav-links,.header .nav>.nav-cta{display:none}
+  .header .menu-toggle{display:flex}
+  .header .mobile-menu{position:absolute;top:100%;left:0;right:0;background:white;border-bottom:1px solid #e7e0dd;padding:12px 24px 20px;box-shadow:0 16px 24px rgba(0,0,0,.08)}
+  .header .mobile-menu.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+  .header .mobile-menu a{padding:14px 4px;border-bottom:1px solid #e7e0dd;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+}
 </style>
   <script type="application/ld+json">
 {
@@ -1365,7 +1388,7 @@ main#home #artist .artist-photo .editorial-photo-mount{width:100%;max-width:590p
       <a href="#services">Services</a><a href="#pricing">Pricing</a>
       <a href="#gallery">The Beauty Edit</a>
       <a href="#artist">The Artist</a>
-      <a href="#contact">Contact & Booking</a>
+      <a href="gallery.html">All Photos</a><a href="#makeup-faq">FAQ</a><a href="#delhi-service-areas">Service areas</a><a href="#contact">Contact & Booking</a>
     </nav>
   </header>
 
