@@ -1421,8 +1421,8 @@
       portfolioTrack.replaceChildren();portfolioRows=[];activeRow=0;nextAutoRow=0;
       if(fullPortfolio){groupedPhotos.forEach(g=>{g.items.forEach(item=>{item.hidden=false;g.grid.appendChild(item);});g.group.hidden=!selected.includes(g);portfolioTrack.appendChild(g.group);});portfolioTrack.removeAttribute("tabindex");portfolioTrack.removeAttribute("aria-label");}
       else {
-        const preferred={"pastel":1,"royal":3,"traditional":1,"noir":0,"classic":3,"rose":0,"occasion":0,"hd-natural":0,"hd-wedding":0};
-        const priority=["pastel","royal","traditional","noir","classic","rose","occasion","hd-natural","hd-wedding"];
+        const preferred={"pastel":1,"royal":3,"traditional":0,"noir":0,"classic":3,"rose":0,"occasion":0,"hd-natural":0,"hd-wedding":0};
+        const priority=["traditional","pastel","noir","rose","royal","classic","occasion","hd-natural","hd-wedding"];
         const albumId=g=>g.items[0]?.dataset.album||"";
         const rank=g=>{const n=priority.indexOf(albumId(g));return n<0?priority.length:n;};
         const ordered=selected.slice().sort((a,b)=>rank(a)-rank(b));
