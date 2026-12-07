@@ -1,0 +1,27 @@
+/* Unified navigation across every site page */
+body>.at-topbar{flex:none;width:100%;min-height:34px;height:auto;display:flex;align-items:center;justify-content:center;padding:8px 12px;background:#430a18;color:#f9f2ea;font:400 9px/1.45 "Jost",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-align:center}
+body>.at-site-header{position:sticky;top:0;z-index:50;display:block;width:100%;max-width:none;margin:0;padding:0;flex:none;background:rgba(255,255,255,.98);border-bottom:1px solid rgba(23,20,22,.08);box-shadow:none}
+.at-site-header .at-nav{width:min(1240px,calc(100% - 64px));height:82px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.at-site-header .at-brand{display:block;flex:0 1 auto;min-width:0;line-height:1}
+.at-site-header .at-brand img{display:block;width:clamp(160px,14vw,210px);height:auto;max-width:100%}
+.at-site-header .at-nav-links{display:flex;align-items:center;gap:clamp(12px,1.35vw,20px);font:400 10px/1.5 "Jost",system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#4f484a;white-space:nowrap}
+.at-site-header a{text-decoration:none}
+.at-site-header .at-nav-links a{position:relative;padding:10px 0;transition:color .2s}
+.at-site-header .at-nav-links a:not(.at-portfolio)::after{content:"";position:absolute;bottom:4px;left:0;right:0;height:1px;background:#c5a46b;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.at-site-header .at-nav-links a:hover::after,.at-site-header .at-nav-links a[aria-current="page"]::after{transform:scaleX(1)}
+.at-site-header .at-nav-links .at-portfolio,.at-site-header .at-mobile-menu .at-portfolio{display:inline-flex;align-items:center;justify-content:center;background:#500914;color:#fff;border:1px solid #500914;border-radius:4px;padding:9px 13px;min-height:36px;transition:background .2s}
+.at-site-header .at-portfolio:hover{background:#781c30}
+.at-site-header .at-enquire{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 14px;border:1px solid #6b1024;background:#6b1024;color:#fff;font:400 10px/1.4 "Jost",system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;flex-shrink:0;transition:background .2s}
+.at-site-header .at-enquire:hover{background:#171416}
+.at-site-header .at-menu-toggle{display:none;width:44px;height:44px;padding:0;align-items:center;justify-content:center;border:1px solid #e7e0dd;background:#fff;color:#171416;cursor:pointer;flex-shrink:0}
+.at-site-header .at-menu-toggle span,.at-site-header .at-menu-toggle span::before,.at-site-header .at-menu-toggle span::after{display:block;width:17px;height:1px;background:currentColor;position:relative;transition:transform .2s}
+.at-site-header .at-menu-toggle span::before,.at-site-header .at-menu-toggle span::after{content:"";position:absolute;left:0}
+.at-site-header .at-menu-toggle span::before{top:-5px}.at-site-header .at-menu-toggle span::after{top:5px}
+.at-site-header .at-menu-toggle[aria-expanded="true"] span{background:transparent}
+.at-site-header .at-menu-toggle[aria-expanded="true"] span::before{transform:translateY(5px) rotate(45deg)}.at-site-header .at-menu-toggle[aria-expanded="true"] span::after{transform:translateY(-5px) rotate(-45deg)}
+.at-site-header .at-mobile-menu{display:none}
+.at-site-header a:focus-visible,.at-site-header button:focus-visible{outline:2px solid #c5a46b;outline-offset:3px}
+@media(min-width:1101px) and (max-width:1250px){.at-site-header .at-nav-links{gap:10px}.at-site-header .at-nav-links .at-portfolio{padding-inline:10px}}
+@media(max-width:1100px){.at-site-header .at-nav{width:min(850px,calc(100% - 44px))}.at-site-header .at-brand img{width:200px}.at-site-header .at-nav-links,.at-site-header .at-enquire{display:none}.at-site-header .at-menu-toggle{display:flex}.at-site-header .at-mobile-menu.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;position:absolute;top:100%;left:0;right:0;background:#fff;max-height:calc(100dvh - 85px);overflow-y:auto;overscroll-behavior:contain;padding:12px 24px 20px;border-bottom:1px solid #e7e0dd;box-shadow:0 16px 24px #00000014}.at-site-header .at-mobile-menu a{display:flex;align-items:center;min-height:44px;padding:12px 4px;border-bottom:1px solid #e7e0dd;font:400 12px/1.5 "Jost",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#4f484a}.at-site-header .at-mobile-menu .at-portfolio{justify-content:flex-start;margin:4px 0;padding:9px 12px;min-height:44px}}
+@media(max-width:720px){body>.at-topbar{min-height:31px;font-size:8px;letter-spacing:.13em}.at-site-header .at-nav{width:calc(100% - 36px);height:72px}.at-site-header .at-brand img{width:190px}.at-site-header .at-mobile-menu.open{grid-template-columns:1fr;padding:10px 18px 16px}.at-site-header .at-mobile-menu a{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.at-site-header *,.at-site-header *::before,.at-site-header *::after{transition:none!important}}

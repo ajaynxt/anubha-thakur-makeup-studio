@@ -1466,32 +1466,24 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
     }
   ]
 }
-</script></head>
+</script><link rel="stylesheet" href="/anubha-thakur-makeup-studio/assets/site-navigation.css"><script defer src="/anubha-thakur-makeup-studio/assets/site-navigation.js"></script></head>
 <body>
-  <div class="topbar">Bridal · Engagement · Reception · Occasion Makeup &nbsp;—&nbsp; Delhi</div>
-  <header class="header">
-    <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Anubha Thakur home">
-        <img class="brand-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist">
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="services.html">Services</a><a href="pricing.html">Pricing</a>
-        <a class="nav-portfolio-highlight" href="gallery.html">Portfolio</a>
-        <a href="#gallery">The Beauty Edit</a>
-        <a href="#artist">The Artist</a>
-        <a href="#makeup-faq">FAQ</a><a href="#delhi-service-areas">Service areas</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="nav-cta" href="#contact">Enquire Now <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
-    </div>
-    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
-      <a href="services.html">Services</a><a href="pricing.html">Pricing</a>
-      <a href="#gallery">The Beauty Edit</a>
-      <a href="#artist">The Artist</a>
-      <a class="nav-portfolio-highlight" href="gallery.html">Portfolio</a><a href="#makeup-faq">FAQ</a><a href="#delhi-service-areas">Service areas</a><a href="#contact">Contact & Booking</a>
-    </nav>
-  </header>
+  <div class="at-topbar">Bridal · Engagement · Reception · Occasion Makeup &nbsp;—&nbsp; Delhi</div>
+<header class="at-site-header"><div class="at-nav"><a class="at-brand" href="#home" aria-label="Anubha Thakur home"><img src="/anubha-thakur-makeup-studio/assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></a><nav class="at-nav-links" aria-label="Main navigation"><a href="/anubha-thakur-makeup-studio/services.html">Services</a>
+<a href="/anubha-thakur-makeup-studio/pricing.html">Pricing</a>
+<a class="at-portfolio" href="/anubha-thakur-makeup-studio/gallery.html">Portfolio</a>
+<a href="#gallery">The Beauty Edit</a>
+<a href="#artist">The Artist</a>
+<a href="#makeup-faq">FAQ</a>
+<a href="#delhi-service-areas">Service areas</a>
+<a href="#contact">Contact</a></nav><a class="at-enquire" href="#contact">Enquire Now ↗</a><button class="at-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="at-mobile-menu"><span></span></button></div><nav class="at-mobile-menu" id="at-mobile-menu" aria-label="Mobile navigation"><a href="/anubha-thakur-makeup-studio/services.html">Services</a>
+<a href="/anubha-thakur-makeup-studio/pricing.html">Pricing</a>
+<a class="at-portfolio" href="/anubha-thakur-makeup-studio/gallery.html">Portfolio</a>
+<a href="#gallery">The Beauty Edit</a>
+<a href="#artist">The Artist</a>
+<a href="#makeup-faq">FAQ</a>
+<a href="#delhi-service-areas">Service areas</a>
+<a href="#contact">Contact</a></nav></header>
 
   <main id="home">
     <section class="hero" aria-labelledby="hero-title">
@@ -1735,25 +1727,6 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
   <script>
     document.body.classList.add("js-ready");
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    const menuToggle = document.querySelector(".menu-toggle");
-    const mobileMenu = document.getElementById("mobile-menu");
-    function closeMenu() {
-      mobileMenu.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open navigation");
-    }
-    menuToggle.addEventListener("click", function () {
-      const open = mobileMenu.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(open));
-      menuToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-    });
-    mobileMenu.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", closeMenu);
-    });
-    document.addEventListener("click", function (event) {
-      if (!mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) closeMenu();
-    });
 
     const filterButtons=document.querySelectorAll(".filter-btn"),galleryItems=[...document.querySelectorAll(".gallery-item")],portfolioGroups=[...document.querySelectorAll(".portfolio-look-group")],viewToggle=document.getElementById("portfolio-view-toggle"),photoCount=document.getElementById("portfolio-photo-count"),portfolioTrack=document.getElementById("portfolio-track"),portfolioControls=document.getElementById("portfolio-slide-controls");
     const portfolioPrev=document.getElementById("portfolio-prev"),portfolioNext=document.getElementById("portfolio-next"),portfolioPause=document.getElementById("portfolio-pause"),portfolioReduce=window.matchMedia("(prefers-reduced-motion: reduce)");
