@@ -788,6 +788,84 @@
     #gallery .portfolio-slideshow img[src$="pastel-02.webp"],.bridal-carousel .bridal-slide img[src$="pastel-02.webp"]{transform:scale(1.22)!important;transform-origin:52% 0%;object-position:52% 0%!important}
     #gallery .portfolio-slideshow img[src$="noir-01.webp"],.bridal-carousel .bridal-slide img[src$="noir-01.webp"]{transform:scale(1.35)!important;transform-origin:55% 0%;object-position:55% 0%!important}
     #gallery .portfolio-slideshow img[src$="occasion-01.webp"],.bridal-carousel .bridal-slide img[src$="occasion-01.webp"]{transform:scale(1.38)!important;transform-origin:52% 0%;object-position:52% 0%!important}
+  
+    /* Compact page rhythm: keep the established white / black / burgundy / gold palette. */
+    main>.section{padding-block:clamp(36px,4.2vw,62px)}
+    main>.intro{padding-block:clamp(36px,4.5vw,64px);gap:6%}
+    main .section-heading{margin-bottom:24px;gap:20px}
+    main .section-heading h2,.intro-copy h2,.beauty-break-copy h2,.artist-copy h2,.contact-copy h2,.reviews-heading h2{font-size:clamp(32px,3.6vw,52px);line-height:1.08}
+    .hero{min-height:0}
+    .hero-copy{padding:clamp(28px,4vw,58px) clamp(24px,4.6vw,66px)}
+    .hero h1{font-size:clamp(40px,4.8vw,68px);margin:16px 0 14px;line-height:1.04}
+    .hero-work-stats{margin-top:20px;padding-top:14px}
+    .hero-note{margin-top:14px}
+    .hero-visual{min-height:0;display:flex;justify-content:center;align-items:center}
+    .hero-visual #hero-photo{position:relative;inset:auto;width:100%;height:clamp(440px,42vw,570px);object-fit:contain;object-position:center}
+    .hero-caption{bottom:15px}
+    .intro-visual{padding:0 7% 5% 0}
+    .intro-visual img,.artist-photo img{max-height:440px;height:auto;object-fit:contain}
+    .artist-photo{padding:0 0 20px 20px}
+    .beauty-break{min-height:0}
+    .beauty-break-image{min-height:0}
+    .beauty-break-image img{max-height:460px}
+    .beauty-break-copy{padding:clamp(26px,4vw,58px)}
+    .services .service-card{min-height:170px;padding:18px 18px 16px}
+    .service-card p{margin-block:8px 12px}
+    .lux-pricing{background:#fff;color:var(--ink)}
+    .lux-pricing .section-heading h2{color:var(--ink)}
+    .lux-pricing .section-heading h2 em{color:var(--burgundy)}
+    .lux-price-card{padding:18px;gap:8px;background:#fff;border-color:var(--gold)}
+    .lux-price-card h3{font-size:clamp(22px,2.3vw,30px);line-height:1.15}
+    .lux-price-card strong{font-size:clamp(21px,2.3vw,29px)}
+    .more-packages{margin-top:14px}
+    .more-packages summary{list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;border:1px solid var(--gold);padding:13px 16px;color:var(--burgundy);font-size:13px;font-weight:600}
+    .more-packages summary::-webkit-details-marker{display:none}
+    .more-packages[open] summary{margin-bottom:14px}
+    .more-packages[open] summary span{transform:rotate(45deg)}
+    .outstation-policy{padding:14px 16px;margin-top:12px}
+    .bridal-carousel{padding-block:24px}
+    .ig-portfolio{margin-top:32px}
+    .ig-portfolio-grid{gap:12px}
+    .ig-portfolio-card iframe{height:clamp(390px,42vw,510px)}
+    .reviews-heading{margin-bottom:20px}
+    #client-reviews .review-card{min-height:205px;padding:18px}
+    #client-reviews .review-summary{margin:12px 0 16px}
+    .process-step{padding-top:16px}
+    .booking-form{padding:22px}
+    .seo-faq-grid details{padding:12px 0}
+    .coverage-grid article{padding:16px}
+    .studio-map-section{padding-block:32px}
+    .studio-map-frame iframe{height:250px}
+    @media(max-width:720px){
+      main>.section,main>.intro{padding-block:30px}
+      main>.intro,.artist-grid,.contact-grid{gap:22px}
+      main .section-heading{margin-bottom:18px}
+      main .section-heading h2,.intro-copy h2,.beauty-break-copy h2,.artist-copy h2,.contact-copy h2,.reviews-heading h2{font-size:clamp(30px,8.5vw,40px)}
+      .hero-copy{padding:28px 22px 24px}
+      .hero h1{font-size:clamp(38px,10vw,51px)}
+      .hero-visual{height:auto;max-height:none;aspect-ratio:auto}
+      .hero-visual #hero-photo{height:auto;width:100%;max-height:470px}
+      .hero-caption strong{font-size:22px}
+      .intro-visual img,.artist-photo img{max-height:360px}
+      .beauty-break-image img{max-height:380px}
+      .beauty-break-copy{padding:25px 22px 32px}
+      .services .service-card{min-height:155px;padding:14px 12px}
+      .lux-price-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+      .lux-price-card{padding:12px;gap:7px}
+      .lux-price-card h3{font-size:clamp(17px,4.6vw,23px)}
+      .lux-price-card strong{font-size:clamp(16px,4.4vw,22px);overflow-wrap:anywhere}
+      .lux-price-card small,.lux-price-card a{font-size:10px}
+      .ig-portfolio-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;max-width:none;scrollbar-width:thin}
+      .ig-portfolio-card{flex:0 0 min(84%,340px);scroll-snap-align:start}
+      .ig-portfolio-card iframe{height:480px}
+      #client-reviews .review-card{min-height:180px}
+      .booking-form{padding:18px}
+      .coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+      .coverage-grid article{padding:12px}
+      .coverage-grid h3{font-size:18px}
+      .coverage-grid p{font-size:12px}
+      .studio-map-frame iframe{height:230px}
+    }
   </style>
   <script type="application/ld+json">
 {
@@ -969,15 +1047,14 @@
 <article class="lux-price-card"><span class="lux-price-index">03 / BRIDAL</span><h3>Basic Bridal Makeup</h3><small>Indicative price range</small><strong>₹12,000–₹14,000</strong><a href="#contact" data-service="Basic Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">04 / SIGNATURE</span><h3>Engagement Makeup</h3><small>Indicative price range</small><strong>₹10,000–₹12,000</strong><a href="#contact" data-service="Engagement Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">05 / SIGNATURE</span><h3>Model Photoshoot Makeup</h3><small>Indicative price range</small><strong>₹7,000–₹8,000</strong><a href="#contact" data-service="Model Photoshoot Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
-<article class="lux-price-card"><span class="lux-price-index">06 / BESPOKE</span><h3>Pre-Wedding Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Pre-Wedding Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
-<article class="lux-price-card"><span class="lux-price-index">07 / BESPOKE</span><h3>Reception Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Reception Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
+<article class="lux-price-card"><span class="lux-price-index">06 / BESPOKE</span><h3>Pre-Wedding Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Pre-Wedding Makeup">Request a quote <span aria-hidden="true">↗</span></a></article></div><details class="more-packages"><summary>View all makeup packages <span aria-hidden="true">+</span></summary><div class="lux-price-grid"><article class="lux-price-card"><span class="lux-price-index">07 / BESPOKE</span><h3>Reception Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Reception Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">08 / BESPOKE</span><h3>Party &amp; Occasion Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Party &amp; Occasion Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">09 / BESPOKE</span><h3>Haldi &amp; Mehndi Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Haldi &amp; Mehndi Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">10 / BESPOKE</span><h3>Sangeet &amp; Cocktail Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Sangeet &amp; Cocktail Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">11 / BESPOKE</span><h3>Family &amp; Bridesmaid Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Family &amp; Bridesmaid Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">12 / BESPOKE</span><h3>Maternity &amp; Special Photoshoot Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Maternity &amp; Special Photoshoot Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">13 / BESPOKE</span><h3>Other Makeup Services</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Other Makeup Services">Request a quote <span aria-hidden="true">↗</span></a></article>
-<article class="lux-price-card"><span class="lux-price-index">14 / BESPOKE</span><h3>Custom Multi-Event Package</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Custom Multi-Event Package">Request a quote <span aria-hidden="true">↗</span></a></article></div><p class="lux-price-note">Prices are indicative. Please confirm makeup inclusions, travel, styling requirements and final charges before booking. Additional services are subject to availability.</p><aside class="outstation-policy" aria-label="Outstation booking policy"><h3>Outstation &amp; Destination Bookings</h3><p>For bookings outside Delhi, round-trip travel, accommodation (stay) and meals for the makeup artist and accompanying team are charged separately from the makeup package. Final expenses will be discussed and confirmed before booking.</p></aside></div></section>
+<article class="lux-price-card"><span class="lux-price-index">14 / BESPOKE</span><h3>Custom Multi-Event Package</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Custom Multi-Event Package">Request a quote <span aria-hidden="true">↗</span></a></article></div></details><p class="lux-price-note">Prices are indicative. Please confirm makeup inclusions, travel, styling requirements and final charges before booking. Additional services are subject to availability.</p><aside class="outstation-policy" aria-label="Outstation booking policy"><h3>Outstation &amp; Destination Bookings</h3><p>For bookings outside Delhi, round-trip travel, accommodation (stay) and meals for the makeup artist and accompanying team are charged separately from the makeup package. Final expenses will be discussed and confirmed before booking.</p></aside></div></section>
 <section class="bridal-carousel" id="bridal-edit" aria-labelledby="bridal-edit-title"><div class="wrap bridal-carousel-layout"><div class="bridal-carousel-copy"><div class="eyebrow">Featured Work</div><h2 id="bridal-edit-title">Signature <em>bridal looks.</em></h2><p>Tap a look to explore its full album.</p><a class="bridal-explore" href="#gallery">Explore the gallery <span aria-hidden="true">→</span></a></div><div class="bridal-carousel-media"><div class="bridal-track" id="bridal-track" tabindex="0" aria-label="Featured close-up bridal makeup looks"><button type="button" class="bridal-slide" data-album="classic" data-full="assets/portfolio/classic-03-upright.svg" data-caption="Classic Red Bridal" aria-label="Explore Classic Red Bridal album"><img src="assets/portfolio/classic-03-upright.svg" alt="Classic Red Bridal – makeup portrait 3" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="rose" data-full="assets/portfolio/rose-02.webp" data-caption="Pink Bridal" aria-label="Explore Pink Bridal album"><img src="assets/portfolio/rose-02.webp" alt="Pink Bridal – makeup portrait 2" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="royal" data-full="assets/portfolio/royal-05-upright.svg" data-caption="Maroon Bridal" aria-label="Explore Maroon Bridal album"><img src="assets/portfolio/royal-05-upright.svg" alt="Maroon Bridal – makeup portrait 5" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="traditional" data-full="assets/portfolio/traditional-01.webp" data-caption="Traditional Bridal" aria-label="Explore Traditional Bridal album"><img src="assets/portfolio/traditional-01.webp" alt="Traditional Bridal – makeup portrait 1" loading="lazy" decoding="async"></button></div><p class="bridal-photo-note">Tap any photograph to view the complete makeup look.</p></div><div class="bridal-controls"><button type="button" class="bridal-pause" aria-label="Pause automatic slideshow" aria-controls="bridal-track">Ⅱ</button><button type="button" class="bridal-prev" aria-label="Previous bridal photographs" aria-controls="bridal-track">←</button><button type="button" class="bridal-next" aria-label="Next bridal photographs" aria-controls="bridal-track">→</button></div></div></section>
 
     <section class="beauty-break">
