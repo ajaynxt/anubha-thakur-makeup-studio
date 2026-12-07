@@ -1318,14 +1318,7 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
 
 #other-function-field[hidden]{display:none!important}
 
-/* AT scroll flow: one-time, compositor-friendly reveals. */
-@media(prefers-reduced-motion:no-preference){
-.at-flow-pending{opacity:.22;transform:translate3d(0,24px,0);transition:opacity .68s cubic-bezier(.22,1,.36,1),transform .68s cubic-bezier(.22,1,.36,1)}
-.at-flow-pending.at-flow-visible{opacity:1;transform:none}
-.at-flow-pending:focus-within{opacity:1!important;transform:none!important}
-@media(max-width:720px){.at-flow-pending{transform:translate3d(0,16px,0);transition-duration:.52s}.at-flow-pending.at-flow-visible{transform:none}}
-}
-@media(prefers-reduced-motion:reduce){.at-flow-pending{opacity:1!important;transform:none!important;transition:none!important}}
+
 
 /* Keep all eight main navigation links on one line on laptop and desktop. */
 @media(min-width:1101px){.header .nav{gap:16px}.header .nav-links{gap:clamp(12px,1.35vw,20px);font-size:10px;letter-spacing:.07em;white-space:nowrap}.header .brand-logo{width:clamp(160px,14vw,210px)}.header .nav-cta{padding-inline:14px;white-space:nowrap;flex-shrink:0}}
@@ -1488,7 +1481,7 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
     }
   ]
 }
-</script><link rel="stylesheet" href="/anubha-thakur-makeup-studio/assets/site-navigation.css"><script defer src="/anubha-thakur-makeup-studio/assets/site-navigation.js"></script></head>
+</script><link rel="stylesheet" href="/anubha-thakur-makeup-studio/assets/site-navigation.css"><script defer src="/anubha-thakur-makeup-studio/assets/site-navigation.js"></script><link rel="stylesheet" href="/anubha-thakur-makeup-studio/assets/scroll-flow.css"><script defer src="/anubha-thakur-makeup-studio/assets/scroll-flow.js"></script></head>
 <body>
   <div class="at-topbar">Bridal · Engagement · Reception · Occasion Makeup &nbsp;—&nbsp; Delhi &amp; Across India</div>
 <header class="at-site-header"><div class="at-nav"><a class="at-brand" href="#home" aria-label="Anubha Thakur home"><img src="/anubha-thakur-makeup-studio/assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></a><nav class="at-nav-links" aria-label="Main navigation"><a href="/anubha-thakur-makeup-studio/services.html">Services</a>
@@ -1942,15 +1935,6 @@ reduce.addEventListener?.("change",e=>{paused=e.matches;sync();visibility(visibl
 setInterval(()=>{if(!busy&&allowed()&&!timer)schedule(650);},900);
 })();
 </script>
-<script>
-(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-const items=[...document.querySelectorAll("main#home .intro-visual,main#home .intro-copy,main#home .section-heading,main#home .service-card,main#home .compact-price-preview,main#home .bridal-carousel-copy,main#home .bridal-carousel-media,main#home .beauty-break-image,main#home .beauty-break-copy,main#home .look-choices,main#home .portfolio-view-controls,main#home .portfolio-row-shell,main#home #reel-track,main#home .artist-photo,main#home .artist-copy,main#home .process-step,main#home .reviews-heading,main#home .reviews-grid,main#home .contact-copy,main#home .booking-form,main#home .seo-faq-grid,main#home .coverage-grid,main#home .studio-map-copy,main#home .studio-map-frame,main#home .local-seo-copy,main#home .at-other-services")];
-const chosen=items.filter(el=>!items.some(parent=>parent!==el&&parent.contains(el)));
-const show=el=>{el.classList.add("at-flow-visible");observer.unobserve(el);const done=()=>{el.classList.remove("at-flow-pending","at-flow-visible")};el.addEventListener("transitionend",done,{once:true});setTimeout(done,800)};
-const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)show(entry.target)}},{threshold:0,rootMargin:"0px 0px -5% 0px"});
-chosen.forEach(el=>{const r=el.getBoundingClientRect();if(r.top>=innerHeight&&r.width&&r.height){el.classList.add("at-flow-pending");observer.observe(el)}});
-document.addEventListener("focusin",e=>{const el=e.target.closest(".at-flow-pending");if(el)show(el)});
-})();
-</script>
+
 </body>
 </html>
