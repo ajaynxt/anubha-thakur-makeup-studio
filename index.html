@@ -1330,6 +1330,14 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
 /* Keep all eight main navigation links on one line on laptop and desktop. */
 @media(min-width:1101px){.header .nav{gap:16px}.header .nav-links{gap:clamp(12px,1.35vw,20px);font-size:10px;letter-spacing:.07em;white-space:nowrap}.header .brand-logo{width:clamp(160px,14vw,210px)}.header .nav-cta{padding-inline:14px;white-space:nowrap;flex-shrink:0}}
 @media(max-width:720px){.header .mobile-menu{max-height:calc(100dvh - 85px);overflow-y:auto;overscroll-behavior:contain}}
+
+/* Highlight the main Portfolio navigation item in the brand maroon. */
+.header .nav-links .nav-portfolio-highlight,.header .mobile-menu .nav-portfolio-highlight{display:inline-flex;align-items:center;justify-content:center;background:#500914;color:#fff!important;border:1px solid #500914;border-radius:4px;padding:9px 13px;min-height:36px;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.header .nav-links .nav-portfolio-highlight::after{display:none}
+.header .nav-links .nav-portfolio-highlight:hover,.header .mobile-menu .nav-portfolio-highlight:hover{background:#781c30;border-color:#781c30}
+.header .nav-portfolio-highlight:focus-visible{outline:2px solid #c5a46b;outline-offset:3px}
+.header .mobile-menu .nav-portfolio-highlight{min-height:44px;justify-content:flex-start;margin:4px 0}
+@media(min-width:1101px) and (max-width:1250px){.header .nav-links{gap:10px}.header .nav-links .nav-portfolio-highlight{padding-inline:10px}}
 </style>
   <script type="application/ld+json">
 {
@@ -1468,7 +1476,7 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="services.html">Services</a><a href="pricing.html">Pricing</a>
-        <a href="gallery.html">Portfolio</a>
+        <a class="nav-portfolio-highlight" href="gallery.html">Portfolio</a>
         <a href="#gallery">The Beauty Edit</a>
         <a href="#artist">The Artist</a>
         <a href="#makeup-faq">FAQ</a><a href="#delhi-service-areas">Service areas</a>
@@ -1481,7 +1489,7 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
       <a href="services.html">Services</a><a href="pricing.html">Pricing</a>
       <a href="#gallery">The Beauty Edit</a>
       <a href="#artist">The Artist</a>
-      <a href="gallery.html">Portfolio</a><a href="#makeup-faq">FAQ</a><a href="#delhi-service-areas">Service areas</a><a href="#contact">Contact & Booking</a>
+      <a class="nav-portfolio-highlight" href="gallery.html">Portfolio</a><a href="#makeup-faq">FAQ</a><a href="#delhi-service-areas">Service areas</a><a href="#contact">Contact & Booking</a>
     </nav>
   </header>
 
