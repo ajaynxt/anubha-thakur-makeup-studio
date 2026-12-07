@@ -1,72 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/</loc>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/hero-approved.png</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/classic-04-upright.svg</image:loc></image:image>
+    <loc>https://anubhathakur.in/</loc>
+    <image:image><image:loc>https://anubhathakur.in/assets/hero-approved.png</image:loc></image:image>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/gallery.html</loc>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/gold-detail-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/maroon-studio-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/pastel-engagement-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/purple-occasion-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/rose-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/red-studio-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/champagne-bridal-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/ivory-wedding-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/saree-party-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/noir-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/traditional-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/peach-wedding-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/red-traditional-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/mehndi-maroon-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/occasion-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/maroon-natural-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/bridal-hair-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/gold-detail-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/royal-01-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/pastel-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/purple-occasion-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/rose-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/classic-01-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/champagne-bridal-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/ivory-wedding-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/saree-party-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/noir-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/traditional-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/peach-wedding-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/mehndi-maroon-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/occasion-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/maroon-natural-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/gold-detail-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/royal-02-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/pastel-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/purple-occasion-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/classic-02-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/saree-party-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/noir-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/peach-wedding-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/mehndi-maroon-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/maroon-natural-02.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/royal-03-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/pastel-engagement-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/classic-03-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/peach-wedding-04.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/maroon-natural-03.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/royal-04-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/classic-04-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/royal-05-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/royal-06-upright.svg</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/mint-jewels-01.webp</image:loc></image:image>
-    <image:image><image:loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/assets/portfolio/dec07/maroon-studio-01.webp</image:loc></image:image>
+    <loc>https://anubhathakur.in/gallery.html</loc>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/gold-detail-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-studio-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/pastel-engagement-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/purple-occasion-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/rose-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/red-studio-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/champagne-bridal-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/ivory-wedding-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/saree-party-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/noir-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/traditional-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/peach-wedding-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/red-traditional-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/mehndi-maroon-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/occasion-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/bridal-hair-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/gold-detail-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-01-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/pastel-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/purple-occasion-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/rose-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/classic-01-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/champagne-bridal-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/ivory-wedding-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/saree-party-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/noir-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/traditional-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/peach-wedding-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/mehndi-maroon-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/occasion-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-natural-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/gold-detail-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-02-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/pastel-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/purple-occasion-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/classic-02-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/saree-party-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/noir-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/peach-wedding-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/mehndi-maroon-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-natural-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-03-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/pastel-engagement-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/classic-03-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/peach-wedding-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-natural-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-04-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-05-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-06-upright.svg</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/mint-jewels-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-studio-01.webp</image:loc></image:image>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/pricing.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ajaynxt.github.io/anubha-thakur-makeup-studio/services.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anubhathakur.in/pricing.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anubhathakur.in/services.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
