@@ -681,6 +681,20 @@
     }
     .intro-visual img,.beauty-break-image img,.artist-photo img,.gallery-item img,.gallery-item:hover img,.bridal-slide img,#lightbox-image{filter:none!important}
       .ig-portfolio{margin-top:clamp(42px,6vw,80px)}.ig-portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.ig-portfolio-card{min-width:0;background:#fff;border:1px solid #e7d8d9;border-radius:4px;overflow:hidden}.ig-portfolio-card iframe{display:block;width:100%;height:clamp(390px,44vw,590px);border:0;background:#fff}.ig-portfolio-card>a{display:block;padding:14px;text-align:center;color:#6b1024;font-size:12px;text-decoration:none}.ig-profile-link{margin-top:24px}@media(max-width:720px){.ig-portfolio-grid{grid-template-columns:1fr;max-width:480px;margin-inline:auto}.ig-portfolio-card iframe{height:clamp(440px,145vw,590px)}}
+  
+    /* Refined editorial portfolio frames; existing assets and sections retained. */
+    #gallery .gallery-grid,#gallery .gallery-grid.is-filtered{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;gap:clamp(10px,1.5vw,24px);grid-auto-flow:row;align-items:start}
+    #gallery .gallery-item{grid-column:auto;grid-row:auto;aspect-ratio:3/4;min-width:0;height:auto;background:#f1ebe7;border:1px solid #ded5cf}
+    #gallery .gallery-item[hidden]{display:none!important}
+    #gallery .gallery-item img{object-position:center 30%;object-fit:cover}
+    #gallery .gallery-item[data-album="royal"] img{object-position:center 55%}
+    #gallery .gallery-item:after{inset:60% 0 0}
+    #gallery .gallery-label{left:14px;right:12px;bottom:14px}
+    #gallery .gallery-label strong{font-size:clamp(16px,1.6vw,24px);line-height:1.15}
+    #gallery .gallery-label small{font-size:9px;letter-spacing:.1em}
+    .bridal-carousel .bridal-slide{aspect-ratio:3/4;padding:0;border:1px solid #ded5cf}
+    .bridal-carousel .bridal-slide img{object-position:center 30%}
+    @media(max-width:720px){#gallery .gallery-grid,#gallery .gallery-grid.is-filtered{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#gallery .gallery-label{left:10px;right:8px;bottom:10px}#gallery .gallery-label strong{font-size:16px}#gallery .gallery-label small{font-size:8px}.bridal-carousel .bridal-slide{aspect-ratio:3/4}}
   </style>
   <script type="application/ld+json">
 {
@@ -804,12 +818,12 @@
   <main id="home">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="eyebrow">Professional Makeup Artist · Across Delhi</div>
-        <h1 id="hero-title"><span>Makeup artistry.</span><em>Your beauty.</em><span>Beyond the day.</span></h1>
-        <p>Anubha Thakur is a professional makeup artist serving Delhi, based in Burari. From bridal and pre-wedding looks to engagement, reception and party makeup, discover artistry shaped around your features and style.</p>
+        <div class="eyebrow">Makeup Artist · Delhi</div>
+        <h1 id="hero-title"><span>Made for you.</span><em>Made to last.</em></h1>
+        <p>Bridal. Pre-wedding. Special occasions. Personalised makeup by Anubha Thakur, based in Burari and available across Delhi.</p>
         <div class="hero-actions">
-          <a class="button button-gold" href="#contact">Enquire for your date <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="#gallery">Explore the beauty edit</a>
+          <a class="button button-gold" href="#contact">Book Your Date <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#gallery">View Portfolio</a>
         </div>
         <div class="hero-work-stats" aria-label="Makeup artistry experience"><div><strong>500<span>+</span></strong><small>Makeup looks completed</small></div><div><strong class="stat-word">Artistry</strong><small>Bridal · Pre-wedding · Events</small></div></div><div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
       </div>
@@ -832,10 +846,10 @@
         <span class="vertical-note">The details make the difference</span>
       </div>
       <div class="intro-copy">
-        <div class="eyebrow">A personal beauty experience</div>
-        <h2>Beauty is in the<br><em>small details.</em></h2>
-        <p>From the first conversation to the final touch, your look should feel like you. The right finish, the right balance and the details that bring your whole occasion together.</p>
-        <p>Whether you are planning a wedding celebration, an engagement or a special event, begin with a conversation about the look you have in mind.</p>
+        <div class="eyebrow">The Art of Makeup</div>
+        <h2>Makeup that feels<br><em>like you.</em></h2>
+        <p>From soft glam to traditional bridal makeup, each look is tailored to your features, outfit and personal style.</p>
+        <p>For weddings, engagements and every celebration in between.</p>
         <div class="signature"><img class="signature-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></div>
       </div>
     </section>
@@ -843,8 +857,8 @@
     <section class="services section" id="services">
       <div class="wrap">
         <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">The service menu</div><h2>For every moment<br>worth <em>remembering.</em></h2></div>
-          <p>Choose the experience that fits your celebration. Share your event date, venue and preferred look to discuss availability and the right service.</p>
+          <div><div class="eyebrow">Our Services</div><h2>Makeup for<br><em>every occasion.</em></h2></div>
+          <p>Bridal · Engagement · Reception · Pre-wedding · Party &amp; Editorial</p>
         </div>
         <div class="service-grid" data-reveal>
           <article class="service-card"><span class="service-no">01 / Bridal</span><div><h3>Bridal Makeup</h3><p>Timeless wedding-day makeup, tailored to your features and bridal style.</p><a href="#contact" data-service="Bridal Makeup">Enquire <span aria-hidden="true">↗</span></a></div></article>
@@ -858,7 +872,7 @@
       </div>
     <div class="local-seo-copy"><h3>Makeup services in Burari &amp; North Delhi</h3><p>Planning your wedding, pre-wedding shoot or special occasion in Delhi? Explore makeup options based on your function, outfit, preferred finish and venue. Contact Anubha to discuss availability and a personalised quotation.</p><nav aria-label="Detailed makeup services" class="seo-service-links"><a href="#pricing">Bridal makeup in Delhi ↗</a><a href="#services">Pre-wedding makeup in Delhi ↗</a><a href="#services">Party &amp; occasion makeup in Burari ↗</a></nav></div>
     </section>
-<section id="pricing" class="section lux-pricing" aria-labelledby="pricing-heading"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">The investment · Makeup packages</div><h2 id="pricing-heading">Your occasion.<br><em>Your perfect look.</em></h2></div><p>Explore our bridal and occasion makeup price ranges. Share your event date, venue and requirements to confirm availability and your personalised quotation.</p></div><div class="lux-price-grid"><article class="lux-price-card"><span class="lux-price-index">01 / BRIDAL</span><h3>Airbrush Bridal Makeup</h3><small>Indicative price range</small><strong>₹22,000–₹24,000</strong><a href="#contact" data-service="Airbrush Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
+<section id="pricing" class="section lux-pricing" aria-labelledby="pricing-heading"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Makeup Packages</div><h2 id="pricing-heading">Your look.<br><em>Your package.</em></h2></div><p>Explore our bridal and occasion makeup price ranges. Share your event date, venue and requirements to confirm availability and your personalised quotation.</p></div><div class="lux-price-grid"><article class="lux-price-card"><span class="lux-price-index">01 / BRIDAL</span><h3>Airbrush Bridal Makeup</h3><small>Indicative price range</small><strong>₹22,000–₹24,000</strong><a href="#contact" data-service="Airbrush Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">02 / BRIDAL</span><h3>HD Bridal Makeup</h3><small>Indicative price range</small><strong>₹17,000–₹20,000</strong><a href="#contact" data-service="HD Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">03 / BRIDAL</span><h3>Basic Bridal Makeup</h3><small>Indicative price range</small><strong>₹12,000–₹14,000</strong><a href="#contact" data-service="Basic Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">04 / SIGNATURE</span><h3>Engagement Makeup</h3><small>Indicative price range</small><strong>₹10,000–₹12,000</strong><a href="#contact" data-service="Engagement Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
@@ -872,16 +886,16 @@
 <article class="lux-price-card"><span class="lux-price-index">12 / BESPOKE</span><h3>Maternity &amp; Special Photoshoot Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Maternity &amp; Special Photoshoot Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">13 / BESPOKE</span><h3>Other Makeup Services</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Other Makeup Services">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">14 / BESPOKE</span><h3>Custom Multi-Event Package</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Custom Multi-Event Package">Request a quote <span aria-hidden="true">↗</span></a></article></div><p class="lux-price-note">Prices are indicative. Please confirm makeup inclusions, travel, styling requirements and final charges before booking. Additional services are subject to availability.</p></div></section>
-<section class="bridal-carousel" id="bridal-edit" aria-labelledby="bridal-edit-title"><div class="wrap bridal-carousel-layout"><div class="bridal-carousel-copy"><div class="eyebrow">The bridal gallery</div><h2 id="bridal-edit-title">BRIDAL BEAUTY,<br><em>Timeless Looks.</em></h2><p class="artistry-script bridal-tagline">Every brushstroke.<br>A little more you.</p><a class="bridal-explore" href="#gallery">Explore the gallery <span aria-hidden="true">→</span></a></div><div class="bridal-carousel-media"><div class="bridal-track" id="bridal-track" tabindex="0" aria-label="Featured bridal makeup looks"><button type="button" class="bridal-slide" data-album="classic" data-full="assets/portfolio/classic-02-upright.svg" data-caption="Red Bridal Makeup" aria-label="View Red Bridal Makeup, 4 photos"><img src="assets/portfolio/classic-02-upright.svg" alt="Red Bridal Makeup — photo 2" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="noir" data-full="assets/portfolio/noir-01.webp" data-caption="Bridal Glam Makeup" aria-label="View Bridal Glam Makeup, 3 photos"><img src="assets/portfolio/noir-01.webp" alt="Bridal Glam Makeup — photo 1" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="rose" data-full="assets/portfolio/rose-02.webp" data-caption="Pink Bridal Makeup" aria-label="View Pink Bridal Makeup, 2 photos"><img src="assets/portfolio/rose-02.webp" alt="Pink Bridal Makeup — photo 2" loading="lazy" decoding="async"></button></div><p class="bridal-photo-note">Tap any photograph to view the complete makeup look.</p></div><div class="bridal-controls"><button type="button" class="bridal-pause" aria-label="Pause automatic slideshow" aria-controls="bridal-track">Ⅱ</button><button type="button" class="bridal-prev" aria-label="Previous bridal photographs" aria-controls="bridal-track">←</button><button type="button" class="bridal-next" aria-label="Next bridal photographs" aria-controls="bridal-track">→</button></div></div></section>
+<section class="bridal-carousel" id="bridal-edit" aria-labelledby="bridal-edit-title"><div class="wrap bridal-carousel-layout"><div class="bridal-carousel-copy"><div class="eyebrow">Featured Work</div><h2 id="bridal-edit-title">Bridal looks.<br><em>Real moments.</em></h2><p>Explore the details behind each finished look.</p><a class="bridal-explore" href="#gallery">Explore the gallery <span aria-hidden="true">→</span></a></div><div class="bridal-carousel-media"><div class="bridal-track" id="bridal-track" tabindex="0" aria-label="Featured bridal makeup looks"><button type="button" class="bridal-slide" data-album="classic" data-full="assets/portfolio/classic-02-upright.svg" data-caption="Red Bridal Makeup" aria-label="View Red Bridal Makeup, 4 photos"><img src="assets/portfolio/classic-02-upright.svg" alt="Red Bridal Makeup — photo 2" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="noir" data-full="assets/portfolio/noir-01.webp" data-caption="Bridal Glam Makeup" aria-label="View Bridal Glam Makeup, 3 photos"><img src="assets/portfolio/noir-01.webp" alt="Bridal Glam Makeup — photo 1" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="rose" data-full="assets/portfolio/rose-02.webp" data-caption="Pink Bridal Makeup" aria-label="View Pink Bridal Makeup, 2 photos"><img src="assets/portfolio/rose-02.webp" alt="Pink Bridal Makeup — photo 2" loading="lazy" decoding="async"></button></div><p class="bridal-photo-note">Tap any photograph to view the complete makeup look.</p></div><div class="bridal-controls"><button type="button" class="bridal-pause" aria-label="Pause automatic slideshow" aria-controls="bridal-track">Ⅱ</button><button type="button" class="bridal-prev" aria-label="Previous bridal photographs" aria-controls="bridal-track">←</button><button type="button" class="bridal-next" aria-label="Next bridal photographs" aria-controls="bridal-track">→</button></div></div></section>
 
     <section class="beauty-break">
       <div class="beauty-break-image">
         <img src="assets/portfolio/royal-04-upright.svg" alt="Bridal Makeup — detail portrait" loading="lazy" decoding="async">
       </div>
       <div class="beauty-break-copy" data-reveal>
-        <div class="eyebrow">The beauty ritual</div>
-        <h2>Every brushstroke<br>has a <em>purpose.</em></h2><blockquote class="makeup-philosophy"><span class="artistry-script">Beauty is an art.</span><span class="quote-accent">Confidence is the masterpiece.</span></blockquote>
-        <p>Good makeup is not about changing who you are. It is about bringing the details into harmony — complexion, eyes, lips, hair and the feeling you want to carry into the room.</p>
+        <div class="eyebrow">Bridal Artistry</div>
+        <h2>Your wedding.<br><em>Your signature look.</em></h2>
+        <p>Thoughtfully chosen finishes, colours and details for a bridal look that complements your outfit and photographs beautifully.</p>
         <a class="button button-gold" href="#contact">Plan your look <span aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -889,11 +903,11 @@
     <section class="gallery section" id="gallery">
       <div class="wrap">
         <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">The visual story</div><h2>The bridal <em>beauty edit.</em></h2></div>
-          <p>A curated collection of bridal makeup, beauty details and occasion looks.</p>
+          <div><div class="eyebrow">Selected Work</div><h2>The <em>portfolio.</em></h2></div>
+          <p>Explore bridal, soft glam and occasion makeup.</p>
         </div>
         <div class="filter-row" role="group" aria-label="Filter makeup photographs" data-reveal>
-          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All visuals</button>
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Looks</button>
           <button class="filter-btn" type="button" data-filter="bridal" aria-pressed="false">Bridal</button>
           <button class="filter-btn" type="button" data-filter="details" aria-pressed="false">Beauty details</button>
           <button class="filter-btn" type="button" data-filter="occasion" aria-pressed="false">Occasion</button>
@@ -904,8 +918,8 @@
           <button type="button" class="gallery-item" data-category="details" data-album="traditional" data-full="assets/portfolio/traditional-01.webp" data-caption="Traditional Bridal Makeup" aria-label="View Traditional Bridal Makeup, 2 photos"><img src="assets/portfolio/traditional-01.webp" alt="Traditional Bridal Makeup — photo 1" loading="lazy" decoding="async"><span class="gallery-label"><small>View 2 photos ↗</small><strong>Traditional Bridal Makeup</strong></span></button>
           <button type="button" class="gallery-item" data-category="occasion" data-album="occasion" data-full="assets/portfolio/occasion-01.webp" data-caption="Saree Makeup" aria-label="View Saree Makeup, 2 photos"><img src="assets/portfolio/occasion-01.webp" alt="Saree Makeup — photo 1" loading="lazy" decoding="async"><span class="gallery-label"><small>View 2 photos ↗</small><strong>Saree Makeup</strong></span></button>
         </div>
-        <p class="gallery-note">Select any look to browse all photographs of that makeup look together.</p>
-        <div class="ig-portfolio" id="instagram-portfolio"><div class="section-heading"><div><div class="eyebrow">On Instagram</div><h2>Makeup <em>in motion.</em></h2></div><p>Explore our latest makeup videos and portfolio highlights.</p></div><div class="ig-portfolio-grid"><article class="ig-portfolio-card"><iframe src="https://www.instagram.com/reel/C0lGf74PCNR/embed/" title="Makeup reel 1" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/C0lGf74PCNR/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article>
+        <p class="gallery-note">Select a look to view the full album.</p>
+        <div class="ig-portfolio" id="instagram-portfolio"><div class="section-heading"><div><div class="eyebrow">On Instagram</div><h2>Behind <em>the look.</em></h2></div><p>Makeup reels and highlights from Instagram.</p></div><div class="ig-portfolio-grid"><article class="ig-portfolio-card"><iframe src="https://www.instagram.com/reel/C0lGf74PCNR/embed/" title="Makeup reel 1" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/C0lGf74PCNR/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article>
 <article class="ig-portfolio-card"><iframe src="https://www.instagram.com/reel/C0fwrbWPur4/embed/" title="Makeup reel 2" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/C0fwrbWPur4/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article>
 <article class="ig-portfolio-card"><iframe src="https://www.instagram.com/p/CxBduP6yejR/embed/" title="Makeup portfolio post" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/p/CxBduP6yejR/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article></div><a class="button button-outline ig-profile-link" href="https://www.instagram.com/anubhamua007/" target="_blank" rel="noopener noreferrer">Explore Instagram ↗</a></div>
       </div>
@@ -918,9 +932,9 @@
         </div>
         <div class="artist-copy" data-reveal>
           <div class="eyebrow">Meet the artist</div>
-          <h2>A look that feels<br><em>like you.</em></h2><p class="artistry-script artist-tagline">Never a different you. Always a beautiful you.</p>
-          <p>Every face, outfit and occasion is different. The starting point is understanding your preferences and the feeling you want from your final look — then shaping the details around you.</p>
-          <p>Anubha Thakur is a makeup artist based in Burari, Delhi. For your event, get in touch to discuss the makeup finish, styling preferences and booking details.</p>
+          <h2>Meet <em>Anubha.</em></h2>
+          <p>Anubha creates personalised bridal and occasion looks with attention to skin tone, facial features and styling.</p>
+          <p>Based in Burari, serving clients across Delhi.</p>
           <div class="signature"><img class="signature-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></div>
         </div>
       </div>
@@ -929,8 +943,8 @@
     <section class="process section">
       <div class="wrap">
         <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">From enquiry to occasion</div><h2>Your beauty journey,<br><em>beautifully considered.</em></h2></div>
-          <p>A simple enquiry flow keeps the important details in one place, so the conversation can start with your date, venue and preferred look.</p>
+          <div><div class="eyebrow">Booking Process</div><h2>From enquiry<br><em>to your big day.</em></h2></div>
+          <p>Four simple steps to plan your makeup.</p>
         </div>
         <div class="process-grid" data-reveal>
           <article class="process-step"><span>01</span><h3>Share your date</h3><p>Tell us the event date, venue and which functions need makeup.</p></article>
@@ -946,8 +960,8 @@
       <div class="wrap">
         <div class="reviews-heading">
           <div>
-            <div class="eyebrow">Kind words from clients</div>
-            <h2 id="client-reviews-title">Brides who felt<br><em>beautifully themselves.</em></h2>
+            <div class="eyebrow">Client Reviews</div>
+            <h2 id="client-reviews-title">Words from<br><em>our brides.</em></h2>
           </div>
           <div class="reviews-rating">
             <span class="reviews-stars" aria-label="5 star review">★★★★★</span>
@@ -979,9 +993,9 @@
     <section class="contact section" id="contact">
       <div class="wrap contact-grid">
         <div class="contact-copy" data-reveal>
-          <div class="eyebrow">Let’s create your look</div>
-          <h2>Your date.<br>Your story.<br><em>Your beauty.</em></h2>
-          <p>Planning a wedding or special occasion? Share a few details and start a conversation about your makeup requirements.</p>
+          <div class="eyebrow">Bookings &amp; Enquiries</div>
+          <h2>Let's plan<br><em>your look.</em></h2>
+          <p>Share your event date and venue to check availability.</p>
           <div class="contact-meta">
             <div><span>Call / WhatsApp</span><a href="tel:+919582775974">+91 95827 75974</a></div>
             <div><span>Instagram</span><a href="https://www.instagram.com/anubhamua007/" target="_blank" rel="noopener">@anubhamua007 ↗</a></div>
@@ -1005,9 +1019,9 @@
         </form>
       </div>
     </section>
-  <section class="seo-faq section" id="makeup-faq" aria-labelledby="makeup-faq-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Makeup enquiries</div><h2 id="makeup-faq-title">Your questions,<br><em>beautifully answered.</em></h2></div><p>Planning your bridal or pre-wedding makeup in Delhi? Find useful information before booking your appointment.</p></div><div class="seo-faq-grid"><div><h3>Makeup artist in Burari, North Delhi</h3><p>Anubha Thakur offers personalised bridal, pre-wedding, engagement, reception and occasion makeup. The studio is located in Burari, Delhi 110084. Enquire about your event date and venue to confirm availability anywhere in Delhi.</p><a class="button" href="#contact">Enquire for your date</a></div><div><details><summary>Can I book bridal and pre-wedding makeup?</summary><p>Yes. Choose bridal or pre-wedding makeup in the enquiry form and share your date, venue and preferred look.</p></details><details><summary>Do you offer engagement and reception makeup?</summary><p>Engagement and reception makeup are listed services. Contact the artist to discuss the look and booking availability.</p></details><details><summary>How much does bridal makeup in Delhi cost?</summary><p>Bridal makeup ranges from ₹12,000 to ₹24,000 depending on the selected finish. Confirm your final quote, event details and requirements with the studio.</p></details><details><summary>Where is the makeup studio located?</summary><p>Sunil Colony, Gali No. 01, near Lance Ford School, Burari, Delhi 110084. See the studio map for directions.</p></details><details><summary>How can I book party or photoshoot makeup?</summary><p>Select the relevant makeup service in the booking form and send your event details through WhatsApp.</p></details></div></div></div></section>
-<section class="delhi-coverage section" id="delhi-service-areas" aria-labelledby="delhi-coverage-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Across the capital</div><h2 id="delhi-coverage-title">Beauty across <em>Delhi.</em></h2></div><p>Bridal, pre-wedding and occasion makeup enquiries welcome from across Delhi. Our studio is based in Burari; share your venue and date to confirm availability.</p></div><div class="coverage-grid"><article><h3>North Delhi</h3><p>Burari, Civil Lines, Model Town, Kamla Nagar, Mukherjee Nagar</p></article><article><h3>South Delhi</h3><p>Greater Kailash, Saket, Hauz Khas, Defence Colony, South Extension</p></article><article><h3>West Delhi</h3><p>Punjabi Bagh, Rajouri Garden, Janakpuri, Paschim Vihar, Tilak Nagar</p></article><article><h3>East Delhi</h3><p>Preet Vihar, Laxmi Nagar, Mayur Vihar, Patparganj, Shahdara</p></article><article><h3>Central &amp; New Delhi</h3><p>Connaught Place, Karol Bagh, Paharganj, Chanakyapuri</p></article><article><h3>North-West &amp; South-West Delhi</h3><p>Rohini, Pitampura, Shalimar Bagh, Dwarka, Vasant Kunj, Najafgarh</p></article></div><a class="button" href="#contact">Enquire for your location <span aria-hidden="true">↗</span></a></div></section>
-<section class="studio-map-section" id="location" aria-labelledby="location-title"><div class="wrap studio-map-layout"><div class="studio-map-copy"><div class="eyebrow">Visit the studio</div><h2 id="location-title">Find us in <em>Delhi.</em></h2><address>Gali No. 01, Near Lance Ford School, Sunil Colony, Parshuram Enclave, Burari, Delhi 110084, India</address><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Gali%20No.%2001%2C%20Near%20Lance%20Ford%20School%2C%20Sunil%20Colony%2C%20Parshuram%20Enclave%2C%20Burari%2C%20Delhi%20110084%2C%20India" target="_blank" rel="noopener noreferrer">Get directions ↗</a></div><div><div class="studio-map-frame"><iframe title="Google Maps: studio address in Burari, Delhi" src="https://maps.google.com/maps?q=Gali%20No.%2001%2C%20Near%20Lance%20Ford%20School%2C%20Sunil%20Colony%2C%20Parshuram%20Enclave%2C%20Burari%2C%20Delhi%20110084%2C%20India&amp;t=m&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><p class="studio-map-note">Map based on the supplied street address.</p></div></div></section>
+  <section class="seo-faq section" id="makeup-faq" aria-labelledby="makeup-faq-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Makeup enquiries</div><h2 id="makeup-faq-title">Frequently asked<br><em>questions.</em></h2></div><p>Planning your bridal or pre-wedding makeup in Delhi? Find useful information before booking your appointment.</p></div><div class="seo-faq-grid"><div><h3>Makeup artist in Burari, North Delhi</h3><p>Anubha Thakur offers personalised bridal, pre-wedding, engagement, reception and occasion makeup. The studio is located in Burari, Delhi 110084. Enquire about your event date and venue to confirm availability anywhere in Delhi.</p><a class="button" href="#contact">Enquire for your date</a></div><div><details><summary>Can I book bridal and pre-wedding makeup?</summary><p>Yes. Choose bridal or pre-wedding makeup in the enquiry form and share your date, venue and preferred look.</p></details><details><summary>Do you offer engagement and reception makeup?</summary><p>Engagement and reception makeup are listed services. Contact the artist to discuss the look and booking availability.</p></details><details><summary>How much does bridal makeup in Delhi cost?</summary><p>Bridal makeup ranges from ₹12,000 to ₹24,000 depending on the selected finish. Confirm your final quote, event details and requirements with the studio.</p></details><details><summary>Where is the makeup studio located?</summary><p>Sunil Colony, Gali No. 01, near Lance Ford School, Burari, Delhi 110084. See the studio map for directions.</p></details><details><summary>How can I book party or photoshoot makeup?</summary><p>Select the relevant makeup service in the booking form and send your event details through WhatsApp.</p></details></div></div></div></section>
+<section class="delhi-coverage section" id="delhi-service-areas" aria-labelledby="delhi-coverage-title"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Service Areas</div><h2 id="delhi-coverage-title">Makeup across <em>Delhi.</em></h2></div><p>Bridal, pre-wedding and occasion makeup enquiries welcome from across Delhi. Our studio is based in Burari; share your venue and date to confirm availability.</p></div><div class="coverage-grid"><article><h3>North Delhi</h3><p>Burari, Civil Lines, Model Town, Kamla Nagar, Mukherjee Nagar</p></article><article><h3>South Delhi</h3><p>Greater Kailash, Saket, Hauz Khas, Defence Colony, South Extension</p></article><article><h3>West Delhi</h3><p>Punjabi Bagh, Rajouri Garden, Janakpuri, Paschim Vihar, Tilak Nagar</p></article><article><h3>East Delhi</h3><p>Preet Vihar, Laxmi Nagar, Mayur Vihar, Patparganj, Shahdara</p></article><article><h3>Central &amp; New Delhi</h3><p>Connaught Place, Karol Bagh, Paharganj, Chanakyapuri</p></article><article><h3>North-West &amp; South-West Delhi</h3><p>Rohini, Pitampura, Shalimar Bagh, Dwarka, Vasant Kunj, Najafgarh</p></article></div><a class="button" href="#contact">Enquire for your location <span aria-hidden="true">↗</span></a></div></section>
+<section class="studio-map-section" id="location" aria-labelledby="location-title"><div class="wrap studio-map-layout"><div class="studio-map-copy"><div class="eyebrow">Visit the studio</div><h2 id="location-title">Visit our <em>studio.</em></h2><address>Gali No. 01, Near Lance Ford School, Sunil Colony, Parshuram Enclave, Burari, Delhi 110084, India</address><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Gali%20No.%2001%2C%20Near%20Lance%20Ford%20School%2C%20Sunil%20Colony%2C%20Parshuram%20Enclave%2C%20Burari%2C%20Delhi%20110084%2C%20India" target="_blank" rel="noopener noreferrer">Get directions ↗</a></div><div><div class="studio-map-frame"><iframe title="Google Maps: studio address in Burari, Delhi" src="https://maps.google.com/maps?q=Gali%20No.%2001%2C%20Near%20Lance%20Ford%20School%2C%20Sunil%20Colony%2C%20Parshuram%20Enclave%2C%20Burari%2C%20Delhi%20110084%2C%20India&amp;t=m&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><p class="studio-map-note">Map based on the supplied street address.</p></div></div></section>
 </main>
 
   <footer class="footer">
