@@ -1115,6 +1115,8 @@ main#home #gallery .portfolio-row-nav{margin-top:4px}
 main#home>.beauty-break .wedding-closeup-mount{width:min(100%,405px);padding:5px;overflow:visible}
 main#home>.beauty-break .wedding-closeup-mount img{width:100%;height:auto;max-height:none;aspect-ratio:4/4.65;object-fit:cover;object-position:50% 18%;border:0;transform:none!important;filter:none!important}
 @media(max-width:720px){main#home>.beauty-break .wedding-closeup-mount{width:min(100%,335px);padding:4px}}
+
+main#home #gallery img[src$="maroon-natural-04.webp"]{object-position:50% 24%!important;transform:scale(1.12)!important;transform-origin:50% 28%}
 </style>
   <script type="application/ld+json">
 {
@@ -1523,14 +1525,20 @@ main#home>.beauty-break .wedding-closeup-mount img{width:100%;height:auto;max-he
       portfolioTrack.replaceChildren();portfolioRows=[];activeRow=0;nextAutoRow=0;
       if(fullPortfolio){groupedPhotos.forEach(g=>{g.items.forEach(item=>{item.hidden=false;g.grid.appendChild(item);});g.group.hidden=!selected.includes(g);portfolioTrack.appendChild(g.group);});portfolioTrack.removeAttribute("tabindex");portfolioTrack.removeAttribute("aria-label");}
       else {
-        const preferred={"gold-detail":0,"purple-occasion":0,"saree-party":0,"maroon-natural":1,"pastel":0,"traditional":0,"ivory-wedding":0,"champagne-bridal":1,"rose":1,"noir":0,"red-traditional":0,"royal":4,"classic":4,"mehndi-maroon":0,"occasion":0,"peach-wedding":0,"bridal-hair":0,"hd-natural":0,"hd-wedding":0};
-        const priority=["gold-detail","pastel","purple-occasion","classic","ivory-wedding","maroon-natural","champagne-bridal","noir","saree-party","rose","traditional","royal","red-traditional","mehndi-maroon","occasion","peach-wedding","bridal-hair","hd-natural","hd-wedding"];
+        const preferred={"gold-detail":0,"rose":1,"pastel":0,"classic":4,"noir":0,"purple-occasion":0,"traditional":0,"champagne-bridal":1,"ivory-wedding":0,"royal":4,"saree-party":0,"red-traditional":0,"mehndi-maroon":0,"occasion":0,"peach-wedding":0,"bridal-hair":0,"maroon-natural":1,"hd-natural":0,"hd-wedding":0};
+        const priority=["gold-detail","rose","pastel","classic","noir","purple-occasion","traditional","champagne-bridal","ivory-wedding","royal","saree-party","red-traditional","mehndi-maroon","occasion","peach-wedding","bridal-hair","maroon-natural","hd-natural","hd-wedding"];
         const albumId=g=>g.items[0]?.dataset.album||"";
         const rank=g=>{const n=priority.indexOf(albumId(g));return n<0?priority.length:n;};
         const ordered=selected.slice().sort((a,b)=>rank(a)-rank(b));
         const queues=ordered.map(g=>{const first=g.items.find(x=>Number(x.dataset.lookPhoto)===(preferred[albumId(g)]??0))||g.items[0];return first?[first,...g.items.filter(x=>x!==first)]:[];});
-        const rounds=Math.max(0,...queues.map(q=>q.length));const items=[];
-        for(let i=0;i<rounds;i++){queues.forEach(q=>{if(q[i])items.push(q[i]);});}
+        const items=[];
+        // Lead with distinct closeups, then remaining local portraits, and reserve unfinished backdrop and third-party work for later.
+        const firstBatch=queues.filter(q=>q[0]&&!["maroon-natural","hd-natural","hd-wedding"].includes(q[0].dataset.album));
+        firstBatch.forEach(q=>{items.push(q.shift());});
+        const remaining=queues.flat();
+        const deferred=item=>item.dataset.album==="maroon-natural"?1:item.dataset.album.startsWith("hd-")?2:0;
+        remaining.sort((a,b)=>deferred(a)-deferred(b));
+        const unique=new Set(items);remaining.forEach(item=>{if(!unique.has(item)){items.push(item);unique.add(item);}});
         const rowCount=Math.min(3,Math.ceil(items.length/3));
         for(let i=0;i<rowCount;i++){const shell=document.createElement("div");shell.className="portfolio-row-shell";const row=document.createElement("div");row.className="portfolio-independent-row";row.id="portfolio-row-"+(i+1);row.tabIndex=0;row.setAttribute("aria-label","Portfolio row "+(i+1));const activate=()=>{activeRow=i;portfolioManualUntil=Date.now()+7000;};row.addEventListener("pointerdown",activate);row.addEventListener("focusin",activate);row.addEventListener("scroll",syncPortfolioControls,{passive:true});row.addEventListener("keydown",e=>{if(e.target===row&&(e.key==="ArrowLeft"||e.key==="ArrowRight")){e.preventDefault();activate();moveRow(row,e.key==="ArrowLeft"?-1:1);}});
           const nav=document.createElement("div");nav.className="portfolio-row-nav";for(const [dir,label,glyph] of [[-1,"Previous photo","←"],[1,"Next photo","→"]]){const b=document.createElement("button");b.type="button";b.textContent=glyph;b.setAttribute("aria-label",label+" in row "+(i+1));b.setAttribute("aria-controls",row.id);b.addEventListener("click",()=>{activate();moveRow(row,dir)});if(dir<0)row._prevBtn=b;else row._nextBtn=b;nav.appendChild(b);}shell.append(row,nav);portfolioTrack.appendChild(shell);portfolioRows.push(row);}
