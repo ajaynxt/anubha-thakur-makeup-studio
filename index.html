@@ -1147,6 +1147,22 @@ main#home #gallery img[src$="maroon-natural-04.webp"]{object-position:50% 24%!im
 }
 @media(prefers-reduced-motion:reduce){main#home *,main#home *::before,main#home *::after{animation:none!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.at-motion-visible{opacity:1!important;transform:none!important}}
 
+
+/* AT photo motion v1 — move the photographs, not the surrounding frames. */
+@media(prefers-reduced-motion:no-preference){
+  @keyframes at-portrait-hero{from{scale:.975;opacity:.88}to{scale:1;opacity:1}}
+  @keyframes at-portrait-reveal{from{scale:1.045;opacity:.78;clip-path:inset(0 0 7% 0)}to{scale:1;opacity:1;clip-path:inset(0)}}
+  @keyframes at-portrait-editorial{from{scale:.975;opacity:.8}to{scale:1;opacity:1}}
+  main#home>.hero #hero-photo{animation:at-portrait-hero 1.05s cubic-bezier(.22,1,.36,1) both}
+  main#home :is(.photo-frame-window,.look-choice-image,.reel-cover)>.at-photo-visible{animation:at-portrait-reveal .9s cubic-bezier(.22,1,.36,1) both}
+  main#home .editorial-photo-mount>.at-photo-visible{animation:at-portrait-editorial .9s cubic-bezier(.22,1,.36,1) both}
+  main#home :is(.photo-frame-window,.look-choice-image,.reel-cover)>img{transform-origin:50% 32%;transition:scale .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
+  @media(hover:hover) and (pointer:fine){
+    main#home :is(.gallery-item,.bridal-slide,.look-choice,.reel-cover-card):hover :is(.photo-frame-window,.look-choice-image,.reel-cover)>img{scale:1.035}
+  }
+}
+@media(prefers-reduced-motion:reduce){main#home img.at-photo-visible,main#home #hero-photo{animation:none!important;scale:1!important;clip-path:none!important}}
+
 </style>
   <script type="application/ld+json">
 {
@@ -1720,6 +1736,12 @@ const targets=[...document.querySelectorAll(selector)];
 const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("at-motion-visible");observer.unobserve(e.target);});},{threshold:.12});
 targets.forEach(el=>{if(el.matches(".lux-price-grid,.look-choices,.service-grid,.process-grid"))Array.from(el.children).slice(0,8).forEach((card,i)=>card.style.setProperty("--at-order",String(i)));observer.observe(el);});
 })();
+</script>
+<script>
+(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const photos=document.querySelectorAll("main#home .editorial-photo-mount>img,main#home .photo-frame-window>img,main#home .look-choice-image>img,main#home .reel-cover>img");
+const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting||e.intersectionRatio<.25)continue;const img=e.target;observer.unobserve(img);const show=()=>img.classList.add("at-photo-visible");if(img.complete&&img.naturalWidth)show();else img.addEventListener("load",show,{once:true});}},{threshold:.25});
+photos.forEach(img=>observer.observe(img));})();
 </script>
 </body>
 </html>
