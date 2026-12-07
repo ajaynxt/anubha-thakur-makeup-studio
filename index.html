@@ -695,6 +695,28 @@
     .bridal-carousel .bridal-slide{aspect-ratio:3/4;padding:0;border:1px solid #ded5cf}
     .bridal-carousel .bridal-slide img{object-position:center 30%}
     @media(max-width:720px){#gallery .gallery-grid,#gallery .gallery-grid.is-filtered{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#gallery .gallery-label{left:10px;right:8px;bottom:10px}#gallery .gallery-label strong{font-size:16px}#gallery .gallery-label small{font-size:8px}.bridal-carousel .bridal-slide{aspect-ratio:3/4}}
+  
+    /* Photograph-first framing: use existing palette, no additional image effects. */
+    #gallery .gallery-item{display:flex;flex-direction:column;aspect-ratio:auto;overflow:hidden}
+    #gallery .gallery-item[hidden]{display:none!important}
+    #gallery .gallery-item img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;object-position:center;transform:none!important}
+    #gallery .gallery-item[data-album="royal"] img{object-position:center}
+    #gallery .gallery-item:after{display:none}
+    #gallery .gallery-label{position:static;display:flex;flex-direction:column-reverse;gap:6px;min-height:76px;padding:12px 14px;text-align:left;background:var(--paper);color:var(--ink)}
+    #gallery .gallery-label small{margin:0;color:var(--burgundy)}
+    #gallery .gallery-label strong{font-style:normal}
+    .bridal-carousel .bridal-slide img{object-fit:contain;object-position:center;transform:none!important}
+    .intro-visual img,.artist-photo img{height:auto;max-height:570px;object-fit:contain;object-position:center}
+    .beauty-break-image{display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .beauty-break-image img{position:relative;inset:auto;display:block;width:100%;height:auto;max-height:650px;object-fit:contain;object-position:center}
+    @media(max-width:720px){
+      .hero-visual{min-height:0;height:auto;max-height:none;aspect-ratio:1229/1536}
+      .hero-visual #hero-photo{object-fit:contain;object-position:center}
+      .intro-visual img,.artist-photo img{max-height:440px}
+      .beauty-break-image{min-height:0}
+      .beauty-break-image img{max-height:500px}
+      #gallery .gallery-label{padding:10px;min-height:74px}
+    }
   </style>
   <script type="application/ld+json">
 {
@@ -819,10 +841,10 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="eyebrow">Makeup Artist · Delhi</div>
-        <h1 id="hero-title"><span>Made for you.</span><em>Made to last.</em></h1>
-        <p>Bridal. Pre-wedding. Special occasions. Personalised makeup by Anubha Thakur, based in Burari and available across Delhi.</p>
+        <h1 id="hero-title"><span>Bridal &amp; Occasion</span><em>Makeup.</em></h1>
+        <p>Personalised bridal, engagement and occasion makeup by Anubha Thakur. Based in Burari, serving Delhi.</p>
         <div class="hero-actions">
-          <a class="button button-gold" href="#contact">Book Your Date <span aria-hidden="true">↗</span></a>
+          <a class="button button-gold" href="#contact">Check Availability <span aria-hidden="true">↗</span></a>
           <a class="button button-outline" href="#gallery">View Portfolio</a>
         </div>
         <div class="hero-work-stats" aria-label="Makeup artistry experience"><div><strong>500<span>+</span></strong><small>Makeup looks completed</small></div><div><strong class="stat-word">Artistry</strong><small>Bridal · Pre-wedding · Events</small></div></div><div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
@@ -830,7 +852,7 @@
       <figure class="hero-visual">
         <img id="hero-photo" src="assets/hero-approved.png" alt="Bridal portrait in red traditional attire with gold jewellery" width="1229" height="1536" fetchpriority="high" decoding="async">
         <figcaption class="hero-caption">
-          <div><small>The bridal edit</small><strong>Beauty, with intention.</strong></div>
+          <div><small>Bridal Makeup</small><strong>Anubha Thakur</strong></div>
           <span class="hero-index">BRIDAL / 01</span>
         </figcaption>
       </figure>
@@ -843,13 +865,12 @@
     <section class="wrap intro" data-reveal>
       <div class="intro-visual">
         <img src="assets/portfolio/rose-01.webp" alt="Pink Bridal Makeup — detail portrait" loading="lazy" decoding="async">
-        <span class="vertical-note">The details make the difference</span>
+        <span class="vertical-note">Bridal Makeup</span>
       </div>
       <div class="intro-copy">
         <div class="eyebrow">The Art of Makeup</div>
-        <h2>Makeup that feels<br><em>like you.</em></h2>
-        <p>From soft glam to traditional bridal makeup, each look is tailored to your features, outfit and personal style.</p>
-        <p>For weddings, engagements and every celebration in between.</p>
+        <h2>Your style.<br><em>Our artistry.</em></h2>
+        <p>From soft glam to traditional bridal looks, makeup tailored to your features and personal style.</p>
         <div class="signature"><img class="signature-logo" src="assets/anubha-signature.svg" width="760" height="245" alt="Anubha Thakur — Makeup Artist"></div>
       </div>
     </section>
@@ -857,7 +878,7 @@
     <section class="services section" id="services">
       <div class="wrap">
         <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">Our Services</div><h2>Makeup for<br><em>every occasion.</em></h2></div>
+          <div><div class="eyebrow">Our Services</div><h2>Our <em>makeup services.</em></h2></div>
           <p>Bridal · Engagement · Reception · Pre-wedding · Party &amp; Editorial</p>
         </div>
         <div class="service-grid" data-reveal>
@@ -872,7 +893,7 @@
       </div>
     <div class="local-seo-copy"><h3>Makeup services in Burari &amp; North Delhi</h3><p>Planning your wedding, pre-wedding shoot or special occasion in Delhi? Explore makeup options based on your function, outfit, preferred finish and venue. Contact Anubha to discuss availability and a personalised quotation.</p><nav aria-label="Detailed makeup services" class="seo-service-links"><a href="#pricing">Bridal makeup in Delhi ↗</a><a href="#services">Pre-wedding makeup in Delhi ↗</a><a href="#services">Party &amp; occasion makeup in Burari ↗</a></nav></div>
     </section>
-<section id="pricing" class="section lux-pricing" aria-labelledby="pricing-heading"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Makeup Packages</div><h2 id="pricing-heading">Your look.<br><em>Your package.</em></h2></div><p>Explore our bridal and occasion makeup price ranges. Share your event date, venue and requirements to confirm availability and your personalised quotation.</p></div><div class="lux-price-grid"><article class="lux-price-card"><span class="lux-price-index">01 / BRIDAL</span><h3>Airbrush Bridal Makeup</h3><small>Indicative price range</small><strong>₹22,000–₹24,000</strong><a href="#contact" data-service="Airbrush Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
+<section id="pricing" class="section lux-pricing" aria-labelledby="pricing-heading"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Makeup Packages</div><h2 id="pricing-heading">Makeup <em>packages.</em></h2></div><p>Explore our bridal and occasion makeup price ranges. Share your event date, venue and requirements to confirm availability and your personalised quotation.</p></div><div class="lux-price-grid"><article class="lux-price-card"><span class="lux-price-index">01 / BRIDAL</span><h3>Airbrush Bridal Makeup</h3><small>Indicative price range</small><strong>₹22,000–₹24,000</strong><a href="#contact" data-service="Airbrush Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">02 / BRIDAL</span><h3>HD Bridal Makeup</h3><small>Indicative price range</small><strong>₹17,000–₹20,000</strong><a href="#contact" data-service="HD Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">03 / BRIDAL</span><h3>Basic Bridal Makeup</h3><small>Indicative price range</small><strong>₹12,000–₹14,000</strong><a href="#contact" data-service="Basic Bridal Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">04 / SIGNATURE</span><h3>Engagement Makeup</h3><small>Indicative price range</small><strong>₹10,000–₹12,000</strong><a href="#contact" data-service="Engagement Makeup">Enquire for your date <span aria-hidden="true">↗</span></a></article>
@@ -886,7 +907,7 @@
 <article class="lux-price-card"><span class="lux-price-index">12 / BESPOKE</span><h3>Maternity &amp; Special Photoshoot Makeup</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Maternity &amp; Special Photoshoot Makeup">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">13 / BESPOKE</span><h3>Other Makeup Services</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Other Makeup Services">Request a quote <span aria-hidden="true">↗</span></a></article>
 <article class="lux-price-card"><span class="lux-price-index">14 / BESPOKE</span><h3>Custom Multi-Event Package</h3><small>Personalised quotation</small><strong>On request</strong><a href="#contact" data-service="Custom Multi-Event Package">Request a quote <span aria-hidden="true">↗</span></a></article></div><p class="lux-price-note">Prices are indicative. Please confirm makeup inclusions, travel, styling requirements and final charges before booking. Additional services are subject to availability.</p></div></section>
-<section class="bridal-carousel" id="bridal-edit" aria-labelledby="bridal-edit-title"><div class="wrap bridal-carousel-layout"><div class="bridal-carousel-copy"><div class="eyebrow">Featured Work</div><h2 id="bridal-edit-title">Bridal looks.<br><em>Real moments.</em></h2><p>Explore the details behind each finished look.</p><a class="bridal-explore" href="#gallery">Explore the gallery <span aria-hidden="true">→</span></a></div><div class="bridal-carousel-media"><div class="bridal-track" id="bridal-track" tabindex="0" aria-label="Featured bridal makeup looks"><button type="button" class="bridal-slide" data-album="classic" data-full="assets/portfolio/classic-02-upright.svg" data-caption="Red Bridal Makeup" aria-label="View Red Bridal Makeup, 4 photos"><img src="assets/portfolio/classic-02-upright.svg" alt="Red Bridal Makeup — photo 2" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="noir" data-full="assets/portfolio/noir-01.webp" data-caption="Bridal Glam Makeup" aria-label="View Bridal Glam Makeup, 3 photos"><img src="assets/portfolio/noir-01.webp" alt="Bridal Glam Makeup — photo 1" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="rose" data-full="assets/portfolio/rose-02.webp" data-caption="Pink Bridal Makeup" aria-label="View Pink Bridal Makeup, 2 photos"><img src="assets/portfolio/rose-02.webp" alt="Pink Bridal Makeup — photo 2" loading="lazy" decoding="async"></button></div><p class="bridal-photo-note">Tap any photograph to view the complete makeup look.</p></div><div class="bridal-controls"><button type="button" class="bridal-pause" aria-label="Pause automatic slideshow" aria-controls="bridal-track">Ⅱ</button><button type="button" class="bridal-prev" aria-label="Previous bridal photographs" aria-controls="bridal-track">←</button><button type="button" class="bridal-next" aria-label="Next bridal photographs" aria-controls="bridal-track">→</button></div></div></section>
+<section class="bridal-carousel" id="bridal-edit" aria-labelledby="bridal-edit-title"><div class="wrap bridal-carousel-layout"><div class="bridal-carousel-copy"><div class="eyebrow">Featured Work</div><h2 id="bridal-edit-title">Signature <em>bridal looks.</em></h2><p>Tap a look to explore its full album.</p><a class="bridal-explore" href="#gallery">Explore the gallery <span aria-hidden="true">→</span></a></div><div class="bridal-carousel-media"><div class="bridal-track" id="bridal-track" tabindex="0" aria-label="Featured bridal makeup looks"><button type="button" class="bridal-slide" data-album="classic" data-full="assets/portfolio/classic-02-upright.svg" data-caption="Red Bridal Makeup" aria-label="View Red Bridal Makeup, 4 photos"><img src="assets/portfolio/classic-02-upright.svg" alt="Red Bridal Makeup — photo 2" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="noir" data-full="assets/portfolio/noir-01.webp" data-caption="Bridal Glam Makeup" aria-label="View Bridal Glam Makeup, 3 photos"><img src="assets/portfolio/noir-01.webp" alt="Bridal Glam Makeup — photo 1" loading="lazy" decoding="async"></button><button type="button" class="bridal-slide" data-album="rose" data-full="assets/portfolio/rose-02.webp" data-caption="Pink Bridal Makeup" aria-label="View Pink Bridal Makeup, 2 photos"><img src="assets/portfolio/rose-02.webp" alt="Pink Bridal Makeup — photo 2" loading="lazy" decoding="async"></button></div><p class="bridal-photo-note">Tap any photograph to view the complete makeup look.</p></div><div class="bridal-controls"><button type="button" class="bridal-pause" aria-label="Pause automatic slideshow" aria-controls="bridal-track">Ⅱ</button><button type="button" class="bridal-prev" aria-label="Previous bridal photographs" aria-controls="bridal-track">←</button><button type="button" class="bridal-next" aria-label="Next bridal photographs" aria-controls="bridal-track">→</button></div></div></section>
 
     <section class="beauty-break">
       <div class="beauty-break-image">
@@ -894,8 +915,8 @@
       </div>
       <div class="beauty-break-copy" data-reveal>
         <div class="eyebrow">Bridal Artistry</div>
-        <h2>Your wedding.<br><em>Your signature look.</em></h2>
-        <p>Thoughtfully chosen finishes, colours and details for a bridal look that complements your outfit and photographs beautifully.</p>
+        <h2>Wedding day <em>makeup.</em></h2>
+        <p>Makeup and styling tailored to your wedding outfit, features and preferred finish.</p>
         <a class="button button-gold" href="#contact">Plan your look <span aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -903,7 +924,7 @@
     <section class="gallery section" id="gallery">
       <div class="wrap">
         <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">Selected Work</div><h2>The <em>portfolio.</em></h2></div>
+          <div><div class="eyebrow">Selected Work</div><h2>Makeup <em>portfolio.</em></h2></div>
           <p>Explore bridal, soft glam and occasion makeup.</p>
         </div>
         <div class="filter-row" role="group" aria-label="Filter makeup photographs" data-reveal>
@@ -919,7 +940,7 @@
           <button type="button" class="gallery-item" data-category="occasion" data-album="occasion" data-full="assets/portfolio/occasion-01.webp" data-caption="Saree Makeup" aria-label="View Saree Makeup, 2 photos"><img src="assets/portfolio/occasion-01.webp" alt="Saree Makeup — photo 1" loading="lazy" decoding="async"><span class="gallery-label"><small>View 2 photos ↗</small><strong>Saree Makeup</strong></span></button>
         </div>
         <p class="gallery-note">Select a look to view the full album.</p>
-        <div class="ig-portfolio" id="instagram-portfolio"><div class="section-heading"><div><div class="eyebrow">On Instagram</div><h2>Behind <em>the look.</em></h2></div><p>Makeup reels and highlights from Instagram.</p></div><div class="ig-portfolio-grid"><article class="ig-portfolio-card"><iframe src="https://www.instagram.com/reel/C0lGf74PCNR/embed/" title="Makeup reel 1" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/C0lGf74PCNR/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article>
+        <div class="ig-portfolio" id="instagram-portfolio"><div class="section-heading"><div><div class="eyebrow">On Instagram</div><h2>Makeup <em>reels.</em></h2></div><p>Makeup reels and highlights from Instagram.</p></div><div class="ig-portfolio-grid"><article class="ig-portfolio-card"><iframe src="https://www.instagram.com/reel/C0lGf74PCNR/embed/" title="Makeup reel 1" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/C0lGf74PCNR/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article>
 <article class="ig-portfolio-card"><iframe src="https://www.instagram.com/reel/C0fwrbWPur4/embed/" title="Makeup reel 2" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/C0fwrbWPur4/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article>
 <article class="ig-portfolio-card"><iframe src="https://www.instagram.com/p/CxBduP6yejR/embed/" title="Makeup portfolio post" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/p/CxBduP6yejR/" target="_blank" rel="noopener noreferrer">View on Instagram ↗</a></article></div><a class="button button-outline ig-profile-link" href="https://www.instagram.com/anubhamua007/" target="_blank" rel="noopener noreferrer">Explore Instagram ↗</a></div>
       </div>
@@ -943,7 +964,7 @@
     <section class="process section">
       <div class="wrap">
         <div class="section-heading" data-reveal>
-          <div><div class="eyebrow">Booking Process</div><h2>From enquiry<br><em>to your big day.</em></h2></div>
+          <div><div class="eyebrow">Booking Process</div><h2>How to <em>book.</em></h2></div>
           <p>Four simple steps to plan your makeup.</p>
         </div>
         <div class="process-grid" data-reveal>
@@ -961,7 +982,7 @@
         <div class="reviews-heading">
           <div>
             <div class="eyebrow">Client Reviews</div>
-            <h2 id="client-reviews-title">Words from<br><em>our brides.</em></h2>
+            <h2 id="client-reviews-title">What our <em>clients say.</em></h2>
           </div>
           <div class="reviews-rating">
             <span class="reviews-stars" aria-label="5 star review">★★★★★</span>
@@ -994,7 +1015,7 @@
       <div class="wrap contact-grid">
         <div class="contact-copy" data-reveal>
           <div class="eyebrow">Bookings &amp; Enquiries</div>
-          <h2>Let's plan<br><em>your look.</em></h2>
+          <h2>Book your <em>makeup.</em></h2>
           <p>Share your event date and venue to check availability.</p>
           <div class="contact-meta">
             <div><span>Call / WhatsApp</span><a href="tel:+919582775974">+91 95827 75974</a></div>
