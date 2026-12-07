@@ -1015,6 +1015,16 @@
     main#home #gallery .portfolio-slideshow .gallery-item{width:100%;height:auto;min-width:0;aspect-ratio:4/5;grid-column:auto;grid-row:auto;scroll-snap-align:start}
     main#home #gallery .portfolio-slideshow .photo-frame-window{width:100%;height:100%}
     @media(max-width:720px){main#home #gallery .gallery-grid.portfolio-slideshow{grid-auto-columns:calc((100% - 12px)/3);gap:6px}main#home #gallery .portfolio-slideshow .gallery-item{padding:2px;aspect-ratio:4/5}}
+  
+    main#home #gallery .gallery-grid.portfolio-slideshow{display:flex;flex-direction:column;gap:14px;overflow:visible;scroll-snap-type:none;align-items:stretch;padding:4px 0}
+    main#home #gallery .portfolio-row-shell{width:100%;min-width:0}
+    main#home #gallery .portfolio-independent-row{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+    main#home #gallery .portfolio-independent-row::-webkit-scrollbar{display:none}
+    main#home #gallery .portfolio-independent-row .gallery-item{flex:0 0 calc((100% - 28px)/3);width:calc((100% - 28px)/3);min-width:0;aspect-ratio:4/5;scroll-snap-align:start}
+    .portfolio-row-nav{display:flex;justify-content:flex-end;gap:6px;margin-top:5px}
+    .portfolio-row-nav button{background:transparent;color:#e2cfaa;border:1px solid #c5a46b;min-width:36px;min-height:30px;cursor:pointer}
+    @media(max-width:720px){main#home #gallery .portfolio-independent-row{gap:6px}main#home #gallery .portfolio-independent-row .gallery-item{flex-basis:calc((100% - 12px)/3);width:calc((100% - 12px)/3)}main#home #gallery .gallery-grid.portfolio-slideshow{gap:8px}}
+    @media(prefers-reduced-motion:reduce){.portfolio-independent-row{scroll-behavior:auto!important}}
   </style>
   <script type="application/ld+json">
 {
@@ -1398,48 +1408,48 @@
     const filterButtons=document.querySelectorAll(".filter-btn"),galleryItems=[...document.querySelectorAll(".gallery-item")],portfolioGroups=[...document.querySelectorAll(".portfolio-look-group")],viewToggle=document.getElementById("portfolio-view-toggle"),photoCount=document.getElementById("portfolio-photo-count"),portfolioTrack=document.getElementById("portfolio-track"),portfolioControls=document.getElementById("portfolio-slide-controls");
     const portfolioPrev=document.getElementById("portfolio-prev"),portfolioNext=document.getElementById("portfolio-next"),portfolioPause=document.getElementById("portfolio-pause"),portfolioReduce=window.matchMedia("(prefers-reduced-motion: reduce)");
     const groupedPhotos=portfolioGroups.map(group=>({group,grid:group.querySelector(".look-photo-grid"),category:group.dataset.lookCategory,items:[...group.querySelectorAll(".gallery-item")]}));
-    let currentFilter="all",fullPortfolio=false,portfolioPaused=portfolioReduce.matches,portfolioVisible=false,portfolioHover=false,portfolioTouch=false,portfolioManualUntil=0;
-    function portfolioMax(){return Math.max(0,portfolioTrack.scrollWidth-portfolioTrack.clientWidth);}
-    function syncPortfolioControls(){portfolioPrev.disabled=portfolioTrack.scrollLeft<=2;portfolioNext.disabled=portfolioTrack.scrollLeft>=portfolioMax()-2;portfolioPause.textContent=portfolioPaused?"▶":"Ⅱ";portfolioPause.setAttribute("aria-label",portfolioPaused?"Play slideshow":"Pause slideshow");}
-    function movePortfolio(dir,auto=false){if(fullPortfolio)return;const card=portfolioTrack.querySelector(".gallery-item:not([hidden])");if(!card||portfolioMax()<=2)return;const x=portfolioTrack.scrollLeft,step=3*(card.getBoundingClientRect().width+(parseFloat(getComputedStyle(portfolioTrack).columnGap)||12));portfolioTrack.scrollTo({left:auto&&x>=portfolioMax()-2?0:Math.max(0,Math.min(portfolioMax(),x+dir*step)),behavior:portfolioReduce.matches?"auto":"smooth"});}
+    let currentFilter="all",fullPortfolio=false,portfolioPaused=portfolioReduce.matches,portfolioVisible=false,portfolioHover=false,portfolioTouch=false,portfolioManualUntil=0,activeRow=0,nextAutoRow=0;
+    let portfolioRows=[];
+    function rowMax(row){return Math.max(0,row.scrollWidth-row.clientWidth);}
+    function syncPortfolioControls(){portfolioPrev.disabled=!portfolioRows.some(r=>r.scrollLeft>2);portfolioNext.disabled=!portfolioRows.some(r=>r.scrollLeft<rowMax(r)-2);portfolioPause.textContent=portfolioPaused?"▶":"Ⅱ";portfolioPause.setAttribute("aria-label",portfolioPaused?"Play slideshow":"Pause slideshow");}
+    function moveRow(row,dir,auto=false){const card=row.querySelector(".gallery-item");if(!card||rowMax(row)<=2)return;const x=row.scrollLeft,step=card.getBoundingClientRect().width+(parseFloat(getComputedStyle(row).columnGap)||12);row.scrollTo({left:auto&&x>=rowMax(row)-2?0:Math.max(0,Math.min(rowMax(row),x+dir*step)),behavior:portfolioReduce.matches?"auto":"smooth"});}
+    function movePortfolio(dir,auto=false){if(fullPortfolio||!portfolioRows.length)return;if(auto){for(let n=0;n<portfolioRows.length;n++){const index=nextAutoRow++%portfolioRows.length;const row=portfolioRows[index];if(rowMax(row)>2){moveRow(row,dir,true);break;}}}else{const eligible=portfolioRows.map((r,i)=>({r,i})).filter(({r})=>dir>0?r.scrollLeft<rowMax(r)-2:r.scrollLeft>2);const choice=eligible.find(({i})=>i===activeRow)||eligible[0];if(choice){activeRow=choice.i;moveRow(choice.r,dir);}}}
     function updatePortfolio(){
       const selected=groupedPhotos.filter(g=>currentFilter==="all"||g.category===currentFilter);
       portfolioTrack.classList.toggle("portfolio-slideshow",!fullPortfolio);
       portfolioTrack.classList.toggle("grouped-portfolio",fullPortfolio);
-      portfolioTrack.replaceChildren();
+      portfolioTrack.replaceChildren();portfolioRows=[];activeRow=0;nextAutoRow=0;
       if(fullPortfolio){groupedPhotos.forEach(g=>{g.items.forEach(item=>{item.hidden=false;g.grid.appendChild(item);});g.group.hidden=!selected.includes(g);portfolioTrack.appendChild(g.group);});portfolioTrack.removeAttribute("tabindex");portfolioTrack.removeAttribute("aria-label");}
       else {
-        // Start with one preferred photograph per look, then interleave all remaining photos.
-        // Newly added albums and photographs automatically participate in subsequent rounds.
         const preferred={"pastel":1,"royal":3,"traditional":1,"noir":0,"classic":3,"rose":0,"occasion":0,"hd-natural":0,"hd-wedding":0};
         const priority=["pastel","royal","traditional","noir","classic","rose","occasion","hd-natural","hd-wedding"];
         const albumId=g=>g.items[0]?.dataset.album||"";
         const rank=g=>{const n=priority.indexOf(albumId(g));return n<0?priority.length:n;};
         const ordered=selected.slice().sort((a,b)=>rank(a)-rank(b));
         const queues=ordered.map(g=>{const first=g.items.find(x=>Number(x.dataset.lookPhoto)===(preferred[albumId(g)]??0))||g.items[0];return first?[first,...g.items.filter(x=>x!==first)]:[];});
-        const rounds=Math.max(0,...queues.map(q=>q.length));
-        for(let i=0;i<rounds;i++){queues.forEach(q=>{const item=q[i];if(item){item.hidden=false;portfolioTrack.appendChild(item);}});}
-        portfolioTrack.style.setProperty("--portfolio-rows",String(Math.min(3,Math.max(1,Math.ceil(portfolioTrack.childElementCount/3)))));
-        portfolioTrack.tabIndex=0;portfolioTrack.setAttribute("aria-label","Makeup portfolio slideshow");
+        const rounds=Math.max(0,...queues.map(q=>q.length));const items=[];
+        for(let i=0;i<rounds;i++){queues.forEach(q=>{if(q[i])items.push(q[i]);});}
+        const rowCount=Math.min(3,Math.ceil(items.length/3));
+        for(let i=0;i<rowCount;i++){const shell=document.createElement("div");shell.className="portfolio-row-shell";const row=document.createElement("div");row.className="portfolio-independent-row";row.id="portfolio-row-"+(i+1);row.tabIndex=0;row.setAttribute("aria-label","Portfolio row "+(i+1));const activate=()=>{activeRow=i;portfolioManualUntil=Date.now()+7000;};row.addEventListener("pointerdown",activate);row.addEventListener("focusin",activate);row.addEventListener("scroll",syncPortfolioControls,{passive:true});row.addEventListener("keydown",e=>{if(e.target===row&&(e.key==="ArrowLeft"||e.key==="ArrowRight")){e.preventDefault();activate();moveRow(row,e.key==="ArrowLeft"?-1:1);}});
+          const nav=document.createElement("div");nav.className="portfolio-row-nav";for(const [dir,label,glyph] of [[-1,"Previous photo","←"],[1,"Next photo","→"]]){const b=document.createElement("button");b.type="button";b.textContent=glyph;b.setAttribute("aria-label",label+" in row "+(i+1));b.setAttribute("aria-controls",row.id);b.addEventListener("click",()=>{activate();moveRow(row,dir)});nav.appendChild(b);}shell.append(row,nav);portfolioTrack.appendChild(shell);portfolioRows.push(row);}
+        items.forEach((item,i)=>{item.hidden=false;portfolioRows[i%rowCount].appendChild(item);});
+        portfolioTrack.removeAttribute("tabindex");portfolioTrack.setAttribute("aria-label","Three independent makeup portfolio sliders");
       }
       portfolioControls.hidden=fullPortfolio;
       const total=selected.reduce((n,g)=>n+g.items.length,0);
-      photoCount.textContent=fullPortfolio?total+" photographs · "+selected.length+" looks":total+" photographs · "+selected.length+" looks";
-      viewToggle.textContent=fullPortfolio?"View slideshow":"View all photos";viewToggle.setAttribute("aria-pressed",String(fullPortfolio));
-      portfolioTrack.scrollLeft=0;syncPortfolioControls();
+      photoCount.textContent=total+" photographs · "+selected.length+" looks";
+      viewToggle.textContent=fullPortfolio?"View slideshow":"View all photos";viewToggle.setAttribute("aria-pressed",String(fullPortfolio));syncPortfolioControls();
     }
     filterButtons.forEach(button=>button.addEventListener("click",()=>{currentFilter=button.dataset.filter;filterButtons.forEach(item=>item.setAttribute("aria-pressed",String(item===button)));portfolioManualUntil=Date.now()+6000;updatePortfolio();}));
     viewToggle.addEventListener("click",()=>{fullPortfolio=!fullPortfolio;portfolioManualUntil=Date.now()+6000;updatePortfolio();});
     portfolioPrev.addEventListener("click",()=>{portfolioManualUntil=Date.now()+7000;movePortfolio(-1)});portfolioNext.addEventListener("click",()=>{portfolioManualUntil=Date.now()+7000;movePortfolio(1)});
     portfolioPause.addEventListener("click",()=>{portfolioPaused=!portfolioPaused;syncPortfolioControls();});
-    portfolioTrack.addEventListener("scroll",syncPortfolioControls,{passive:true});
     portfolioTrack.addEventListener("mouseenter",()=>portfolioHover=true);portfolioTrack.addEventListener("mouseleave",()=>portfolioHover=false);
     portfolioTrack.addEventListener("pointerdown",()=>{portfolioTouch=true;portfolioManualUntil=Date.now()+7000;});window.addEventListener("pointerup",()=>portfolioTouch=false);window.addEventListener("pointercancel",()=>portfolioTouch=false);
-    portfolioTrack.addEventListener("keydown",e=>{if(fullPortfolio||e.target!==portfolioTrack)return;if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();portfolioManualUntil=Date.now()+7000;movePortfolio(e.key==="ArrowLeft"?-1:1);}});
     window.addEventListener("resize",syncPortfolioControls);
-    if("IntersectionObserver" in window){new IntersectionObserver(entries=>{portfolioVisible=entries[0].isIntersecting;},{threshold:.25}).observe(portfolioTrack);}else portfolioVisible=true;
+    if("IntersectionObserver" in window){new IntersectionObserver(entries=>{portfolioVisible=entries[0].isIntersecting;},{threshold:0}).observe(portfolioTrack);}else portfolioVisible=true;
     updatePortfolio();
-    setInterval(()=>{if(!fullPortfolio&&portfolioVisible&&!portfolioPaused&&!portfolioHover&&!portfolioTouch&&!document.hidden&&Date.now()>portfolioManualUntil&&!portfolioTrack.contains(document.activeElement)&&!document.getElementById("lightbox").classList.contains("open"))movePortfolio(1,true);},4500);
+    setInterval(()=>{if(!fullPortfolio&&portfolioVisible&&!portfolioPaused&&!portfolioHover&&!portfolioTouch&&!document.hidden&&Date.now()>portfolioManualUntil&&!portfolioTrack.contains(document.activeElement)&&!document.getElementById("lightbox").classList.contains("open"))movePortfolio(1,true);},2600);
 
     const lightbox = document.getElementById("lightbox");
     const lightboxImage = document.getElementById("lightbox-image");
