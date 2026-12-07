@@ -20,3 +20,6 @@
 }
 }
 @media(prefers-reduced-motion:reduce){.at-flow-v2{opacity:1!important;translate:none!important;transition:none!important}}
+
+/* Full-bleed editorial section must not translate outside the viewport. */
+.at-flow-v2.beauty-break-copy,.at-flow-v2.beauty-break-image{--flow-x:0px}
