@@ -1317,6 +1317,15 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
 @media(max-width:720px){main#home .compact-price-preview{grid-template-columns:1fr;gap:16px}main#home .pricing-page-button{justify-self:start}main#home .compact-price-preview p{font-size:18px}.at-motion-visible:is(.section-heading,.bridal-carousel-copy,.studio-map-copy,.reviews-heading){animation:none!important}main#home :is(.look-choice,.service-card,.lux-price-card):hover{transform:none;box-shadow:none}}
 
 #other-function-field[hidden]{display:none!important}
+
+/* AT scroll flow: one-time, compositor-friendly reveals. */
+@media(prefers-reduced-motion:no-preference){
+.at-flow-pending{opacity:.22;transform:translate3d(0,24px,0);transition:opacity .68s cubic-bezier(.22,1,.36,1),transform .68s cubic-bezier(.22,1,.36,1)}
+.at-flow-pending.at-flow-visible{opacity:1;transform:none}
+.at-flow-pending:focus-within{opacity:1!important;transform:none!important}
+@media(max-width:720px){.at-flow-pending{transform:translate3d(0,16px,0);transition-duration:.52s}.at-flow-pending.at-flow-visible{transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.at-flow-pending{opacity:1!important;transform:none!important;transition:none!important}}
 </style>
   <script type="application/ld+json">
 {
@@ -1876,23 +1885,6 @@ main#home .editorial-photo-mount>.at-photo-visible{animation:none!important}
       window.open("https://wa.me/919582775974?text=" + encodeURIComponent(message), "_blank", "noopener");
     });
 
-    if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const revealObserver = new IntersectionObserver(function (entries, observer) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-      document.querySelectorAll("[data-reveal]").forEach(function (element) {
-        revealObserver.observe(element);
-      });
-    } else {
-      document.querySelectorAll("[data-reveal]").forEach(function (element) {
-        element.classList.add("is-visible");
-      });
-    }
   </script>
 <script>
     (()=>{const d=document.getElementById("reel-dialog");if(!d||typeof d.showModal!=="function")return;const f=d.querySelector("iframe"),source=d.querySelector(".reel-source-link"),close=d.querySelector(".reel-dialog-close");let previous=null;
@@ -1916,20 +1908,8 @@ setInterval(()=>{if(visible&&!paused&&!hover&&!touch&&!document.hidden&&Date.now
 <script>
 (()=>{const finder=document.getElementById("find-your-look");if(!finder)return;const cards=[...finder.querySelectorAll(".look-choice")],occasion=document.getElementById("look-occasion"),summary=document.getElementById("look-summary"),link=document.getElementById("look-enquire");let selected=cards[0];cards.forEach(card=>card.addEventListener("click",()=>{selected=card;cards.forEach(x=>x.setAttribute("aria-pressed",String(x===card)));occasion.value=card.dataset.lookService;summary.textContent="Selected: "+card.dataset.preferredLook;}));link.addEventListener("click",()=>{const field=document.getElementById("event-type"),notes=document.getElementById("event-notes");if(field)field.value=occasion.value;if(notes){const preference="Preferred makeup look: "+selected.dataset.preferredLook;const previous=notes.value.replace(/^Preferred makeup look: [^\n]*(?:\n|$)/,"").trim();notes.value=preference+(previous?"\n"+previous:"");}});const date=document.getElementById("event-date");if(date){const now=new Date();const pad=n=>String(n).padStart(2,"0");date.min=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());}})();
 </script>
-<script>
-(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-const selector="main .section-heading:not([data-reveal]),main .bridal-carousel-copy,main .studio-map-copy,main .reviews-heading,main .lux-price-grid,main .look-choices,main .service-grid,main .process-grid";
-const targets=[...document.querySelectorAll(selector)];
-const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("at-motion-visible");observer.unobserve(e.target);});},{threshold:.12});
-targets.forEach(el=>{if(el.matches(".lux-price-grid,.look-choices,.service-grid,.process-grid"))Array.from(el.children).slice(0,8).forEach((card,i)=>card.style.setProperty("--at-order",String(i)));observer.observe(el);});
-})();
-</script>
-<script>
-(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-const photos=document.querySelectorAll("main#home .editorial-photo-mount>img,main#home .photo-frame-window>img,main#home .look-choice-image>img,main#home .reel-cover>img");
-const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting||e.intersectionRatio<.25)continue;const img=e.target;observer.unobserve(img);const show=()=>img.classList.add("at-photo-visible");if(img.complete&&img.naturalWidth)show();else img.addEventListener("load",show,{once:true});}},{threshold:.25});
-photos.forEach(img=>observer.observe(img));})();
-</script>
+
+
 <script>
 (()=>{const root=document.getElementById("find-your-look");if(!root)return;
 const sets=[[{"src":"assets/portfolio/dec07/mint-jewels-01.webp","alt":"Royal maroon bride gazing downward highlighting matte base, soft liner and mint kundan choker"},{"src":"assets/portfolio/royal-04-upright.svg","alt":"Close-up of royal maroon bridal eye makeup with shimmering lids and full lashes"},{"src":"assets/portfolio/dec07/maroon-natural-04.webp","alt":"Joyful smiling bridal portrait in maroon attire with natural skin texture and bridal jewellery"},{"src":"assets/portfolio/dec07/maroon-natural-02.webp","alt":"Smiling bride in maroon velvet lehenga with natural HD makeup, nath and traditional bangles"},{"src":"assets/portfolio/dec07/maroon-natural-01.webp","alt":"Maroon bridal close-up portrait with luminous skin finish, winged eyeliner and gold kundan choker"},{"src":"assets/portfolio/dec07/maroon-natural-03.webp","alt":"Bridal portrait in embroidered maroon lehenga showing balanced eye and matte rose lip makeup"},{"src":"assets/portfolio/dec07/maroon-studio-01.webp","alt":"Studio portrait of royal maroon bride with velvet lehenga and pastel green bridal bangles"},{"src":"assets/portfolio/royal-02-upright.svg","alt":"Royal maroon bride portrait highlighting smokey eyes and matte nude-pink lips"},{"src":"assets/portfolio/royal-01-upright.svg","alt":"Royal maroon bridal portrait in velvet lehenga with mint kundan jewellery"},{"src":"assets/portfolio/royal-03-upright.svg","alt":"Bridal portrait in maroon lehenga with layered mint-pearl necklace and bridal mathapatti"},{"src":"assets/portfolio/royal-05-upright.svg","alt":"Smiling royal maroon bride mirror reflection portrait with full kundan bridal set"},{"src":"assets/portfolio/royal-06-upright.svg","alt":"Royal maroon bridal pose showcasing mehendi hands, red chooda and mint bridal jewellery"},{"src":"assets/portfolio/dec07/maroon-studio-02.webp","alt":"Close-up royal maroon bridal makeup portrait with smokey green-gold eyes and hand-pose detailing"},{"src":"assets/portfolio/dec07/red-studio-01.webp","alt":"Studio portrait in classic crimson bridal lehenga with kundan choker and pink-beaded rani haar"},{"src":"assets/portfolio/classic-01-upright.svg","alt":"Smiling classic red bride with radiant makeup, rose pink lips and layered bridal haar"},{"src":"assets/portfolio/classic-02-upright.svg","alt":"Classic red bridal portrait with soft smokey eyes and gold-pearl maang tikka"},{"src":"assets/portfolio/classic-03-upright.svg","alt":"Close-up classic red bridal portrait with rosy shimmer eyeshadow and floral bun"},{"src":"assets/portfolio/classic-04-upright.svg","alt":"Close-up classic red bride adjusting bridal nath showing contoured glow and eye detailing"},{"src":"assets/portfolio/traditional-01.webp","alt":"Traditional red bridal makeup close-up with bronze shimmer eyes, classic red lips and emerald necklace"},{"src":"assets/portfolio/traditional-02.webp","alt":"Bridal lipstick and kundan nath close-up detail in traditional red lehenga"},{"src":"assets/portfolio/dec07/red-traditional-01.webp","alt":"Smiling bride in red and royal blue traditional attire with tilak, fresh glow makeup and layered gold jewellery"},{"src":"assets/portfolio/rose-01.webp","alt":"Pink bridal makeup portrait looking down with soft rose eyeshadow, kundan choker and peach dupatta"},{"src":"assets/portfolio/rose-02.webp","alt":"Close-up pink bridal makeup portrait with glossy pink lips, delicate winged liner and bridal nath"}],[{"src":"assets/portfolio/dec07/pastel-engagement-01.webp","alt":"Close-up engagement makeup portrait with soft shimmer eyeshadow, nude pink lips and braided waves"},{"src":"assets/portfolio/pastel-02.webp","alt":"Pastel lehenga engagement makeup portrait with dewy highlight and kundan jewellery"},{"src":"assets/portfolio/pastel-01.webp","alt":"Side-angle soft glam engagement look in ivory-pink embroidered lehenga"},{"src":"assets/portfolio/dec07/pastel-engagement-03.webp","alt":"Front engagement makeup and hairstyling portrait in embellished pastel lehenga"},{"src":"assets/portfolio/dec07/champagne-bridal-02.webp","alt":"Close-up champagne bridal look highlighting fluttery lashes, soft eye shimmer and kundan mathapatti"},{"src":"assets/portfolio/dec07/champagne-bridal-01.webp","alt":"Soft champagne bridal side-profile portrait with luminous cheekbone highlight and nude pink lipstick"},{"src":"assets/portfolio/dec07/ivory-wedding-01.webp","alt":"Ivory and gold saree bridal makeup portrait with glowing base, soft rosy lips and temple jewellery"},{"src":"assets/portfolio/dec07/ivory-wedding-02.webp","alt":"Outdoor evening ivory bridal portrait showcasing radiant skin makeup and ruby gold choker"},{"src":"assets/portfolio/dec07/peach-wedding-01.webp","alt":"Peach-pink silk bridal portrait with soft dewy makeup, nath and red-gold necklace"},{"src":"assets/portfolio/dec07/peach-wedding-02.webp","alt":"Full-length peach bridal look draping dupatta with coordinated makeup and floral hair"},{"src":"assets/portfolio/dec07/peach-wedding-03.webp","alt":"Grand bridal entry in peach-pink silk lehenga with luminous wedding makeup"},{"src":"assets/portfolio/dec07/peach-wedding-04.webp","alt":"Full-length wedding stage portrait in pastel peach bridal attire and varmala"}],[{"src":"assets/portfolio/dec07/gold-detail-02.webp","alt":"Close-up of gold shimmer bridal eye makeup with winged liner, maang tikka and nath"},{"src":"assets/portfolio/dec07/gold-detail-01.webp","alt":"Smiling bride in red lehenga with gold shimmer eye makeup, nath and kundan jewellery"},{"src":"assets/portfolio/dec07/gold-detail-03.webp","alt":"Bridal makeup portrait showcasing gold metallic eyeshadow, matte lip and layered kundan necklace"},{"src":"assets/portfolio/noir-01.webp","alt":"Studio bridal glam close-up with bronze-gold shimmer lids, berry lips and red chooda"},{"src":"assets/portfolio/noir-02.webp","alt":"Dark-backdrop bridal portrait in maroon velvet lehenga with radiant cheekbone highlight"},{"src":"assets/portfolio/noir-03.webp","alt":"Bridal studio portrait gazing upward showing contoured cheek glow and emerald choker"},{"src":"assets/portfolio/dec07/bridal-hair-01.webp","alt":"Bridal hairstyling detail with cascading curls and gold pearl hair brooch reflected in mirror"}],[{"src":"assets/portfolio/dec07/purple-occasion-01.webp","alt":"Close-up party makeup portrait with plum shimmer eyeshadow, soft rose lips and wavy hair"},{"src":"assets/portfolio/dec07/purple-occasion-02.webp","alt":"Seated occasion makeup portrait in purple satin outfit with statement gemstone necklace"},{"src":"assets/portfolio/dec07/purple-occasion-03.webp","alt":"Full-length party makeup and styling look in deep plum and purple attire"},{"src":"assets/portfolio/dec07/saree-party-01.webp","alt":"Close-up festive saree makeup with mauve shimmer eyeshadow, crescent bindi and stone choker"},{"src":"assets/portfolio/dec07/saree-party-02.webp","alt":"Side-profile saree party makeup portrait highlighting luminous cheek glow and rose-mauve lipstick"},{"src":"assets/portfolio/dec07/saree-party-03.webp","alt":"Festive silk saree look with soft smoky eyes, sculpted updo and floral hair styling"},{"src":"assets/portfolio/occasion-01.webp","alt":"Blue and pink Banarasi saree makeup look with pink shimmer lids and classic red lipstick"},{"src":"assets/portfolio/occasion-02.webp","alt":"Occasion silk saree portrait highlighting defined brows, red lips and gold necklace"},{"src":"assets/portfolio/dec07/mehndi-maroon-01.webp","alt":"Mehndi makeup portrait in plum velvet attire with dewy skin glow and henna-adorned hands"},{"src":"assets/portfolio/dec07/mehndi-maroon-02.webp","alt":"Smiling seated bride in plum-maroon mehndi ensemble with pink-green stone earrings"},{"src":"assets/portfolio/dec07/mehndi-maroon-03.webp","alt":"Mehndi ceremony portrait featuring fresh radiant makeup and half-tied waves"}]];
@@ -1952,6 +1932,16 @@ if("IntersectionObserver" in window)new IntersectionObserver(es=>visibility(es[0
 document.addEventListener("visibilitychange",()=>visibility(visible));
 reduce.addEventListener?.("change",e=>{paused=e.matches;sync();visibility(visible)});sync();
 setInterval(()=>{if(!busy&&allowed()&&!timer)schedule(650);},900);
+})();
+</script>
+<script>
+(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const items=[...document.querySelectorAll("main#home .intro-visual,main#home .intro-copy,main#home .section-heading,main#home .service-card,main#home .compact-price-preview,main#home .bridal-carousel-copy,main#home .bridal-carousel-media,main#home .beauty-break-image,main#home .beauty-break-copy,main#home .look-choices,main#home .portfolio-view-controls,main#home .portfolio-row-shell,main#home #reel-track,main#home .artist-photo,main#home .artist-copy,main#home .process-step,main#home .reviews-heading,main#home .reviews-grid,main#home .contact-copy,main#home .booking-form,main#home .seo-faq-grid,main#home .coverage-grid,main#home .studio-map-copy,main#home .studio-map-frame,main#home .local-seo-copy")];
+const chosen=items.filter(el=>!items.some(parent=>parent!==el&&parent.contains(el)));
+const show=el=>{el.classList.add("at-flow-visible");observer.unobserve(el);const done=()=>{el.classList.remove("at-flow-pending","at-flow-visible")};el.addEventListener("transitionend",done,{once:true});setTimeout(done,800)};
+const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)show(entry.target)}},{threshold:0,rootMargin:"0px 0px -5% 0px"});
+chosen.forEach(el=>{const r=el.getBoundingClientRect();if(r.top>=innerHeight&&r.width&&r.height){el.classList.add("at-flow-pending");observer.observe(el)}});
+document.addEventListener("focusin",e=>{const el=e.target.closest(".at-flow-pending");if(el)show(el)});
 })();
 </script>
 </body>
