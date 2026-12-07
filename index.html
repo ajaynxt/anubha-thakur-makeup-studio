@@ -1515,6 +1515,10 @@ main#home>.hero .hero-work-stats strong{color:#6b1024!important}
 main#home>.hero .hero-work-stats small{color:#635159!important}
 @media(max-width:720px){main#home>.hero .hero-copy{padding:20px 20px 22px!important}main#home>.hero .hero-copy #hero-title{width:min(65vw,220px);margin:0 auto 10px!important}main#home>.hero .hero-actions{width:min(100%,360px);margin-top:8px}}
 </style>
+<style id="at-photo-quality-fix">
+main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img{transform:none!important;scale:1!important;filter:none!important;image-rendering:auto}
+.lightbox #lightbox-image{width:auto!important;height:auto!important;max-width:min(88vw,1600px)!important;max-height:calc(100dvh - 110px)!important;object-fit:contain!important}
+</style>
 </head>
 <body>
   <div class="at-topbar">Bridal · Engagement · Reception · Occasion Makeup &nbsp;—&nbsp; Delhi &amp; Across India</div>
@@ -1841,7 +1845,8 @@ main#home>.hero .hero-work-stats small{color:#635159!important}
     let activeAlbum=null,activePhoto=0;
     const albumThumbs=document.getElementById("album-thumbnails"),albumSource=document.getElementById("album-source");
     function renderAlbumThumbs(){albumThumbs.replaceChildren();activeAlbum.photos.forEach((p,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label","View photo "+(i+1));const im=document.createElement("img");im.src=p.src;im.alt="";im.loading="lazy";b.append(im);b.addEventListener("click",()=>{activePhoto=i;showAlbumPhoto();});albumThumbs.append(b);});albumSource.hidden=!activeAlbum.source;if(activeAlbum.source)albumSource.href=activeAlbum.source;}
-    function showAlbumPhoto(){const p=activeAlbum.photos[activePhoto];lightboxImage.src=p.src;lightboxImage.alt=p.alt;lightboxImage.classList.remove("lightbox-image--monochrome");lightboxCaption.textContent=activeAlbum.title+" · "+(activePhoto+1)+" / "+activeAlbum.photos.length;albumPrev.disabled=activePhoto===0;albumNext.disabled=activePhoto===activeAlbum.photos.length-1;[...albumThumbs.children].forEach((b,i)=>b.setAttribute("aria-current",String(i===activePhoto)));}
+    function atFullQuality(img,src){const token=(img._atQualityToken||0)+1;img._atQualityToken=token;img.src=src;if(!src.startsWith("https://image.wedmegood.com/resized/450X/"))return;const original=src.replace("/resized/450X/","/");const high=src.replace("/resized/450X/","/resized/1280X/");const tryPhoto=(url,next)=>{const test=new Image();test.onload=()=>{if(img._atQualityToken===token&&test.naturalWidth>450)img.src=url;else if(img._atQualityToken===token&&next)next()};test.onerror=()=>{if(img._atQualityToken===token&&next)next()};test.src=url};tryPhoto(original,()=>tryPhoto(high,null));}
+    function showAlbumPhoto(){const p=activeAlbum.photos[activePhoto];atFullQuality(lightboxImage,p.src);lightboxImage.alt=p.alt;lightboxImage.classList.remove("lightbox-image--monochrome");lightboxCaption.textContent=activeAlbum.title+" · "+(activePhoto+1)+" / "+activeAlbum.photos.length;albumPrev.disabled=activePhoto===0;albumNext.disabled=activePhoto===activeAlbum.photos.length-1;[...albumThumbs.children].forEach((b,i)=>b.setAttribute("aria-current",String(i===activePhoto)));}
     function moveAlbum(step){if(!activeAlbum)return;const n=activePhoto+step;if(n>=0&&n<activeAlbum.photos.length){activePhoto=n;showAlbumPhoto();}}
     albumPrev.addEventListener("click",()=>moveAlbum(-1));albumNext.addEventListener("click",()=>moveAlbum(1));
     [...galleryItems,...document.querySelectorAll('.bridal-slide')].forEach(function(item){item.addEventListener("click",function(){lastFocusedElement=item;activeAlbum=lookAlbums[item.dataset.album];if(!activeAlbum)return;activePhoto=Math.max(0,activeAlbum.photos.findIndex(p=>p.src===item.dataset.full));renderAlbumThumbs();showAlbumPhoto();lightbox.classList.add("open");document.body.classList.add("no-scroll");lightboxClose.focus();});});
