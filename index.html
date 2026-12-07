@@ -1001,6 +1001,14 @@
     .reel-slide-controls button:disabled{opacity:.35}
     .reel-slide-controls button:focus-visible,.reel-cover-grid:focus-visible{outline:2px solid #e2cfaa;outline-offset:3px}
     @media(max-width:720px){main .hero-visual .hero-portrait-frame,main .hero-visual .hero-caption{width:min(100%,350px)}main .hero-visual .hero-portrait-frame{padding:12px}.hero .hero-visual{padding:18px 24px 20px}main #gallery .reel-cover-grid{max-width:420px;gap:12px}main #gallery .reel-cover-card{flex:0 0 73%;padding:4px}}
+  
+    /* Signature arched portrait mount: decorative arch sits ABOVE the uncut photograph. */
+    main#home>.hero .hero-portrait-frame{box-sizing:border-box;width:min(100%,450px);padding:clamp(37px,3.7vw,55px) clamp(11px,1.2vw,17px) 13px;border:0;border-radius:50% 50% 3px 3px / 47px 47px 3px 3px;background:linear-gradient(160deg,#500914,#310b12 50%,#210709);box-shadow:0 16px 42px #14060955;overflow:visible}
+    main#home>.hero .hero-portrait-frame #hero-photo{position:static;width:100%;height:auto;max-height:none;aspect-ratio:1229/1536;object-fit:contain;border:1px solid #c5a46b80;border-radius:0;filter:none;transform:none}
+    main#home>.hero .portrait-frame-ornament{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+    main#home>.hero .hero-caption{width:min(100%,450px);padding:0 12px;box-sizing:border-box}
+    main#home>.hero .hero-visual{background:radial-gradient(ellipse at 50% 42%,#500914 0%,#310b12 60%,#210709 100%);padding:clamp(18px,2.2vw,30px) clamp(18px,3vw,44px);gap:10px}
+    @media(max-width:720px){main#home>.hero .hero-portrait-frame,main#home>.hero .hero-caption{width:min(100%,350px)}main#home>.hero .hero-portrait-frame{padding:42px 11px 11px;border-radius:50% 50% 3px 3px / 38px 38px 3px 3px}main#home>.hero .hero-visual{padding:18px 24px 20px}}
   </style>
   <script type="application/ld+json">
 {
@@ -1134,7 +1142,7 @@
         <div class="hero-work-stats" aria-label="Makeup artistry experience"><div><strong>500<span>+</span></strong><small>Makeup looks completed</small></div><div><strong class="stat-word">Artistry</strong><small>Bridal · Pre-wedding · Events</small></div></div><div class="hero-note">Anubha Thakur · Makeup Artist · Delhi</div>
       </div>
       <figure class="hero-visual">
-        <div class="hero-portrait-frame"><img id="hero-photo" src="assets/hero-approved.png" alt="Bridal portrait in red traditional attire with gold jewellery" width="1229" height="1536" fetchpriority="high" decoding="async"><svg class="portrait-frame-ornament" viewBox="0 0 400 496" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="#c5a46b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M44 7H356 M393 44V452 M356 489H44 M7 452V44" opacity=".8"/><path d="M7 47V7H47 M393 47V7H353 M7 449V489H47 M393 449V489H353" stroke-width="1.5"/><path d="M12 32V12H32 M388 32V12H368 M12 464V484H32 M388 464V484H368" stroke="#e2cfaa"/><path d="M7 23L23 7 M393 23L377 7 M7 473L23 489 M393 473L377 489"/><path d="M194 7L200 3 206 7 200 11Z M194 489L200 485 206 489 200 493Z" fill="#c5a46b"/></g></svg></div>
+        <div class="hero-portrait-frame"><img id="hero-photo" src="assets/hero-approved.png" alt="Bridal portrait in red traditional attire with gold jewellery" width="1229" height="1536" fetchpriority="high" decoding="async"><svg class="portrait-frame-ornament" viewBox="0 0 440 590" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g fill="none" stroke="#c5a46b" stroke-width="1" vector-effect="non-scaling-stroke"><path d="M8 582V53C8 21 111 8 220 8S432 21 432 53V582Z"/><path d="M15 575V54C15 29 114 15 220 15S425 29 425 54V575Z" opacity=".45"/><path d="M178 31H205M235 31H262" opacity=".7"/><path d="M220 22Q223 28 229 31Q223 34 220 40Q217 34 211 31Q217 28 220 22Z" fill="#e2cfaa" stroke="none"/><circle cx="205" cy="31" r="1.5" fill="#c5a46b"/><circle cx="235" cy="31" r="1.5" fill="#c5a46b"/></g></svg></div>
         <figcaption class="hero-caption">
           <div><small>Bridal Makeup</small><strong>Anubha Thakur</strong></div>
           <span class="hero-index">BRIDAL / 01</span>
