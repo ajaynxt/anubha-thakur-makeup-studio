@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajaynxt.github.io/anubha-thakur-makeup-studio/sitemap.xml
