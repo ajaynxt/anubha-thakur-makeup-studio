@@ -670,6 +670,11 @@
   /* Photo framing only: retain the original layout and native photograph colours. */
     .hero-visual #hero-photo{object-fit:cover;object-position:center 65%;filter:none;transform:none}
     .hero-visual:after{background:none}
+    /* Desktop only: show the entire approved portrait without cropping or stretching. */
+    @media(min-width:721px){
+      .hero-visual{background:#210709}
+      .hero-visual #hero-photo{object-fit:contain;object-position:center top}
+    }
     .intro-visual img,.beauty-break-image img,.artist-photo img,.gallery-item img,.gallery-item:hover img,.bridal-slide img,#lightbox-image{filter:none!important}
   </style>
   <script type="application/ld+json">
